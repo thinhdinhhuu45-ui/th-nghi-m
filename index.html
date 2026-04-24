@@ -2,537 +2,177 @@
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>KP STRIKER V5.3 | HARDCORE ENGINE</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Vẽ Hình Học - Groq AI (Free)</title>
     <style>
-        body { font-family: ui-sans-serif, system-ui, sans-serif; background: #050505; color: #d4d4d8; margin: 0; display: flex; justify-content: center; min-height: 100vh; overflow: hidden; }
-        .tab-active { background: #14b8a6 !important; color: #000 !important; font-weight: 900 !important; transform: scale(1.05); }
-        .card-side { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 50vh; border-radius: 40px; width: 100%; border: 1px solid #14b8a622; background: #0f0f0f; box-shadow: 0 10px 30px -10px rgba(0,0,0,0.5); position: relative;}
-        .progress-bar { position: fixed; top: 0; left: 0; height: 4px; background: #14b8a6; transition: width 0.3s; z-index: 100; box-shadow: 0 0 10px #14b8a6; }
-        #focus-timer { position: fixed; top: 4px; left: 0; height: 2px; background: #ef4444; width: 100%; z-index: 99; transform-origin: left; transition: transform 1s linear;}
-        .custom-scroll::-webkit-scrollbar { display: none; }
-        #app-container { display: flex; flex-direction: column; height: 100dvh; width: 100%; max-width: 800px; padding: 20px; box-sizing: border-box; }
-        #view { flex-grow: 1; display: flex; flex-direction: column; overflow-y: auto; margin: 20px 0; }
-        .sync-indicator { font-size: 10px; font-weight: 900; color: #14b8a6; letter-spacing: 0.1em; opacity: 0; transition: opacity 0.3s; }
-        .syncing { opacity: 1; animation: pulse 1.5s infinite; }
-        @keyframes pulse { 0% { opacity: 0.4; } 50% { opacity: 1; } 100% { opacity: 0.4; } }
-        input[type=range] { accent-color: #14b8a6; }
-        .editable { outline: 1px dashed #14b8a6; background: #000; padding: 5px; border-radius: 5px; width: 90%; }
-        .leech-tag { position: absolute; top: 20px; right: 20px; color: #ef4444; font-size: 12px; font-weight: 900; letter-spacing: 2px; }
+        body { font-family: Arial, sans-serif; background: #222; color: #eee; display: flex; flex-direction: column; align-items: center; padding: 20px; }
+        .container { max-width: 800px; width: 100%; }
+        textarea, input, select { width: 100%; padding: 10px; margin: 5px 0; background: #333; color: #fff; border: 1px solid #555; border-radius: 5px; font-size: 14px; }
+        .btn { padding: 10px 20px; background: #0a84ff; border: none; color: #fff; font-weight: bold; cursor: pointer; border-radius: 5px; margin: 5px 0; }
+        .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+        canvas { border: 1px solid #555; background: #000; margin-top: 15px; display: block; width: 100%; }
+        .error { color: #ff5555; }
+        .info { color: #aaa; font-size: 14px; line-height: 1.5; }
+        a { color: #0a84ff; }
     </style>
 </head>
 <body>
-    <div id="progress" class="progress-bar" style="width: 0%"></div>
-    <div id="focus-timer"></div>
-    <div id="app-container">
-        <header class="bg-zinc-900/50 backdrop-blur-md p-6 rounded-[2.5rem] flex justify-between items-center border border-zinc-800/50 shrink-0 shadow-2xl">
-            <div class="flex flex-col">
-                <div class="flex items-center gap-2">
-                    <span class="text-2xl">🔥</span>
-                    <span id="streak" class="font-black text-xl text-amber-500">0</span>
-                    <span id="undo-btn" onclick="Core.undo()" class="ml-2 px-2 py-1 bg-zinc-800 text-[10px] rounded cursor-pointer hidden font-bold text-zinc-400">UNDO (Z)</span>
-                </div>
-                <div id="sync-status" class="sync-indicator">AI OPTIMIZING...</div>
-            </div>
-            <div id="target-count" class="text-3xl font-black text-teal-500 tracking-tighter">0</div>
-        </header>
-
-        <main id="view" class="custom-scroll"></main>
-
-        <nav class="grid grid-cols-5 gap-2 shrink-0 pb-2">
-            <button onclick="Core.route('study')" id="n-study" class="bg-zinc-900 py-5 rounded-3xl font-black text-zinc-500 text-xs uppercase tracking-widest border border-zinc-800">Study</button>
-            <button onclick="Core.route('nexus')" id="n-nexus" class="bg-zinc-900 py-5 rounded-3xl font-black text-zinc-500 text-xs uppercase tracking-widest border border-zinc-800">Nexus</button>
-            <button onclick="Core.route('forecast')" id="n-forecast" class="bg-zinc-900 py-5 rounded-3xl font-black text-zinc-500 text-[10px] uppercase tracking-widest border border-zinc-800">Forecast</button>
-            <button onclick="Core.route('vault')" id="n-vault" class="bg-zinc-900 py-5 rounded-3xl font-black text-zinc-500 text-xs uppercase tracking-widest border border-zinc-800">Vault</button>
-            <button onclick="Core.route('data')" id="n-data" class="bg-zinc-900 py-5 rounded-3xl font-black text-zinc-500 text-[10px] uppercase tracking-widest border border-zinc-800">Data</button>
-        </nav>
+    <div class="container">
+        <h2>🖌️ Vẽ Hình Tự Động (Groq – Miễn Phí)</h2>
+        <p class="info">
+            🔑 Lấy key tại <a href="https://console.groq.com/keys" target="_blank">Groq Console</a>.<br>
+            📝 Dán đề bài hình học bằng tiếng Việt.
+        </p>
+        <input type="password" id="apiKey" placeholder="Groq API Key (gsk_...)" />
+        <select id="model" style="padding: 10px; background: #333; color: #fff; border-radius: 5px; margin: 5px 0; width: 100%;">
+            <option value="llama-3.3-70b-versatile" selected>Llama 3.3 70B (Mạnh mẽ)</option>
+            <option value="qwen3-32b">Qwen 3 32B (Nhanh)</option>
+            <option value="llama-3.1-8b-instant">Llama 3.1 8B (Rất nhanh)</option>
+        </select>
+        <textarea id="problem" rows="5" placeholder='Ví dụ: Cho hình vuông ABCD, lấy điểm M trên cạnh BC. Qua B kẻ đường thẳng vuông góc với DM tại H, kéo dài BH cắt DC tại K.'></textarea>
+        <button class="btn" id="sendBtn" onclick="handleSend()">🚀 Gửi đề & Vẽ</button>
+        <div id="status" class="info"></div>
+        <div id="error" class="error"></div>
+        <canvas id="canvas" width="700" height="500"></canvas>
     </div>
 
     <script>
-const DEFAULT_W = [
-    0.4025, 1.1838, 3.173, 15.691,  // W0-W3: Độ ổn định ban đầu
-    7.1949, 0.5345,                  // W4-W5: Độ khó ban đầu
-    1.4604, 0.0046,                  // W6-W7: Độ khó "trôi dạt" (Drift)
-    1.5457, 0.1192, 1.0192,          // W8-W10: Tăng trưởng độ ổn định
-    1.9395, 0.11, 0.296, 2.2698,     // W11-W14: Khi bạn quên bài (Again)
-    0.2315, 2.9898,                  // W15-W16: Thưởng/Phạt (Hard/Easy)
-    0.5165, 0.6621, 0.338, 0.06      // W17-W20: Tối ưu ngắn hạn & phục hồi
-];
-        
-const generateID = () => crypto.randomUUID ? crypto.randomUUID() : Date.now().toString(36) + Math.random().toString(36).substring(2);
+        const canvas = document.getElementById('canvas');
+        const ctx = canvas.getContext('2d');
+        const statusDiv = document.getElementById('status');
+        const errorDiv = document.getElementById('error');
+        const objects = { points: {}, lines: {}, segments: {} };
 
-const DB = {
-    idb: null,
-    meta: { streak: 0, lastDate: null, desired_retention: 0.9, W: [...DEFAULT_W], totalRev: 0, successRev: 0, sessionReviews: 0, autoTTS: true },
-    writeBuffer: new Map(),
-    
-    async init() {
-        return new Promise(res => {
-            const req = indexedDB.open("KP_STRIKER_V5_CORE", 1);
-            req.onupgradeneeded = e => {
-                const db = e.target.result;
-                if (!db.objectStoreNames.contains("vocab")) db.createObjectStore("vocab", { keyPath: "id" });
-                if (!db.objectStoreNames.contains("meta")) db.createObjectStore("meta");
-            };
-            req.onsuccess = async e => {
-                this.idb = e.target.result;
-                const saved = await this.getMeta();
-                if (saved) this.meta = { ...this.meta, ...saved };
-                if (this.meta.autoTTS === undefined) this.meta.autoTTS = true;
-                res();
-            };
-        });
-    },
-
-    async flush() {
-        if (this.writeBuffer.size === 0) return;
-        return new Promise((res) => {
-            const tx = this.idb.transaction("vocab", "readwrite");
-            const store = tx.objectStore("vocab");
-            for (let item of this.writeBuffer.values()) store.put(item);
-            this.writeBuffer.clear();
-            tx.oncomplete = () => res();
-        });
-    },
-
-    async getVocab() { 
-        await this.flush(); 
-        return new Promise(r => {
-            const tx = this.idb.transaction("vocab", "readonly");
-            tx.objectStore("vocab").getAll().onsuccess = e => r(e.target.result || []);
-        });
-    },
-
-    async saveItem(item) { 
-        item.s = Math.max(0.1, isFinite(item.s) ? item.s : 0.1);
-        item.d = Math.min(Math.max(isFinite(item.d) ? item.d : 5, 1), 10);
-        item.next = isFinite(item.next) ? item.next : Date.now();
-        this.writeBuffer.set(item.id, item); 
-        if (this.writeBuffer.size >= 1) await this.flush(); 
-    },
-
-    async saveMeta() { 
-        const tx = this.idb.transaction("meta", "readwrite");
-        tx.objectStore("meta").put(this.meta, "main");
-        this.updateUI();
-    },
-
-    async getMeta() { 
-        return new Promise(r => {
-            const tx = this.idb.transaction("meta", "readonly");
-            tx.objectStore("meta").get("main").onsuccess = e => r(e.target.result);
-        });
-    },
-
-    async deleteItem(id) { 
-        this.writeBuffer.delete(id); 
-        const tx = this.idb.transaction("vocab", "readwrite");
-        tx.objectStore("vocab").delete(id); 
-    },
-
-    updateUI() {
-        const streakEl = document.getElementById('streak');
-        const targetEl = document.getElementById('target-count');
-        if (streakEl) streakEl.innerText = this.meta.streak;
-        this.getVocab().then(v => {
-            if (targetEl) targetEl.innerText = v.filter(i => i.next <= Date.now()).length;
-        });
-    }
-};
-
-window.addEventListener('beforeunload', () => DB.flush());
-
-const Core = {
-    state: { view: '', queue: [], initialQueueSize: 0, fsm: 'IDLE', vaultData: [], history: [], focusInterval: null },
-    
-    async route(v) {
-        await DB.flush();
-        this.state.view = v;
-        document.querySelectorAll('nav button').forEach(b => b.classList.toggle('tab-active', b.id === 'n-'+v));
-        const port = document.getElementById('view'); port.innerHTML = '';
-        this.stopFocusTimer();
-        
-        if(v === 'study') {
-            const v_list = await DB.getVocab();
-            this.state.queue = v_list.filter(i => i.next <= Date.now()).sort((a,b) => a.next - b.next);
-            this.state.initialQueueSize = this.state.queue.length;
-            this.renderStudyFrame(port); this.nextCard();
-        } else if(v === 'nexus') this.renderNexus(port);
-            else if(v === 'forecast') { this.state.vaultData = await DB.getVocab(); this.renderForecast(port); }
-        else if(v === 'vault') this.renderVault(port);
-        else if(v === 'data') this.renderData(port);
-    },
-
-    renderStudyFrame(v) {
-        v.innerHTML = `<div id="study-container" class="h-full flex flex-col justify-between">
-            <div class="cursor-pointer flex-grow flex flex-col relative" id="card-area">
-                <div id="cf" class="card-side p-8 text-center flex-grow" onclick="Core.flip()">
-                    <div id="leech-tag" class="leech-tag hidden">LEECH</div>
-                    <h2 id="en-disp" class="text-4xl font-black uppercase tracking-tighter text-white break-all w-full"></h2>
-                    <p class="text-[9px] text-zinc-600 mt-4 uppercase tracking-widest hidden md:block">Click or Space to flip</p>
-                </div>
-                <div id="cb" class="card-side p-8 text-center flex-grow hidden">
-                    <h2 id="vi-disp" class="text-3xl font-black text-teal-400 break-words w-full" onclick="Core.editMode(this, 'vi')"></h2>
-                    <button onclick="Core.editMode(document.getElementById('vi-disp'), 'vi')" class="mt-4 text-[10px] bg-zinc-800 px-3 py-1 rounded text-zinc-400 font-bold">EDIT (E)</button>
-                </div>
-            </div>
-            <div id="ctrl" class="grid grid-cols-4 gap-3 mt-6 opacity-0 pointer-events-none transition-all">
-                ${[1,2,3,4].map(g => `<button onclick="Core.ans(${g})" class="bg-zinc-900 border border-zinc-800 py-8 rounded-[2rem] text-[10px] font-black uppercase text-zinc-400 focus:outline-none hover:bg-zinc-800 transition-colors">${['Again','Hard','Good','Easy'][g-1]} <span class="block text-[8px] mt-1 text-zinc-600">[${g}]</span></button>`).join('')}
-            </div>
-        </div><div id="empty-msg" class="hidden card-side border-2 border-dashed border-zinc-800 text-sm font-black text-zinc-600 uppercase tracking-[0.2em]">All Clear</div>`;
-    },
-
-    async nextCard() {
-        document.getElementById('undo-btn').classList.toggle('hidden', this.state.history.length === 0);
-        if(!this.state.queue.length) {
-            const sc = document.getElementById('study-container'); if(sc) sc.classList.add('hidden');
-            const em = document.getElementById('empty-msg'); if(em) em.classList.remove('hidden');
-            document.getElementById('progress').style.width = '100%';
-            this.stopFocusTimer();
-            return;
+        function clearAll() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            objects.points = {}; objects.lines = {}; objects.segments = {};
+            errorDiv.textContent = ''; statusDiv.textContent = '';
         }
-        const qItem = this.state.queue[0]; const item = qItem.ref || qItem;
-        this.state.fsm = 'FRONT';
-        
-        const enEl = document.getElementById('en-disp');
-        enEl.innerText = item.en; enEl.contentEditable = false; enEl.classList.remove('editable');
-        
-        const viEl = document.getElementById('vi-disp');
-        viEl.innerText = item.vi; viEl.contentEditable = false; viEl.classList.remove('editable');
-
-        document.getElementById('leech-tag').classList.toggle('hidden', !(item.lapses >= 8));
-        
-        document.getElementById('cf').classList.remove('hidden'); document.getElementById('cb').classList.add('hidden');
-        document.getElementById('ctrl').classList.add('opacity-0', 'pointer-events-none');
-        document.getElementById('progress').style.width = `${((this.state.initialQueueSize - this.state.queue.length) / this.state.initialQueueSize) * 100}%`;
-        
-        this.startFocusTimer();
-        this.speak(item.en);
-    },
-
-    flip() { 
-        if(this.state.fsm === 'FRONT') { 
-            this.state.fsm = 'BACK'; 
-            document.getElementById('cf').classList.add('hidden'); 
-            document.getElementById('cb').classList.remove('hidden'); 
-            document.getElementById('ctrl').classList.remove('opacity-0', 'pointer-events-none'); 
-            this.stopFocusTimer();
-        } 
-    },
-
-    editMode(el, field) {
-        if(this.state.fsm !== 'BACK') return;
-        el.contentEditable = true;
-        el.classList.add('editable');
-        el.focus();
-        // Move cursor to end
-        const range = document.createRange(); const sel = window.getSelection();
-        range.selectNodeContents(el); range.collapse(false);
-        sel.removeAllRanges(); sel.addRange(range);
-        
-        el.onblur = async () => {
-            el.contentEditable = false;
-            el.classList.remove('editable');
-            const newVal = el.innerText.trim();
-            const qItem = this.state.queue[0]; const item = qItem.ref || qItem;
-            if (newVal && newVal !== item[field]) {
-                item[field] = newVal;
-                await DB.saveItem(item);
-            }
-        };
-        el.onkeydown = (e) => { if(e.key === 'Enter') { e.preventDefault(); el.blur(); } e.stopPropagation(); }
-    },
-
-    async ans(g) {
-        if(this.state.fsm !== 'BACK') return;
-        this.state.fsm = 'TRANSITION';
-        const qItem = this.state.queue.shift(); const item = qItem.ref || qItem;
-        const t = item.lastReview ? Math.max(0, Math.floor((Date.now() - item.lastReview) / 86400000)) : 0;
-        
-        // SAVE HISTORY FOR UNDO
-        this.state.history.push({
-            itemBackup: JSON.parse(JSON.stringify(item)),
-            qItemRef: qItem,
-            metaBackup: JSON.parse(JSON.stringify(DB.meta))
-        });
-        if(this.state.history.length > 5) this.state.history.shift(); // Keep last 5
-
-        if(!item.logs) item.logs = [];
-        item.logs.push({ g, t });
-        if (item.logs.length > 20) item.logs = item.logs.slice(-20);
-
-        if (g === 1) item.lapses = (item.lapses || 0) + 1; // Leech tracking
-
-        this.calculate(item, g, t);
-        if(!qItem.isDebt) {
-            DB.meta.totalRev++;
-            if(g >= 2) DB.meta.successRev++;
-            DB.meta.sessionReviews++;
-            this.updateStreak();
+        function addPoint(name, x, y) { objects.points[name] = {x: parseFloat(x), y: parseFloat(y)}; }
+        function getPoint(name) { if (!(name in objects.points)) throw new Error(`Điểm ${name} chưa định nghĩa.`); return objects.points[name]; }
+        function addLine(name, p1Name, p2Name, type='segment') {
+            const p1 = getPoint(p1Name), p2 = getPoint(p2Name);
+            objects.lines[name] = {p1, p2, type};
         }
-        await DB.saveItem(item);
-        if(g === 1) this.state.queue.splice(Math.min(10, this.state.queue.length), 0, { ...item, isDebt: true, ref: item });
-        
-        if (DB.meta.sessionReviews >= 10) { DB.meta.sessionReviews = 0; this.optimizeW(); }
-        await DB.saveMeta(); this.nextCard();
-    },
-
-    async undo() {
-        if (this.state.history.length === 0 || this.state.view !== 'study') return;
-        const lastAct = this.state.history.pop();
-        
-        // Restore Item
-        await DB.saveItem(lastAct.itemBackup);
-        
-        // Restore Queue
-        // Xóa bản copy 'debt' nếu phím bấm trước đó là Again
-        if (lastAct.itemBackup.logs && lastAct.itemBackup.logs.length > 0) {
-            const lastLog = lastAct.itemBackup.logs[lastAct.itemBackup.logs.length - 1]; // Wait, we need the log *before* the action. The backup IS before the action.
+        function pointOnSegment(name, p1Name, p2Name, t) {
+            const p1 = getPoint(p1Name), p2 = getPoint(p2Name);
+            addPoint(name, p1.x + t * (p2.x - p1.x), p1.y + t * (p2.y - p1.y));
         }
-        
-        this.state.queue = this.state.queue.filter(q => q.id !== lastAct.itemBackup.id || !q.isDebt);
-        this.state.queue.unshift(lastAct.qItemRef);
-        
-        // Restore Meta
-        DB.meta = lastAct.metaBackup;
-        await DB.saveMeta();
-        
-        this.nextCard();
-    },
-
-    startFocusTimer() {
-        const bar = document.getElementById('focus-timer');
-        bar.style.transition = 'none';
-        bar.style.transform = 'scaleX(1)';
-        setTimeout(() => {
-            bar.style.transition = 'transform 10s linear';
-            bar.style.transform = 'scaleX(0)';
-        }, 50);
-    },
-    
-    stopFocusTimer() {
-        const bar = document.getElementById('focus-timer');
-        const computedStyle = window.getComputedStyle(bar);
-        const currentTransform = computedStyle.transform;
-        bar.style.transition = 'none';
-        bar.style.transform = currentTransform !== 'none' ? currentTransform : 'scaleX(0)';
-    },
-
-    speak(text) {
-        if (!DB.meta.autoTTS || !window.speechSynthesis) return;
-        window.speechSynthesis.cancel();
-        const u = new SpeechSynthesisUtterance(text);
-        u.lang = 'en-US';
-        u.rate = 0.9;
-        window.speechSynthesis.speak(u);
-    },
-
-    calculate(item, g, t) {
-        let { s, d, reps } = item; 
-        const w = DB.meta.W;
-        const ret = DB.meta.desired_retention;
-        const r = reps > 0 ? Math.pow(1 + t / (9 * s), -1) : 1;
-
-        if (reps === 0) {
-            s = w[g - 1]; 
-            d = Math.min(Math.max(w[4] - (g - 3) * w[5], 1), 10);
-        } else {
-            d = Math.min(Math.max(d - w[6] * (g - 3), 1), 10);
-            d = w[4] * (1 - w[7]) + d * w[7]; 
-            
-            if (g === 1) {
-                s = w[11] * Math.pow(d, -w[12]) * (Math.pow(s + 1, w[13]) - 1) * Math.exp(w[14] * (1 - r));
-            } else {
-                const h = (g === 2) ? w[15] : 1;
-                const e = (g === 4) ? w[16] : 1;
-                s = s * (1 + Math.exp(w[8]) * (11 - d) * Math.pow(s, -w[9]) * (Math.exp(w[10] * (1 - r)) - 1) * h * e);
-            }
+        function lineIntersection(name, l1Name, l2Name) {
+            const l1 = objects.lines[l1Name], l2 = objects.lines[l2Name];
+            if (!l1 || !l2) throw new Error(`Đường ${l1Name} hoặc ${l2Name} chưa định nghĩa.`);
+            const a = l1.p1, b = l1.p2, c = l2.p1, d = l2.p2;
+            const denom = (a.x - b.x) * (c.y - d.y) - (a.y - b.y) * (c.x - d.x);
+            if (Math.abs(denom) < 1e-9) throw new Error('Hai đường song song hoặc trùng.');
+            const t = ((a.x - c.x) * (c.y - d.y) - (a.y - c.y) * (c.x - d.x)) / denom;
+            addPoint(name, a.x + t * (b.x - a.x), a.y + t * (b.y - a.y));
+        }
+        function perpendicularLine(name, throughName, lineName) {
+            const P = getPoint(throughName);
+            const L = objects.lines[lineName];
+            if (!L) throw new Error(`Đường ${lineName} chưa định nghĩa để kẻ vuông góc.`);
+            const dx = L.p2.x - L.p1.x, dy = L.p2.y - L.p1.y;
+            objects.lines[name] = { p1: P, p2: {x: P.x - dy, y: P.y + dx}, type: 'line' };
         }
 
-        s = Math.max(0.1, isFinite(s) ? s : 0.1); 
-        d = Math.min(Math.max(isFinite(d) ? d : 5, 1), 10);
-        const ivl = s * 9 * (1 / ret - 1);
-
-        Object.assign(item, { 
-            s, d, 
-            reps: reps + 1, 
-            lastReview: Date.now(), 
-            next: Date.now() + (Math.max(0.01, ivl) * 86400000) 
-        });
-    },
-
-    updateStreak() {
-        const now = new Date(), today = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime();
-        const last = DB.meta.lastDate ? new Date(DB.meta.lastDate).getTime() : 0;
-        if ((today - last) / 86400000 === 1) { DB.meta.streak++; DB.meta.lastDate = now.toDateString(); } 
-        else if ((today - last) / 86400000 > 1 || !DB.meta.lastDate) { DB.meta.streak = 1; DB.meta.lastDate = now.toDateString(); }
-    },
-
-    async optimizeW() {
-        /* (Giữ nguyên logic Web Worker tối ưu của bạn, không đổi) */
-        const vocab = await DB.getVocab();
-        const cardsWithLogs = vocab.filter(v => v.logs && v.logs.length >= 3).map(v => ({ logs: v.logs }));
-        if(cardsWithLogs.length < 5) return;
-        const status = document.getElementById('sync-status'); if (status) status.classList.add('syncing');
-
-        const workerCode = `
-            self.onmessage = function(e) {
-                const { w, cardLogs, epochs } = e.data; let curW = [...w]; let m = new Array(21).fill(0); 
-                const eps = 1e-4, alpha = 0.01, beta = 0.9;
-                function getLoss(testW) {
-                    let logLoss = 0, count = 0;
-                    cardLogs.forEach(card => {
-                        let s = 0, d = 0, reps = 0;
-                        card.logs.forEach(log => {
-                            const { g, t } = log; if (t < 0.02 && reps > 0) return; 
-                            const y = g === 1 ? 0 : 1; 
-                            if (reps > 0) {
-                                const r = Math.pow(1 + t / (9 * s), -1);
-                                const p = Math.min(Math.max(r, 0.0001), 0.9999);
-                                logLoss += -(y * Math.log(p) + (1 - y) * Math.log(1 - p));
-                                d = Math.min(Math.max(d - testW[6] * (g - 3), 1), 10);
-                                d = testW[4] * (1 - testW[7]) + d * testW[7];
-                                if (g === 1) { s = testW[11] * Math.pow(d, -testW[12]) * (Math.pow(s + 1, testW[13]) - 1) * Math.exp(testW[14] * (1 - r)); } 
-                                else { const h = (g === 2) ? testW[15] : 1; const e = (g === 4) ? testW[16] : 1; s = s * (1 + Math.exp(testW[8]) * (11 - d) * Math.pow(s, -testW[9]) * (Math.exp(testW[10] * (1 - r)) - 1) * h * e); }
-                            } else { s = testW[g - 1]; d = Math.min(Math.max(testW[4] - (g - 3) * testW[5], 1), 10); }
-                            reps++; s = Math.max(0.1, s); count++;
-                        });
-                    });
-                    return logLoss / (count || 1);
+        function redraw() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            for (let name in objects.lines) {
+                const l = objects.lines[name];
+                ctx.beginPath(); ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 1.5;
+                if (l.type === 'segment') {
+                    ctx.moveTo(l.p1.x, l.p1.y); ctx.lineTo(l.p2.x, l.p2.y);
+                } else if (l.type === 'line') {
+                    const dx = l.p2.x - l.p1.x, dy = l.p2.y - l.p1.y;
+                    const len = Math.sqrt(dx*dx+dy*dy) || 1;
+                    const scale = 2000 / len;
+                    ctx.moveTo(l.p1.x - dx/len*scale, l.p1.y - dy/len*scale);
+                    ctx.lineTo(l.p1.x + dx/len*scale, l.p1.y + dy/len*scale);
                 }
-                for (let e = 0; e < epochs; e++) {
-                    let grads = new Array(21).fill(0); const baseLoss = getLoss(curW);
-                    for (let j = 0; j < 21; j++) { let tempW = [...curW]; tempW[j] += eps; grads[j] = (getLoss(tempW) - baseLoss) / eps; }
-                    for (let j = 0; j < 21; j++) { m[j] = beta * m[j] + (1 - beta) * grads[j]; curW[j] -= alpha * m[j]; curW[j] = Math.max(0.001, parseFloat(curW[j].toFixed(4))); }
-                }
-                self.postMessage({ w: curW });
-            };
-        `;
-        const blob = new Blob([workerCode], {type: 'application/javascript'}); const blobURL = URL.createObjectURL(blob);
-        const worker = new Worker(blobURL);
-        worker.onmessage = async (e) => { DB.meta.W = e.data.w; await DB.saveMeta(); if (status) status.classList.remove('syncing'); URL.revokeObjectURL(blobURL); worker.terminate(); };
-        worker.postMessage({ w: DB.meta.W, cardLogs: cardsWithLogs, epochs: 10 });
-    },
-
-    renderNexus(p) { p.innerHTML = `<div class="h-full flex flex-col gap-6"><div class="flex-grow flex flex-col bg-zinc-900/50 border border-zinc-800 rounded-[3rem] p-8 shadow-inner"><textarea id="in-batch" placeholder="word:meaning" class="flex-grow w-full bg-transparent text-teal-400 outline-none font-bold text-2xl resize-none placeholder:text-zinc-800"></textarea></div><button onclick="Core.batch(event)" class="bg-teal-500 text-black py-8 rounded-[2rem] font-black uppercase text-sm">Import</button></div>`; },
-    
-    async batch(event) { 
-        const inputEl = document.getElementById('in-batch'); const raw = inputEl.value; 
-        if(!raw.trim()) return; 
-        const btn = event.target; const originalText = btn.innerText; btn.innerText = "IMPORTING..."; btn.disabled = true;
-
-        const vocab = await DB.getVocab(); const existing = new Set(vocab.map(i => i.en.toLowerCase()));
-        const lines = raw.split('\n').map(l => l.trim()).filter(l => l.includes(':'));
-
-        for(let l of lines) { 
-            const parts = l.split(':'); const en = parts[0].trim(); const vi = parts.slice(1).join(':').trim(); 
-            if(en && vi && !existing.has(en.toLowerCase())) {
-                await DB.saveItem({ id: generateID(), en, vi, next: Date.now(), reps: 0, s: 0, d: 0, lastReview: 0, logs: [], lapses: 0 }); 
-                existing.add(en.toLowerCase()); 
+                ctx.stroke();
             }
-        } 
-        await DB.flush(); inputEl.value = ''; btn.innerText = originalText; btn.disabled = false; this.route('study'); DB.updateUI();
-    },
+            for (let name in objects.points) {
+                const p = objects.points[name];
+                ctx.beginPath(); ctx.fillStyle = '#ffcc00'; ctx.arc(p.x, p.y, 3, 0, 2*Math.PI); ctx.fill();
+                ctx.font = '14px Arial'; ctx.fillStyle = '#ffffff'; ctx.fillText(name, p.x + 5, p.y - 5);
+            }
+        }
 
-    async renderVault(v) { 
-        this.state.vaultData = await DB.getVocab();
-        v.innerHTML = `<div class="flex flex-col h-full gap-4"><input id="vault-search" oninput="Core.filterVault()" placeholder="SEARCH..." class="p-6 bg-zinc-900 border border-zinc-800 text-teal-500 rounded-3xl outline-none font-black text-xs uppercase"><div id="vault-list" class="flex-grow overflow-y-auto custom-scroll flex flex-col gap-3 pb-6"></div></div>`; 
-        this.filterVault();
-    },
+        function executeCommand(cmd) {
+            const s = cmd.trim(); if (!s || s.startsWith('//')) return;
+            let m;
+            m = s.match(/^point\s+(\w+)\s*=\s*([\d.]+)\s+([\d.]+)/);
+            if (m) return addPoint(m[1], m[2], m[3]);
+            m = s.match(/^point\s+(\w+)\s*=\s*on\s+segment\s+(\w+)\s+(\w+)\s+([\d.]+)/);
+            if (m) return pointOnSegment(m[1], m[2], m[3], m[4]);
+            m = s.match(/^point\s+(\w+)\s*=\s*intersection\s+(\w+)\s+(\w+)/);
+            if (m) return lineIntersection(m[1], m[2], m[3]);
+            m = s.match(/^line\s+(\w+)\s*=\s*through\s+(\w+)\s+(\w+)/);
+            if (m) return addLine(m[1], m[2], m[3], 'segment');
+            m = s.match(/^line\s+(\w+)\s*=\s*through\s+(\w+)\s+perpendicular\s+(\w+)/);
+            if (m) return perpendicularLine(m[1], m[2], m[3]);
+            m = s.match(/^segment\s+(\w+)\s*=\s*(\w+)\s+(\w+)/);
+            if (m) return addLine(m[1], m[2], m[3], 'segment');
+        }
 
-    filterVault() {
-        const list = document.getElementById('vault-list'); if(!list) return;
-        const q = (document.getElementById('vault-search')?.value || '').toLowerCase();
-        list.innerHTML = this.state.vaultData.filter(i => i.en.toLowerCase().includes(q) || i.vi.toLowerCase().includes(q)).reverse().slice(0,50).map(item => `
-            <div class="flex justify-between items-center p-6 bg-zinc-900/30 border ${item.lapses >= 8 ? 'border-red-900/50' : 'border-zinc-800/50'} rounded-[2rem]">
-                <div class="text-sm font-black uppercase truncate text-zinc-300">${item.lapses >= 8 ? '<span class="text-red-500 text-[10px] mr-2">LEECH</span>' : ''}${item.en} <span class="text-teal-900">//</span> ${item.vi}</div>
-                <button onclick="Core.del('${item.id}')" class="text-[9px] font-black text-red-900/40 uppercase p-2 hover:text-red-500">Del</button>
-            </div>`).join('');
-    },
+        function runGeoScript(script) {
+            objects.points = {}; objects.lines = {};
+            script.split('\n').filter(l => l.trim()).forEach(executeCommand);
+            redraw();
+        }
 
-    async del(id) { await DB.deleteItem(id); await DB.flush(); this.route('vault'); DB.updateUI(); },
+        async function callGroq(apiKey, problemText, model) {
+            const systemPrompt = `Bạn là trợ lý chuyển bài toán hình học phẳng sang tập lệnh GeoScript.
+Cú pháp:
+- point <tên> = <x> <y>
+- point <tên> = on segment <điểm1> <điểm2> <tỉ lệ (0->1)>
+- line <tên> = through <điểm1> <điểm2>
+- line <tên> = through <điểm> perpendicular <đường_thẳng>
+- point <tên> = intersection <đường1> <đường2>
+- segment <tên> = <điểm1> <điểm2>
 
-    async renderData(v) {
-        v.innerHTML = `
-            <div class="bg-zinc-900/50 border border-zinc-800 rounded-[3rem] p-8 mb-6 flex justify-between items-center cursor-pointer" onclick="Core.toggleTTS()">
-                <span class="text-[10px] font-black uppercase text-zinc-500">Auto Text-to-Speech (Tiếng Anh)</span>
-                <span id="tts-status" class="text-sm font-black ${DB.meta.autoTTS ? 'text-teal-500' : 'text-zinc-600'}">${DB.meta.autoTTS ? 'ON' : 'OFF'}</span>
-            </div>
-            <div class="bg-zinc-900/50 border border-zinc-800 rounded-[3rem] p-8 mb-6">
-                <div class="flex justify-between items-center mb-4">
-                    <span class="text-[10px] font-black uppercase text-zinc-500">Desired Retention</span>
-                    <span id="ret-val" class="text-xl font-black text-teal-500">${(DB.meta.desired_retention * 100).toFixed(0)}%</span>
-                </div>
-                <input type="range" min="0.7" max="0.97" step="0.01" value="${DB.meta.desired_retention}" 
-                    oninput="Core.updateRetention(this.value)" class="w-full h-2 bg-zinc-800 rounded-lg appearance-none cursor-pointer">
-            </div>
-            <div class="grid grid-cols-2 gap-4 mb-6">
-                <div class="bg-zinc-900 border border-zinc-800 p-6 rounded-[2rem] text-center">
-                    <div class="text-[9px] font-black text-zinc-500 mb-1 uppercase">Actual Retention</div>
-                    <div class="text-2xl font-black text-teal-500">${DB.meta.totalRev ? (DB.meta.successRev / DB.meta.totalRev * 100).toFixed(1) : 0}%</div>
-                </div>
-                <div class="bg-zinc-900 border border-zinc-800 p-6 rounded-[2rem] text-center">
-                    <div class="text-[9px] font-black text-zinc-500 mb-1 uppercase">Total Reviews</div>
-                    <div class="text-2xl font-black text-zinc-400">${DB.meta.totalRev}</div>
-                </div>
-            </div>
-            <div class="grid grid-cols-2 gap-4">
-                <button onclick="Core.exp()" class="py-6 bg-zinc-900 border border-zinc-800 rounded-[2rem] font-black text-xs uppercase text-zinc-400">Export</button>
-                <button onclick="document.getElementById('file').click()" class="py-6 bg-zinc-900 border border-zinc-800 rounded-[2rem] font-black text-xs uppercase text-zinc-400">Import</button>
-            </div><input type="file" id="file" class="hidden" onchange="Core.imp(this)">
-        `;
-    },
-    toggleTTS() { DB.meta.autoTTS = !DB.meta.autoTTS; document.getElementById('tts-status').innerText = DB.meta.autoTTS ? 'ON' : 'OFF'; document.getElementById('tts-status').className = `text-sm font-black ${DB.meta.autoTTS ? 'text-teal-500' : 'text-zinc-600'}`; DB.saveMeta(); },
-    updateRetention(v) { DB.meta.desired_retention = parseFloat(v); document.getElementById('ret-val').innerText = (v * 100).toFixed(0) + '%'; DB.saveMeta(); },
-    async exp() { const v = await DB.getVocab(); const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify({v, m:DB.meta})], {type:'application/json'})); a.download = `STRIKER_DATA.json`; a.click(); },
-    imp(el) { const r = new FileReader(); r.onload = async e => { const d = JSON.parse(e.target.result); DB.meta = d.m; await DB.saveMeta(); for(let i of d.v) await DB.saveItem(i); await DB.flush(); location.reload(); }; r.readAsText(el.files[0]); },
-    
-    getForecastData(days) {
-        /* (Giữ nguyên) */
-        const vocab = this.state.vaultData || []; const targetR = DB.meta.desired_retention; const now = Date.now();
-        let totalR = 0, learned = 0, dailyDue = Array(parseInt(days) || 7).fill(0);
-        vocab.forEach(item => {
-            if (!item.s || item.reps === 0) return; learned++;
-            const tEnd = (now + (days * 86400000) - (item.lastReview || now)) / 86400000;
-            totalR += Math.pow(1 + tEnd / (9 * item.s), -1);
-            const tDue = 9 * item.s * (1 / targetR - 1);
-            const diff = Math.floor(((item.lastReview || now) + (tDue * 86400000) - now) / 86400000);
-            if (diff >= 0 && diff < days) dailyDue[diff]++; else if (diff < 0) dailyDue[0]++;
-        });
-        return { avgR: learned ? (totalR / learned * 100).toFixed(1) : 100, dailyDue };
-    },
+QUAN TRỌNG: Khi bài toán yêu cầu "kẻ đường vuông góc", bạn PHẢI dùng lệnh 'line ... = through ... perpendicular ...' để tạo đường thẳng TRƯỚC, sau đó mới tìm giao điểm nếu cần. Tuyệt đối không dùng từ 'perpendicular' làm tên điểm.
 
-    renderForecast(p) {
-        const d = parseInt(localStorage.getItem('fc_days') || '15'); const data = this.getForecastData(d); const max = Math.max(...data.dailyDue, 1);
-        p.innerHTML = `<div class="flex flex-col gap-5"><div class="bg-zinc-900 border border-zinc-800 rounded-[2.5rem] p-8 text-center"><p class="text-[10px] font-black uppercase text-zinc-500 tracking-widest mb-2">Trí nhớ sau ${d} ngày</p><h2 class="text-6xl font-black text-teal-500">${data.avgR}%</h2></div><div class="bg-zinc-900 p-4 rounded-3xl border border-zinc-800 flex gap-3"><input id="days-in" type="number" value="${d}" class="w-16 bg-black border border-zinc-800 text-teal-500 font-black text-center rounded-xl outline-none"><button onclick="localStorage.setItem('fc_days', document.getElementById('days-in').value); Core.route('forecast')" class="ml-auto bg-teal-500 text-black px-6 py-2 rounded-xl font-black text-[10px] uppercase">Dự báo</button></div><div class="bg-zinc-900/30 border border-zinc-800/50 rounded-[2.5rem] p-6"><p class="text-[10px] font-black uppercase text-zinc-500 mb-4 text-center tracking-widest">Thẻ đến hạn</p><div class="flex items-end gap-1 h-32">${data.dailyDue.map(c => `<div class="bg-teal-500/20 border-t-2 border-teal-500 w-full" style="height:${(c/max*100)+2}%"></div>`).join('')}</div><div class="flex justify-between mt-3 text-[9px] font-black text-zinc-700 uppercase"><span>Hôm nay</span><span>Ngày ${d}</span></div></div></div>`;
-    }
-};
+Quy ước: Canvas 700x500. Hình vuông mặc định A(200,200) B(400,200) C(400,400) D(200,400). Điểm trên cạnh nếu không xác định dùng t=0.6.
+Chỉ trả về các dòng lệnh GeoScript, không markdown, không giải thích.`;
 
-window.onkeydown = e => {
-    const k = e.key.toLowerCase();
-    const foc = document.activeElement.tagName; 
-    const isContentEditable = document.activeElement.isContentEditable;
-    if(foc === 'TEXTAREA' || foc === 'INPUT' || isContentEditable) return;
-    
-    // Shortcut Undo (Ctrl + Z hoặc chỉ cần bấm Z)
-    if (k === 'z') { e.preventDefault(); Core.undo(); }
+            const response = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${apiKey}` },
+                body: JSON.stringify({
+                    model: model,
+                    messages: [
+                        { role: 'system', content: systemPrompt },
+                        { role: 'user', content: `Chuyển thành GeoScript: ${problemText}` }
+                    ],
+                    temperature: 0.2, max_tokens: 1024
+                })
+            });
+            if (!response.ok) { const e = await response.json(); throw new Error(e.error?.message || `Lỗi ${response.status}`); }
+            const data = await response.json();
+            let raw = data.choices[0].message.content;
+            raw = raw.replace(/```[a-z]*\n?/g, '').replace(/```/g, '').trim();
+            console.log('Script từ AI:', raw);
+            return raw;
+        }
 
-    if(Core.state.view === 'study' && Core.state.queue.length) {
-        if(e.code === 'Space') { e.preventDefault(); Core.flip(); }
-        // Shortcut Edit nhanh
-        if(k === 'e' && Core.state.fsm === 'BACK') { e.preventDefault(); Core.editMode(document.getElementById('vi-disp'), 'vi'); }
-        if(Core.state.fsm === 'BACK' && ['1','2','3','4'].includes(k)) Core.ans(parseInt(k));
-    }
-};
-
-DB.init().then(async () => {
-    if (!DB.meta.W || DB.meta.W.length !== 21) { DB.meta.W = [...DEFAULT_W]; await DB.saveMeta(); }
-    if (DB.meta.sessionReviews === undefined) DB.meta.sessionReviews = 0;
-    if (DB.meta.totalRev === undefined) DB.meta.totalRev = 0;
-    if (DB.meta.successRev === undefined) DB.meta.successRev = 0;
-    Core.route('study');
-});
+        async function handleSend() {
+            const apiKey = document.getElementById('apiKey').value.trim();
+            const problem = document.getElementById('problem').value.trim();
+            const model = document.getElementById('model').value;
+            const btn = document.getElementById('sendBtn');
+            clearAll();
+            if (!apiKey) { errorDiv.textContent = 'Vui lòng nhập Groq API Key.'; return; }
+            if (!problem) { errorDiv.textContent = 'Vui lòng nhập đề bài.'; return; }
+            btn.disabled = true; statusDiv.textContent = `⏳ Đang gọi ${model}...`;
+            try {
+                const script = await callGroq(apiKey, problem, model);
+                runGeoScript(script);
+                statusDiv.textContent = '✅ Đã vẽ xong.';
+            } catch (e) {
+                errorDiv.textContent = 'Lỗi: ' + e.message;
+                statusDiv.textContent = '';
+            } finally { btn.disabled = false; }
+        }
     </script>
 </body>
 </html>
