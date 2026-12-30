@@ -1,0 +1,11 @@
+# Recovered inputs and downloaded Drive artifacts are working data, not source.
+google_drive/
+fishfight_work/recovered_bench/
+fishfight_work/recovered_v5/
+
+# Build outputs and local Python caches.
+*.exe
+*.pyc
+__pycache__/
+fishfight_work/runs/
+fishfight_work/v6/build/
