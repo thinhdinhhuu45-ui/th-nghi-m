@@ -1,0 +1,9 @@
+  [G1] itemlevel_slap.png         PASS {'e_needle_px': 0.87, 'e_zlo_px': 0.33, 'e_zhi_px': 1.07, 'e_top': 0.0, 'e_bot': 1.0, 'e_xc': 0.0, 'e_w': 0.054, 'tol_needle_px': 2.6, 'tol_zone_px': 5.2}
+  [G1] fandom_FishFightBar.png    PASS {'e_needle_px': 0.1, 'e_zlo_px': 0.78, 'e_zhi_px': 1.03, 'e_top': 0.0, 'e_bot': 0.0, 'e_xc': 0.0, 'e_w': 0.039, 'tol_needle_px': 3.29, 'tol_zone_px': 6.58}
+  [G1] spot_ui.jpg                PASS {'e_needle_px': 0.0, 'e_zlo_px': 2.11, 'e_zhi_px': 1.83, 'e_top': 0.0, 'e_bot': 0.0, 'e_xc': 0.0, 'e_w': 0.061, 'tol_needle_px': 2.22, 'tol_zone_px': 4.44}
+  [G1] yt_1sVTcXHxxqU.jpg         PASS {'e_needle_px': 0.58, 'e_zlo_px': 0.29, 'e_zhi_px': 0.41, 'e_top': 1.0, 'e_bot': 0.0, 'e_xc': 0.0, 'e_w': 0.041, 'tol_needle_px': 3.26, 'tol_zone_px': 6.52}
+  [G1] deltias_slapping.jpg       PASS {'e_needle_px': 0.01, 'e_zlo_px': 0.0, 'e_zhi_px': 8.01, 'e_top': 0.0, 'e_bot': 0.0, 'e_xc': 0.0, 'e_w': 0.039, 'tol_needle_px': 3.65, 'tol_zone_px': 7.31}
+  [G1] yt_EbJdNBxwwec.jpg         PASS {'e_needle_px': 0.32, 'e_zlo_px': 1.35, 'e_zhi_px': 0.2, 'e_top': 0.0, 'e_bot': 1.0, 'e_xc': 0.0, 'e_w': 0.05, 'tol_needle_px': 2.81, 'tol_zone_px': 5.62}
+  [G1] yt_VfvcXpnss4k.jpg         PASS {'e_needle_px': 0.02, 'e_zlo_px': 0.23, 'e_zhi_px': 0.54, 'e_top': 0.0, 'e_bot': 0.0, 'e_xc': 0.0, 'e_w': 0.036, 'tol_needle_px': 3.54, 'tol_zone_px': 7.08}
+  [G1] gamersberg_bar.webp        PASS {'e_needle_px': 0.28, 'e_zlo_px': 0.17, 'e_zhi_px': 0.89, 'e_top': 1.0, 'e_bot': 0.0, 'e_xc': 0.0, 'e_w': 0.125, 'tol_needle_px': 1.5, 'tol_zone_px': 2.5}
+  [G1] real images: 8/8  negatives false-positives: 0/77  mean detector time 22.7 ms
