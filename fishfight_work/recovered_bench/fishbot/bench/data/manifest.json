@@ -1,0 +1,16 @@
+{
+ "real": {
+  "fandom_FishFightBar.png": "https://blox-fruits.fandom.com/wiki/File:FishFightBar.png",
+  "gamersberg_bar.webp": "https://asset.gamersberg.com/blox-fruits/extra/fishfightbar-7ub81.webp",
+  "spot_ui.jpg": "https://spot.monster/wp-content/uploads/2025/09/Blox-Fruits-Fish-Fight-Minigame-UI.jpg",
+  "deltias_slapping.jpg": "https://static.deltiasgaming.com/2025/09/slapping-Sharkman-Master-Image-via-Roblox-Corporation.jpg",
+  "itemlevel_slap.png": "https://itemlevel.net/wp-content/uploads/2025/09/Sharkman-Slap-Battle-in-Blox-Fruits.png",
+  "yt_EbJdNBxwwec.jpg": "https://i.ytimg.com/vi/EbJdNBxwwec/maxresdefault.jpg",
+  "yt_VfvcXpnss4k.jpg": "https://i.ytimg.com/vi/VfvcXpnss4k/maxresdefault.jpg",
+  "yt_1sVTcXHxxqU.jpg": "https://i.ytimg.com/vi/1sVTcXHxxqU/maxresdefault.jpg"
+ },
+ "excluded": {
+  "yt_VW25QkNlIMk.jpg": "meter heavily occluded by thumbnail text; ground truth of green zone not readable"
+ },
+ "negatives": "YouTube thumbnails (visually screened, no meter) + arena/site images without meter"
+}

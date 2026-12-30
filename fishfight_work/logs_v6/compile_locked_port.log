@@ -1,0 +1,53 @@
+fishfight_work/v6/src/agent_locked_port.c: In function 'frame_clock_compute':
+fishfight_work/v6/src/agent_locked_port.c:592:21: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  592 |                     if(sw>0)av/=sw; r->a=av; r->have_a=1; }
+      |                     ^~
+fishfight_work/v6/src/agent_locked_port.c:592:37: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  592 |                     if(sw>0)av/=sw; r->a=av; r->have_a=1; }
+      |                                     ^
+fishfight_work/v6/src/agent_locked_port.c:609:63: warning: using floating-point absolute value function 'fabs' when argument is of integer type 'int' [-Wabsolute-value]
+  609 |             double d=(lk->k[i]-kk_last)*lk->P, sg=0.0003*sqrt(fabs(lk->k[i]-kk_last))+0.0002;
+      |                                                               ^~~~
+fishfight_work/v6/src/agent_locked_port.c: In function 'agent_start_round':
+fishfight_work/v6/src/agent_locked_port.c:676:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  676 |     if(g->rs)round_init(g->rs);g->have_plan=0;g->have_t0=0;g->t_plan=-1.0;
+      |     ^~
+fishfight_work/v6/src/agent_locked_port.c:676:32: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  676 |     if(g->rs)round_init(g->rs);g->have_plan=0;g->have_t0=0;g->t_plan=-1.0;
+      |                                ^
+fishfight_work/v6/src/agent_locked_port.c: In function 'pin_value':
+fishfight_work/v6/src/agent_locked_port.c:687:53: warning: using floating-point absolute value function 'fabs' when argument is of integer type 'int' [-Wabsolute-value]
+  687 |     double sp=sqrt(x->sig_fit*x->sig_fit+pow(0.0004*fabs(x->dj+m),2)+pow(0.004+0.12*x->hw,2)+
+      |                                                     ^~~~
+fishfight_work/v6/src/agent_locked_port.c: In function 'agent_plan':
+fishfight_work/v6/src/agent_locked_port.c:711:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  711 |     if(!fc&&t_rel<5.0)return -1;if(fc&&fc->n_frames<12&&t_rel<5.0)return -1;
+      |     ^~
+fishfight_work/v6/src/agent_locked_port.c:711:33: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  711 |     if(!fc&&t_rel<5.0)return -1;if(fc&&fc->n_frames<12&&t_rel<5.0)return -1;
+      |                                 ^~
+fishfight_work/v6/src/agent_locked_port.c:728:21: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  728 |                     if(pr_t<1e-4)continue;double pos=i==0?pos0:round_pos_at(r,Tj-i*sub);
+      |                     ^~
+fishfight_work/v6/src/agent_locked_port.c:728:43: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  728 |                     if(pr_t<1e-4)continue;double pos=i==0?pos0:round_pos_at(r,Tj-i*sub);
+      |                                           ^~~~~~
+fishfight_work/v6/src/agent_locked_port.c:778:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  778 |     if(!have_best)return -1;if(best.score>=need||t_rel>=6.3){g->plan=best;g->have_plan=1;return best.ts;}return -1;
+      |     ^~
+fishfight_work/v6/src/agent_locked_port.c:778:29: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  778 |     if(!have_best)return -1;if(best.score>=need||t_rel>=6.3){g->plan=best;g->have_plan=1;return best.ts;}return -1;
+      |                             ^~
+fishfight_work/v6/src/agent_locked_port.c: In function 'agent_update':
+fishfight_work/v6/src/agent_locked_port.c:781:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  781 |     if(!g->rs)return -1;if(!g->have_t0){g->t0=t;g->have_t0=1;}RoundState *r=g->rs;round_add(r,t,p,valid);
+      |     ^~
+fishfight_work/v6/src/agent_locked_port.c:781:25: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  781 |     if(!g->rs)return -1;if(!g->have_t0){g->t0=t;g->have_t0=1;}RoundState *r=g->rs;round_add(r,t,p,valid);
+      |                         ^~
+fishfight_work/v6/src/agent_locked_port.c:782:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  782 |     if(!r->have_b||r->n_good<8||!r->have_rms)return -1;if(t-g->t_plan<0.004)return -1;g->t_plan=t;
+      |     ^~
+fishfight_work/v6/src/agent_locked_port.c:782:56: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  782 |     if(!r->have_b||r->n_good<8||!r->have_rms)return -1;if(t-g->t_plan<0.004)return -1;g->t_plan=t;
+      |                                                        ^~

@@ -1,0 +1,11 @@
+image                         C slope   C rms px    int rms   Py slope  Py rms px
+deltias_slapping.jpg            1.014      0.027      0.275      1.004      0.007
+fandom_FishFightBar.png         1.001      0.021      0.277      1.006      0.012
+gamersberg_bar.webp             1.001      0.015      0.293      1.005      0.010
+itemlevel_slap.png              0.988      0.056      0.277      0.999      0.006
+spot_ui.jpg                     0.989      0.014      0.266      1.001      0.006
+yt_1sVTcXHxxqU.jpg              1.014      0.021      0.266      0.999      0.005
+yt_EbJdNBxwwec.jpg              1.012      0.017      0.275      0.999      0.004
+yt_VfvcXpnss4k.jpg              1.014      0.017      0.293      1.013      0.025
+MEDIAN residual rms: C 0.019 px (8 images)  |  Python 0.006 px (8 images)  |  whole-pixel estimator ~0.29 px
+time per image: C 23.64 ms (find+measure, 88 images)  |  Python 16.4 ms

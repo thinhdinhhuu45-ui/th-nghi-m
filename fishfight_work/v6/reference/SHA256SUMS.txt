@@ -1,0 +1,2 @@
+9f97f4e4042015b681e521d8e27a147489502457cab52f28cdf55bf838d2e894  fishfight_work/v6/reference/agent_locked.py
+ed089c2a55425ed348ffe67719f8222ddf53e193a3b2539c3b6bff2b9541397b  fishfight_work/v6/reference/agent_a82_drive.py

@@ -1,0 +1,2011 @@
+{
+  "reference": "/home/user/th-nghi-m/fishfight_work/v6/reference/agent_locked.py",
+  "reference_backend": "python",
+  "reference_sha256": "9f97f4e4042015b681e521d8e27a147489502457cab52f28cdf55bf838d2e894",
+  "native_binary": "/home/user/th-nghi-m/fishfight_work/v6/build/fftest_v5",
+  "native_sha256": "ea873937a9b8f97cc623a3a4583bb18f73d426d40adb0ce2423dba1a79816f3a",
+  "grid": "sub",
+  "seeds": [
+    1
+  ],
+  "matches": 1,
+  "seed": 20261229,
+  "tau_shift": null,
+  "bench_lock_before": [
+    true,
+    "350d30c5435b3c5f81b1735af8cccba8196a68ba7dbfbe14598ffaa7796a59e3"
+  ],
+  "cells": [
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 30,
+      "tau": 5,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 268,
+      "update_total": 252,
+      "update_same": 240,
+      "update_parity": 0.9523809523809523,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 0,
+      "exact_decision_round_rate": 0.0,
+      "mismatch_samples": [
+        {
+          "round": 0,
+          "t": 0.30979900985708797,
+          "pos": 0.5109760739205949,
+          "reference": null,
+          "native": 0.3328639748479575
+        },
+        {
+          "round": 0,
+          "t": 1.2377386272001611,
+          "pos": 0.07940867578374396,
+          "reference": 1.6806703796925968,
+          "native": null
+        },
+        {
+          "round": 1,
+          "t": 0.6042301467801604,
+          "pos": 0.7129283695697535,
+          "reference": null,
+          "native": 0.6704441509884941
+        },
+        {
+          "round": 1,
+          "t": 0.6402328958909247,
+          "pos": 0.7360570917680858,
+          "reference": null,
+          "native": 0.6708280522911776
+        },
+        {
+          "round": 1,
+          "t": 0.6732639520343249,
+          "pos": 0.7591158460738001,
+          "reference": 0.6871029472383017,
+          "native": null
+        },
+        {
+          "round": 2,
+          "t": 1.1648864146010653,
+          "pos": 0.6180915606842289,
+          "reference": 1.5919464611737364,
+          "native": null
+        },
+        {
+          "round": 3,
+          "t": 0.931664135492537,
+          "pos": 0.7809206940659457,
+          "reference": 1.3161595661122034,
+          "native": null
+        },
+        {
+          "round": 4,
+          "t": 1.6210298712991305,
+          "pos": 0.6261530693872585,
+          "reference": null,
+          "native": 1.6627959212668468
+        },
+        {
+          "round": 4,
+          "t": 1.651184085579099,
+          "pos": 0.6446367555395068,
+          "reference": null,
+          "native": 1.6635074621806436
+        },
+        {
+          "round": 4,
+          "t": 3.1223324600010276,
+          "pos": 0.6011667102598909,
+          "reference": null,
+          "native": 3.1810814222619657
+        },
+        {
+          "round": 4,
+          "t": 3.1555240667570335,
+          "pos": 0.646407403827345,
+          "reference": null,
+          "native": 3.1810840116554377
+        },
+        {
+          "round": 4,
+          "t": 4.366740908847429,
+          "pos": 0.25723342275899935,
+          "reference": 4.7078263631680155,
+          "native": null
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 30,
+      "tau": 27.5,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 294,
+      "update_total": 278,
+      "update_same": 266,
+      "update_parity": 0.9568345323741008,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 0,
+      "exact_decision_round_rate": 0.0,
+      "mismatch_samples": [
+        {
+          "round": 0,
+          "t": 0.30979900985708797,
+          "pos": 0.5109760739205949,
+          "reference": null,
+          "native": 0.3328639748479575
+        },
+        {
+          "round": 0,
+          "t": 1.2377386272001611,
+          "pos": 0.07940867578374396,
+          "reference": 1.6806703796925968,
+          "native": null
+        },
+        {
+          "round": 1,
+          "t": 0.6042301467801604,
+          "pos": 0.7129283695697535,
+          "reference": null,
+          "native": 0.6665571278665077
+        },
+        {
+          "round": 1,
+          "t": 0.6402328958909247,
+          "pos": 0.7360570917680858,
+          "reference": null,
+          "native": 0.6661689772548538
+        },
+        {
+          "round": 1,
+          "t": 0.6732639520343249,
+          "pos": 0.7591158460738001,
+          "reference": 0.675472912091363,
+          "native": null
+        },
+        {
+          "round": 2,
+          "t": 1.132374543400971,
+          "pos": 0.6473431772365377,
+          "reference": 1.554459775008942,
+          "native": null
+        },
+        {
+          "round": 3,
+          "t": 1.7771997628367,
+          "pos": 0.41782685974132033,
+          "reference": 1.9207509165558292,
+          "native": null
+        },
+        {
+          "round": 4,
+          "t": 1.523566456163036,
+          "pos": 0.5356012843124536,
+          "reference": null,
+          "native": 1.5826776575959194
+        },
+        {
+          "round": 4,
+          "t": 1.5602275978150426,
+          "pos": 0.6004257956622648,
+          "reference": null,
+          "native": 1.5776602623348328
+        },
+        {
+          "round": 4,
+          "t": 3.0534622425100975,
+          "pos": 0.5552197595658647,
+          "reference": null,
+          "native": 3.09902025558774
+        },
+        {
+          "round": 4,
+          "t": 3.08819564522949,
+          "pos": 0.5995504883897144,
+          "reference": null,
+          "native": 3.098481101675931
+        },
+        {
+          "round": 4,
+          "t": 4.427897266019051,
+          "pos": 0.3804256742536101,
+          "reference": 4.6116744378284675,
+          "native": null
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 30,
+      "tau": 50,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 260,
+      "update_total": 244,
+      "update_same": 227,
+      "update_parity": 0.930327868852459,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 0,
+      "exact_decision_round_rate": 0.0,
+      "mismatch_samples": [
+        {
+          "round": 0,
+          "t": 0.30979900985708797,
+          "pos": 0.5109760739205949,
+          "reference": null,
+          "native": 0.3328639748479575
+        },
+        {
+          "round": 0,
+          "t": 1.2377386272001611,
+          "pos": 0.07940867578374396,
+          "reference": 1.6806703796925968,
+          "native": null
+        },
+        {
+          "round": 1,
+          "t": 0.6042301467801604,
+          "pos": 0.7129283695697535,
+          "reference": null,
+          "native": 0.6665571278665077
+        },
+        {
+          "round": 1,
+          "t": 0.6402328958909247,
+          "pos": 0.7360570917680858,
+          "reference": null,
+          "native": 0.6661689772548538
+        },
+        {
+          "round": 1,
+          "t": 0.7746612731615332,
+          "pos": 0.835983815941987,
+          "reference": 1.2072179251549715,
+          "native": null
+        },
+        {
+          "round": 2,
+          "t": 0.6558781796198419,
+          "pos": 0.6760360419707475,
+          "reference": 1.0447885944343267,
+          "native": null
+        },
+        {
+          "round": 3,
+          "t": 0.6439389618576193,
+          "pos": 0.45229022372164757,
+          "reference": null,
+          "native": 0.7080682201114812
+        },
+        {
+          "round": 3,
+          "t": 0.6791669820270333,
+          "pos": 0.4219981515105349,
+          "reference": null,
+          "native": 0.6997284802305371
+        },
+        {
+          "round": 3,
+          "t": 0.9472937398777286,
+          "pos": 0.13612674084649276,
+          "reference": 1.3611097062587867,
+          "native": null
+        },
+        {
+          "round": 4,
+          "t": 1.1777327064723164,
+          "pos": 0.39140852379120983,
+          "reference": null,
+          "native": 1.2338220518992415
+        },
+        {
+          "round": 4,
+          "t": 1.2088855362506032,
+          "pos": 0.35102873791783973,
+          "reference": null,
+          "native": 1.2327620614445294
+        },
+        {
+          "round": 4,
+          "t": 2.708286503252833,
+          "pos": 0.37558526661010216,
+          "reference": null,
+          "native": 2.7527513514838926
+        },
+        {
+          "round": 4,
+          "t": 2.7422741611440564,
+          "pos": 0.32876896445918585,
+          "reference": null,
+          "native": 2.752015993436034
+        },
+        {
+          "round": 4,
+          "t": 3.201248619780832,
+          "pos": 0.29263360767877183,
+          "reference": null,
+          "native": 3.217694475006223
+        },
+        {
+          "round": 4,
+          "t": 4.2134733878602635,
+          "pos": 0.3959380629151793,
+          "reference": null,
+          "native": 4.271936142540169
+        },
+        {
+          "round": 4,
+          "t": 4.24662745927668,
+          "pos": 0.351954622156732,
+          "reference": null,
+          "native": 4.272164524364211
+        },
+        {
+          "round": 4,
+          "t": 4.47906522114039,
+          "pos": 0.05294050229852381,
+          "reference": 4.670881659683974,
+          "native": null
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 30,
+      "tau": 80,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 334,
+      "update_total": 318,
+      "update_same": 304,
+      "update_parity": 0.9559748427672956,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 0,
+      "exact_decision_round_rate": 0.0,
+      "mismatch_samples": [
+        {
+          "round": 0,
+          "t": 0.30979900985708797,
+          "pos": 0.5109760739205949,
+          "reference": null,
+          "native": 0.3328639748479575
+        },
+        {
+          "round": 0,
+          "t": 1.2377386272001611,
+          "pos": 0.07940867578374396,
+          "reference": 1.6806703796925968,
+          "native": null
+        },
+        {
+          "round": 1,
+          "t": 0.6042301467801604,
+          "pos": 0.7129283695697535,
+          "reference": null,
+          "native": 0.6665571278665077
+        },
+        {
+          "round": 1,
+          "t": 0.6402328958909247,
+          "pos": 0.7360570917680858,
+          "reference": null,
+          "native": 0.6661689772548538
+        },
+        {
+          "round": 1,
+          "t": 0.7429630039572138,
+          "pos": 0.8061121125796478,
+          "reference": 1.1776556219213532,
+          "native": null
+        },
+        {
+          "round": 2,
+          "t": 1.3624265913820253,
+          "pos": 0.5986485246305195,
+          "reference": 1.796905443641882,
+          "native": null
+        },
+        {
+          "round": 3,
+          "t": 0.5717800829554192,
+          "pos": 0.26235706283769444,
+          "reference": null,
+          "native": 0.5956686198200601
+        },
+        {
+          "round": 3,
+          "t": 1.6911459487082976,
+          "pos": 0.5193392206346531,
+          "reference": 1.787789016346945,
+          "native": null
+        },
+        {
+          "round": 4,
+          "t": 1.6295588303680082,
+          "pos": 0.39142217405964363,
+          "reference": null,
+          "native": 1.683633260782584
+        },
+        {
+          "round": 4,
+          "t": 1.664076791485311,
+          "pos": 0.3477796712575389,
+          "reference": null,
+          "native": 1.682914142400841
+        },
+        {
+          "round": 4,
+          "t": 4.654464707126144,
+          "pos": 0.41484391437607016,
+          "reference": null,
+          "native": 4.723272563987288
+        },
+        {
+          "round": 4,
+          "t": 4.68558129317614,
+          "pos": 0.3735838968847086,
+          "reference": null,
+          "native": 4.723192737021435
+        },
+        {
+          "round": 4,
+          "t": 4.717208227829973,
+          "pos": 0.33331110610317394,
+          "reference": null,
+          "native": 4.723556218220606
+        },
+        {
+          "round": 4,
+          "t": 5.557416886322372,
+          "pos": 0.7635840024902246,
+          "reference": 6.159847432072573,
+          "native": null
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 60,
+      "tau": 5,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 283,
+      "update_total": 267,
+      "update_same": 257,
+      "update_parity": 0.9625468164794008,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 0,
+      "exact_decision_round_rate": 0.0,
+      "mismatch_samples": [
+        {
+          "round": 0,
+          "t": 0.3046760964256454,
+          "pos": 0.5093748979798837,
+          "reference": null,
+          "native": 0.3267988329506597
+        },
+        {
+          "round": 0,
+          "t": 0.32154263823087775,
+          "pos": 0.4990212225824383,
+          "reference": null,
+          "native": 0.32729297465376206
+        },
+        {
+          "round": 0,
+          "t": 1.3774244102050537,
+          "pos": 0.16099835287038006,
+          "reference": 1.8244868260124913,
+          "native": null
+        },
+        {
+          "round": 1,
+          "t": 0.9068783291639447,
+          "pos": 0.6931282792878574,
+          "reference": 1.3577425256034739,
+          "native": null
+        },
+        {
+          "round": 2,
+          "t": 0.4352503145143908,
+          "pos": 0.44500313934482344,
+          "reference": null,
+          "native": 0.4552485704599376
+        },
+        {
+          "round": 2,
+          "t": 0.8811529949102317,
+          "pos": 0.044766747914088,
+          "reference": 1.3216430484449335,
+          "native": null
+        },
+        {
+          "round": 3,
+          "t": 0.620087425803666,
+          "pos": 0.8202213932782233,
+          "reference": 1.0240568466164786,
+          "native": null
+        },
+        {
+          "round": 4,
+          "t": 0.3646043608774441,
+          "pos": 0.4506613130922575,
+          "reference": null,
+          "native": 0.39505093653217077
+        },
+        {
+          "round": 4,
+          "t": 0.38098439372474463,
+          "pos": 0.42879903747748677,
+          "reference": null,
+          "native": 0.3951153468916265
+        },
+        {
+          "round": 4,
+          "t": 0.6456270702578598,
+          "pos": 0.08601087264903019,
+          "reference": 0.9412966379119155,
+          "native": null
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 60,
+      "tau": 27.5,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 326,
+      "update_total": 310,
+      "update_same": 303,
+      "update_parity": 0.9774193548387097,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 0,
+      "exact_decision_round_rate": 0.0,
+      "mismatch_samples": [
+        {
+          "round": 0,
+          "t": 0.3046760964256454,
+          "pos": 0.5093748979798837,
+          "reference": null,
+          "native": 0.32459387360812103
+        },
+        {
+          "round": 0,
+          "t": 1.3774244102050537,
+          "pos": 0.16099835287038006,
+          "reference": 1.8272873202060804,
+          "native": null
+        },
+        {
+          "round": 1,
+          "t": 0.8906439459595457,
+          "pos": 0.7065288387857049,
+          "reference": 1.341754008176135,
+          "native": null
+        },
+        {
+          "round": 2,
+          "t": 0.32330279082004426,
+          "pos": 0.20993314772280347,
+          "reference": null,
+          "native": 0.341237305217772
+        },
+        {
+          "round": 2,
+          "t": 1.5217455666625157,
+          "pos": 0.7021312419402764,
+          "reference": 1.9724595427747282,
+          "native": null
+        },
+        {
+          "round": 3,
+          "t": 0.6641632685466756,
+          "pos": 0.6997448648494472,
+          "reference": 0.759291795581887,
+          "native": null
+        },
+        {
+          "round": 4,
+          "t": 0.7055063618124129,
+          "pos": 0.6552371283886054,
+          "reference": 0.9884238732252976,
+          "native": null
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 60,
+      "tau": 50,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 337,
+      "update_total": 321,
+      "update_same": 309,
+      "update_parity": 0.9626168224299065,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 0,
+      "exact_decision_round_rate": 0.0,
+      "mismatch_samples": [
+        {
+          "round": 0,
+          "t": 0.3046760964256454,
+          "pos": 0.5093748979798837,
+          "reference": null,
+          "native": 0.32459387360812103
+        },
+        {
+          "round": 0,
+          "t": 1.3774244102050537,
+          "pos": 0.16099835287038006,
+          "reference": 1.8272873202060804,
+          "native": null
+        },
+        {
+          "round": 1,
+          "t": 0.8906439459595457,
+          "pos": 0.7065288387857049,
+          "reference": 1.3256481266767668,
+          "native": null
+        },
+        {
+          "round": 2,
+          "t": 0.32330279082004426,
+          "pos": 0.20993314772280347,
+          "reference": null,
+          "native": 0.35628503009409856
+        },
+        {
+          "round": 2,
+          "t": 0.3414437912703249,
+          "pos": 0.22493606764786747,
+          "reference": null,
+          "native": 0.3575348960338321
+        },
+        {
+          "round": 2,
+          "t": 1.5042373533356501,
+          "pos": 0.7153169519621487,
+          "reference": 1.9489478659077328,
+          "native": null
+        },
+        {
+          "round": 3,
+          "t": 0.36606473471634077,
+          "pos": 0.3770442955544814,
+          "reference": null,
+          "native": 0.38848848741046926
+        },
+        {
+          "round": 3,
+          "t": 0.38403618861006084,
+          "pos": 0.3940868637107844,
+          "reference": null,
+          "native": 0.3882080300728672
+        },
+        {
+          "round": 3,
+          "t": 0.9371277609655523,
+          "pos": 0.9780368287597418,
+          "reference": 1.3733226571473098,
+          "native": null
+        },
+        {
+          "round": 4,
+          "t": 0.6188631267353715,
+          "pos": 0.8273159867273757,
+          "reference": null,
+          "native": 0.6517516649434183
+        },
+        {
+          "round": 4,
+          "t": 0.6361439191220309,
+          "pos": 0.8457653937227737,
+          "reference": null,
+          "native": 0.6517267076041304
+        },
+        {
+          "round": 4,
+          "t": 0.6537593508241515,
+          "pos": 0.8718515575119113,
+          "reference": 0.7484745882848416,
+          "native": null
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 60,
+      "tau": 80,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 277,
+      "update_total": 261,
+      "update_same": 253,
+      "update_parity": 0.9693486590038314,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 0,
+      "exact_decision_round_rate": 0.0,
+      "mismatch_samples": [
+        {
+          "round": 0,
+          "t": 0.3046760964256454,
+          "pos": 0.5093748979798837,
+          "reference": null,
+          "native": 0.32459387360812103
+        },
+        {
+          "round": 0,
+          "t": 1.3774244102050537,
+          "pos": 0.16099835287038006,
+          "reference": 1.8272873202060804,
+          "native": null
+        },
+        {
+          "round": 1,
+          "t": 0.8582645630724889,
+          "pos": 0.7336680389819203,
+          "reference": 1.3015659244484972,
+          "native": null
+        },
+        {
+          "round": 2,
+          "t": 0.8340277684328379,
+          "pos": 0.3508682962199776,
+          "reference": 1.2820363235412755,
+          "native": null
+        },
+        {
+          "round": 3,
+          "t": 0.6356537310599562,
+          "pos": 0.7060723786049121,
+          "reference": 1.0336958965963319,
+          "native": null
+        },
+        {
+          "round": 4,
+          "t": 0.4726239487137392,
+          "pos": 0.23033591627665662,
+          "reference": null,
+          "native": 0.49754466877515435
+        },
+        {
+          "round": 4,
+          "t": 0.49034826403805526,
+          "pos": 0.20802846872953618,
+          "reference": null,
+          "native": 0.4947943362597277
+        },
+        {
+          "round": 4,
+          "t": 0.6374928934426923,
+          "pos": 0.032902379971562035,
+          "reference": 0.7142332932519908,
+          "native": null
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 120,
+      "tau": 5,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 603,
+      "update_total": 587,
+      "update_same": 578,
+      "update_parity": 0.9846678023850085,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 0,
+      "exact_decision_round_rate": 0.0,
+      "mismatch_samples": [
+        {
+          "round": 0,
+          "t": 0.3094346568000403,
+          "pos": 0.5086051936244709,
+          "reference": null,
+          "native": 0.32131771909187185
+        },
+        {
+          "round": 0,
+          "t": 1.370649458866895,
+          "pos": 0.16217703423322652,
+          "reference": 1.8200052788168324,
+          "native": null
+        },
+        {
+          "round": 1,
+          "t": 0.8745153284974422,
+          "pos": 0.5827307367529566,
+          "reference": 1.3188750463626642,
+          "native": null
+        },
+        {
+          "round": 2,
+          "t": 0.36657409827050996,
+          "pos": 0.5537951835056272,
+          "reference": null,
+          "native": 0.37894773654162567
+        },
+        {
+          "round": 2,
+          "t": 0.37519477392868694,
+          "pos": 0.5512658118055378,
+          "reference": null,
+          "native": 0.37936299848258637
+        },
+        {
+          "round": 2,
+          "t": 1.0073238717662312,
+          "pos": 0.03314607301335128,
+          "reference": 1.4533174361841117,
+          "native": null
+        },
+        {
+          "round": 3,
+          "t": 0.9070018798531089,
+          "pos": 0.21001861953132642,
+          "reference": 1.3501919863637117,
+          "native": null
+        },
+        {
+          "round": 4,
+          "t": 0.1732311399665182,
+          "pos": null,
+          "reference": null,
+          "native": 0.18278455234619936
+        },
+        {
+          "round": 4,
+          "t": 0.8073674266673726,
+          "pos": 0.8142687055133774,
+          "reference": 1.050609892642591,
+          "native": null
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 120,
+      "tau": 27.5,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 685,
+      "update_total": 669,
+      "update_same": 661,
+      "update_parity": 0.9880418535127056,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 0,
+      "exact_decision_round_rate": 0.0,
+      "mismatch_samples": [
+        {
+          "round": 0,
+          "t": 0.3184446902707517,
+          "pos": 0.5110051986559259,
+          "reference": null,
+          "native": 0.33278795979714254
+        },
+        {
+          "round": 0,
+          "t": 0.3271384403564128,
+          "pos": null,
+          "reference": null,
+          "native": 0.33298019041712934
+        },
+        {
+          "round": 0,
+          "t": 1.370649458866895,
+          "pos": 0.16217703423322652,
+          "reference": 1.8148031666872613,
+          "native": null
+        },
+        {
+          "round": 1,
+          "t": 0.8241081275691059,
+          "pos": 0.6310983690057335,
+          "reference": 1.2602269042976217,
+          "native": null
+        },
+        {
+          "round": 2,
+          "t": 1.7546931085059454,
+          "pos": 0.6588299602770854,
+          "reference": 2.2003606233314064,
+          "native": null
+        },
+        {
+          "round": 3,
+          "t": 0.6050153913982078,
+          "pos": 0.6524100614982994,
+          "reference": 1.0331106091837856,
+          "native": null
+        },
+        {
+          "round": 4,
+          "t": 0.3783849169474579,
+          "pos": 0.2340584322949092,
+          "reference": null,
+          "native": 0.3911855217714133
+        },
+        {
+          "round": 4,
+          "t": 1.0971201414882812,
+          "pos": 0.7883426871379933,
+          "reference": 1.4435956822372882,
+          "native": null
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 120,
+      "tau": 50,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 685,
+      "update_total": 669,
+      "update_same": 660,
+      "update_parity": 0.9865470852017937,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 0,
+      "exact_decision_round_rate": 0.0,
+      "mismatch_samples": [
+        {
+          "round": 0,
+          "t": 0.3184446902707517,
+          "pos": 0.5110051986559259,
+          "reference": null,
+          "native": 0.33278795979714254
+        },
+        {
+          "round": 0,
+          "t": 0.3271384403564128,
+          "pos": null,
+          "reference": null,
+          "native": 0.33298019041712934
+        },
+        {
+          "round": 0,
+          "t": 1.370649458866895,
+          "pos": 0.16217703423322652,
+          "reference": 1.8148031666872613,
+          "native": null
+        },
+        {
+          "round": 1,
+          "t": 0.8241081275691059,
+          "pos": 0.6310983690057335,
+          "reference": 1.260994034620101,
+          "native": null
+        },
+        {
+          "round": 2,
+          "t": 0.4261109140356973,
+          "pos": 0.13500824405648787,
+          "reference": null,
+          "native": 0.4390503176197189
+        },
+        {
+          "round": 2,
+          "t": 1.7546931085059454,
+          "pos": 0.6588299602770854,
+          "reference": 2.200841911821625,
+          "native": null
+        },
+        {
+          "round": 3,
+          "t": 0.6050153913982078,
+          "pos": 0.6524100614982994,
+          "reference": 1.0169023457952533,
+          "native": null
+        },
+        {
+          "round": 4,
+          "t": 0.3868650253731762,
+          "pos": 0.23716304893427193,
+          "reference": null,
+          "native": 0.39981513857814294
+        },
+        {
+          "round": 4,
+          "t": 1.0971201414882812,
+          "pos": 0.7883426871379933,
+          "reference": 1.4273349926066332,
+          "native": null
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 120,
+      "tau": 80,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 691,
+      "update_total": 675,
+      "update_same": 665,
+      "update_parity": 0.9851851851851852,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 0,
+      "exact_decision_round_rate": 0.0,
+      "mismatch_samples": [
+        {
+          "round": 0,
+          "t": 0.3184446902707517,
+          "pos": 0.5110051986559259,
+          "reference": null,
+          "native": 0.33278795979714254
+        },
+        {
+          "round": 0,
+          "t": 0.3271384403564128,
+          "pos": null,
+          "reference": null,
+          "native": 0.33298019041712934
+        },
+        {
+          "round": 0,
+          "t": 1.370649458866895,
+          "pos": 0.16217703423322652,
+          "reference": 1.8148031666872613,
+          "native": null
+        },
+        {
+          "round": 1,
+          "t": 0.8241081275691059,
+          "pos": 0.6310983690057335,
+          "reference": 1.2309225162512365,
+          "native": null
+        },
+        {
+          "round": 2,
+          "t": 0.4597014647083895,
+          "pos": 0.16552978068524046,
+          "reference": null,
+          "native": 0.4715012673972371
+        },
+        {
+          "round": 2,
+          "t": 1.721194887330437,
+          "pos": 0.6867226769444135,
+          "reference": 2.170077935435499,
+          "native": null
+        },
+        {
+          "round": 3,
+          "t": 0.3227398584766326,
+          "pos": 0.7951717149206864,
+          "reference": null,
+          "native": 0.3389682548076327
+        },
+        {
+          "round": 3,
+          "t": 0.33120628860532064,
+          "pos": 0.7794119036104358,
+          "reference": null,
+          "native": 0.3374251319185261
+        },
+        {
+          "round": 3,
+          "t": 1.209178885857028,
+          "pos": 0.1725665965698238,
+          "reference": 1.6506741299510685,
+          "native": null
+        },
+        {
+          "round": 4,
+          "t": 0.6083280204257073,
+          "pos": 0.6369769402296558,
+          "reference": 0.6564840553881798,
+          "native": null
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 240,
+      "tau": 5,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 1142,
+      "update_total": 1126,
+      "update_same": 1119,
+      "update_parity": 0.9937833037300178,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 0,
+      "exact_decision_round_rate": 0.0,
+      "mismatch_samples": [
+        {
+          "round": 0,
+          "t": 0.31793571415703087,
+          "pos": 0.5001220836394928,
+          "reference": null,
+          "native": 0.3260178282808244
+        },
+        {
+          "round": 0,
+          "t": 1.371069487097159,
+          "pos": 0.1659832879719587,
+          "reference": 1.8202981760867563,
+          "native": null
+        },
+        {
+          "round": 1,
+          "t": 0.6097747599454433,
+          "pos": 0.39998934152478927,
+          "reference": 0.805212191758285,
+          "native": null
+        },
+        {
+          "round": 2,
+          "t": 0.44336817646434,
+          "pos": 0.30661398187975875,
+          "reference": null,
+          "native": 0.4506267122600423
+        },
+        {
+          "round": 2,
+          "t": 1.377423413365765,
+          "pos": 0.8291151112184926,
+          "reference": 1.8144534746336007,
+          "native": null
+        },
+        {
+          "round": 3,
+          "t": 0.9496519006240256,
+          "pos": 0.30898757898470114,
+          "reference": 1.384072942932714,
+          "native": null
+        },
+        {
+          "round": 4,
+          "t": 0.6046510180561694,
+          "pos": 0.5290669733082606,
+          "reference": 0.7665383382986662,
+          "native": null
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 240,
+      "tau": 27.5,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 1161,
+      "update_total": 1145,
+      "update_same": 1136,
+      "update_parity": 0.9921397379912664,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 0,
+      "exact_decision_round_rate": 0.0,
+      "mismatch_samples": [
+        {
+          "round": 0,
+          "t": 0.31793571415703087,
+          "pos": 0.510227280123147,
+          "reference": null,
+          "native": 0.32672519820025175
+        },
+        {
+          "round": 0,
+          "t": 1.371069487097159,
+          "pos": 0.1659832879719587,
+          "reference": 1.8185575091025312,
+          "native": null
+        },
+        {
+          "round": 1,
+          "t": 0.6097747599454433,
+          "pos": 0.39998934152478927,
+          "reference": 0.7930240310968937,
+          "native": null
+        },
+        {
+          "round": 2,
+          "t": 0.45639084251420975,
+          "pos": 0.32158805812049657,
+          "reference": null,
+          "native": 0.4656481196555927
+        },
+        {
+          "round": 2,
+          "t": 0.4602181890737068,
+          "pos": 0.32051079912944563,
+          "reference": null,
+          "native": 0.4660920279352016
+        },
+        {
+          "round": 2,
+          "t": 1.3645749149208821,
+          "pos": 0.8432026908229385,
+          "reference": 1.8142946721337128,
+          "native": null
+        },
+        {
+          "round": 3,
+          "t": 0.2566550698575635,
+          "pos": 0.6973716383794214,
+          "reference": null,
+          "native": 0.26482453632861325
+        },
+        {
+          "round": 3,
+          "t": 0.9777787029556151,
+          "pos": 0.09294327409461227,
+          "reference": 1.4218842034568593,
+          "native": null
+        },
+        {
+          "round": 4,
+          "t": 0.6667632570897691,
+          "pos": 0.32616853119718625,
+          "reference": 1.0784367350906556,
+          "native": null
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 240,
+      "tau": 50,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 1126,
+      "update_total": 1110,
+      "update_same": 1101,
+      "update_parity": 0.9918918918918919,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 0,
+      "exact_decision_round_rate": 0.0,
+      "mismatch_samples": [
+        {
+          "round": 0,
+          "t": 0.31793571415703087,
+          "pos": 0.510227280123147,
+          "reference": null,
+          "native": 0.32672519820025175
+        },
+        {
+          "round": 0,
+          "t": 1.371069487097159,
+          "pos": 0.1659832879719587,
+          "reference": 1.8185575091025312,
+          "native": null
+        },
+        {
+          "round": 1,
+          "t": 0.6097747599454433,
+          "pos": 0.39998934152478927,
+          "reference": 0.7613014463699632,
+          "native": null
+        },
+        {
+          "round": 2,
+          "t": 0.4897146127417361,
+          "pos": 0.34861984873672225,
+          "reference": null,
+          "native": 0.4986908549172757
+        },
+        {
+          "round": 2,
+          "t": 0.494111242629329,
+          "pos": 0.35172706102786944,
+          "reference": null,
+          "native": 0.49905136800852085
+        },
+        {
+          "round": 2,
+          "t": 1.3562148612010043,
+          "pos": 0.8585438625625917,
+          "reference": 1.796756638493541,
+          "native": null
+        },
+        {
+          "round": 3,
+          "t": 0.6040210450469667,
+          "pos": 0.41170463428934106,
+          "reference": 0.6413821241427994,
+          "native": null
+        },
+        {
+          "round": 4,
+          "t": 0.5521385581873994,
+          "pos": 0.48717746842546206,
+          "reference": null,
+          "native": 0.5604711793305783
+        },
+        {
+          "round": 4,
+          "t": 0.9402556002785278,
+          "pos": 0.05623996544197483,
+          "reference": 1.1561688167568482,
+          "native": null
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 240,
+      "tau": 80,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 1204,
+      "update_total": 1188,
+      "update_same": 1178,
+      "update_parity": 0.9915824915824916,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 0,
+      "exact_decision_round_rate": 0.0,
+      "mismatch_samples": [
+        {
+          "round": 0,
+          "t": 0.31793571415703087,
+          "pos": 0.510227280123147,
+          "reference": null,
+          "native": 0.32672519820025175
+        },
+        {
+          "round": 0,
+          "t": 1.371069487097159,
+          "pos": 0.1659832879719587,
+          "reference": 1.8185575091025312,
+          "native": null
+        },
+        {
+          "round": 1,
+          "t": 0.6097747599454433,
+          "pos": 0.39998934152478927,
+          "reference": 0.7386673684370706,
+          "native": null
+        },
+        {
+          "round": 2,
+          "t": 0.511390639465711,
+          "pos": 0.36798604206085755,
+          "reference": null,
+          "native": 0.5180633712721033
+        },
+        {
+          "round": 2,
+          "t": 1.327176008337071,
+          "pos": 0.87436950957667,
+          "reference": 1.7608227230479838,
+          "native": null
+        },
+        {
+          "round": 3,
+          "t": 0.5011384629595383,
+          "pos": null,
+          "reference": null,
+          "native": 0.5077682403730207
+        },
+        {
+          "round": 3,
+          "t": 0.6044081590075903,
+          "pos": 0.2472405405370453,
+          "reference": 1.0298718975229393,
+          "native": null
+        },
+        {
+          "round": 4,
+          "t": 0.3267175757150858,
+          "pos": 0.16506625953200704,
+          "reference": null,
+          "native": 0.33457861084714063
+        },
+        {
+          "round": 4,
+          "t": 0.3304757705076713,
+          "pos": 0.1604358378123201,
+          "reference": null,
+          "native": 0.33581959143318385
+        },
+        {
+          "round": 4,
+          "t": 1.2854431623602818,
+          "pos": 0.5688714702455058,
+          "reference": 1.4687878424932355,
+          "native": null
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 500,
+      "tau": 5,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 2430,
+      "update_total": 2414,
+      "update_same": 2401,
+      "update_parity": 0.9946147473073736,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 0,
+      "exact_decision_round_rate": 0.0,
+      "mismatch_samples": [
+        {
+          "round": 0,
+          "t": 0.31314184372805703,
+          "pos": 0.5118032686287998,
+          "reference": null,
+          "native": 0.32254159593459114
+        },
+        {
+          "round": 0,
+          "t": 0.31513421175365197,
+          "pos": 0.5090491841424206,
+          "reference": null,
+          "native": 0.3226762015992313
+        },
+        {
+          "round": 0,
+          "t": 0.3171975745059876,
+          "pos": 0.499579361884268,
+          "reference": null,
+          "native": 0.3228224670909573
+        },
+        {
+          "round": 0,
+          "t": 1.3667166566284457,
+          "pos": 0.1624516034958288,
+          "reference": 1.8173861832263922,
+          "native": null
+        },
+        {
+          "round": 1,
+          "t": 1.5804684213935578,
+          "pos": 0.6664701988714428,
+          "reference": 2.019386009062617,
+          "native": null
+        },
+        {
+          "round": 2,
+          "t": 0.42467634734686,
+          "pos": 0.48015258414008055,
+          "reference": null,
+          "native": 0.43274422739718377
+        },
+        {
+          "round": 2,
+          "t": 0.42681561406997254,
+          "pos": 0.4787428832506546,
+          "reference": null,
+          "native": 0.4326238460154662
+        },
+        {
+          "round": 2,
+          "t": 0.9959817383590944,
+          "pos": 0.9875689569943089,
+          "reference": 1.4451420495368892,
+          "native": null
+        },
+        {
+          "round": 3,
+          "t": 0.55629644712018,
+          "pos": 0.7017277434581263,
+          "reference": null,
+          "native": 0.5661438922951005
+        },
+        {
+          "round": 3,
+          "t": 0.5582466862165997,
+          "pos": 0.6824677873995653,
+          "reference": null,
+          "native": 0.5658458047245042
+        },
+        {
+          "round": 3,
+          "t": 0.5602908798276962,
+          "pos": 0.6824256485827469,
+          "reference": null,
+          "native": 0.5656503545466108
+        },
+        {
+          "round": 3,
+          "t": 0.6039420718734916,
+          "pos": 0.6466352015983149,
+          "reference": 0.6476123594862794,
+          "native": null
+        },
+        {
+          "round": 4,
+          "t": 0.7278220065338216,
+          "pos": 0.5763858613415934,
+          "reference": 1.0008355207703818,
+          "native": null
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 500,
+      "tau": 27.5,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 2606,
+      "update_total": 2590,
+      "update_same": 2576,
+      "update_parity": 0.9945945945945946,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 0,
+      "exact_decision_round_rate": 0.0,
+      "mismatch_samples": [
+        {
+          "round": 0,
+          "t": 0.31513421175365197,
+          "pos": 0.5090491841424206,
+          "reference": null,
+          "native": 0.32450858251494363
+        },
+        {
+          "round": 0,
+          "t": 0.3171975745059876,
+          "pos": 0.5096845583679221,
+          "reference": null,
+          "native": 0.32466211625498825
+        },
+        {
+          "round": 0,
+          "t": 0.31933125303112986,
+          "pos": 0.5013363727520123,
+          "reference": null,
+          "native": 0.3248455917038695
+        },
+        {
+          "round": 0,
+          "t": 1.4827843560721545,
+          "pos": 0.23156875091043672,
+          "reference": 1.819681713874329,
+          "native": null
+        },
+        {
+          "round": 1,
+          "t": 0.24976151546639877,
+          "pos": 0.7385051134320294,
+          "reference": null,
+          "native": 0.25945322444092955
+        },
+        {
+          "round": 1,
+          "t": 0.2515794714823294,
+          "pos": 0.7235312892592468,
+          "reference": null,
+          "native": 0.26003690146819314
+        },
+        {
+          "round": 1,
+          "t": 0.25346494119353313,
+          "pos": 0.7235105580901995,
+          "reference": null,
+          "native": 0.2593188164832143
+        },
+        {
+          "round": 1,
+          "t": 1.5962188411202627,
+          "pos": 0.2787346722979599,
+          "reference": 2.033921861043173,
+          "native": null
+        },
+        {
+          "round": 2,
+          "t": 0.6223531860130793,
+          "pos": 0.4872735339561252,
+          "reference": 0.7952598906906665,
+          "native": null
+        },
+        {
+          "round": 3,
+          "t": 0.9835986941715184,
+          "pos": 0.6423582006127438,
+          "reference": 1.4219922245666212,
+          "native": null
+        },
+        {
+          "round": 4,
+          "t": 0.251119259683846,
+          "pos": 0.3087001409973272,
+          "reference": null,
+          "native": 0.2606869294556322
+        },
+        {
+          "round": 4,
+          "t": 0.25310802535816423,
+          "pos": 0.30470341060236444,
+          "reference": null,
+          "native": 0.26056424842322823
+        },
+        {
+          "round": 4,
+          "t": 0.2551696541473635,
+          "pos": 0.3043263010880964,
+          "reference": null,
+          "native": 0.26055831371329896
+        },
+        {
+          "round": 4,
+          "t": 0.9297709078687952,
+          "pos": 0.8066114684974732,
+          "reference": 1.1684709943695895,
+          "native": null
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 500,
+      "tau": 50,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 2464,
+      "update_total": 2448,
+      "update_same": 2437,
+      "update_parity": 0.9955065359477124,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 0,
+      "exact_decision_round_rate": 0.0,
+      "mismatch_samples": [
+        {
+          "round": 0,
+          "t": 0.31513421175365197,
+          "pos": 0.5090491841424206,
+          "reference": null,
+          "native": 0.32450858251494363
+        },
+        {
+          "round": 0,
+          "t": 0.3171975745059876,
+          "pos": 0.5096845583679221,
+          "reference": null,
+          "native": 0.32466211625498825
+        },
+        {
+          "round": 0,
+          "t": 0.31933125303112986,
+          "pos": 0.5013363727520123,
+          "reference": null,
+          "native": 0.3248455917038695
+        },
+        {
+          "round": 0,
+          "t": 1.4827843560721545,
+          "pos": 0.23156875091043672,
+          "reference": 1.819681713874329,
+          "native": null
+        },
+        {
+          "round": 1,
+          "t": 0.28185982280082694,
+          "pos": 0.7132428097777254,
+          "reference": null,
+          "native": 0.2917386011482905
+        },
+        {
+          "round": 1,
+          "t": 0.2836913130155756,
+          "pos": 0.7000338253040569,
+          "reference": null,
+          "native": 0.29165331367391656
+        },
+        {
+          "round": 1,
+          "t": 0.2855945063015352,
+          "pos": 0.6973949218082701,
+          "reference": null,
+          "native": 0.2911014193310416
+        },
+        {
+          "round": 1,
+          "t": 1.5658945354010234,
+          "pos": 0.26598976514125794,
+          "reference": 2.003737543869847,
+          "native": null
+        },
+        {
+          "round": 2,
+          "t": 0.6049271978679824,
+          "pos": 0.6550138340492707,
+          "reference": 0.7496664248875503,
+          "native": null
+        },
+        {
+          "round": 3,
+          "t": 0.6031269080668533,
+          "pos": 0.4694503804001112,
+          "reference": 0.8487856669679218,
+          "native": null
+        },
+        {
+          "round": 4,
+          "t": 1.0104507085862637,
+          "pos": 0.12518721638461394,
+          "reference": 1.2170768913888654,
+          "native": null
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 500,
+      "tau": 80,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 2477,
+      "update_total": 2461,
+      "update_same": 2443,
+      "update_parity": 0.9926859000406338,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 0,
+      "exact_decision_round_rate": 0.0,
+      "mismatch_samples": [
+        {
+          "round": 0,
+          "t": 0.31513421175365197,
+          "pos": 0.5090491841424206,
+          "reference": null,
+          "native": 0.32450858251494363
+        },
+        {
+          "round": 0,
+          "t": 0.3171975745059876,
+          "pos": 0.5096845583679221,
+          "reference": null,
+          "native": 0.32466211625498825
+        },
+        {
+          "round": 0,
+          "t": 0.31933125303112986,
+          "pos": 0.5013363727520123,
+          "reference": null,
+          "native": 0.3248455917038695
+        },
+        {
+          "round": 0,
+          "t": 1.4827843560721545,
+          "pos": 0.23156875091043672,
+          "reference": 1.819681713874329,
+          "native": null
+        },
+        {
+          "round": 1,
+          "t": 0.30144823456675746,
+          "pos": 0.689357125861562,
+          "reference": null,
+          "native": 0.31112205081591376
+        },
+        {
+          "round": 1,
+          "t": 0.303648009447663,
+          "pos": 0.6887364660817625,
+          "reference": null,
+          "native": 0.310990630387035
+        },
+        {
+          "round": 1,
+          "t": 0.305613811805266,
+          "pos": 0.687116283362509,
+          "reference": null,
+          "native": 0.3108425141220135
+        },
+        {
+          "round": 1,
+          "t": 1.5536611187073726,
+          "pos": 0.2537774446207865,
+          "reference": 1.9795545296823511,
+          "native": null
+        },
+        {
+          "round": 2,
+          "t": 0.6016632292299786,
+          "pos": 0.45018475646526024,
+          "reference": null,
+          "native": 0.6104355617401455
+        },
+        {
+          "round": 2,
+          "t": 0.6037567346756335,
+          "pos": 0.44757937288061317,
+          "reference": null,
+          "native": 0.6106092732311251
+        },
+        {
+          "round": 2,
+          "t": 0.6058656702676348,
+          "pos": 0.4359960012486615,
+          "reference": null,
+          "native": 0.6108095431933933
+        },
+        {
+          "round": 2,
+          "t": 0.6301092667861956,
+          "pos": 0.47850505385238584,
+          "reference": 0.6331013158022751,
+          "native": null
+        },
+        {
+          "round": 3,
+          "t": 0.608373074107559,
+          "pos": 0.2990920333625334,
+          "reference": 0.7249065892588651,
+          "native": null
+        },
+        {
+          "round": 4,
+          "t": 0.5157126305791021,
+          "pos": 0.5420324539517739,
+          "reference": null,
+          "native": 0.5249683082279545
+        },
+        {
+          "round": 4,
+          "t": 0.517696787984066,
+          "pos": 0.542254215503345,
+          "reference": null,
+          "native": 0.5250983687828581
+        },
+        {
+          "round": 4,
+          "t": 0.5195260865952861,
+          "pos": 0.5445224516068988,
+          "reference": null,
+          "native": 0.5253815784443601
+        },
+        {
+          "round": 4,
+          "t": 0.521591684143132,
+          "pos": 0.5457445622666287,
+          "reference": null,
+          "native": 0.5257669515496004
+        },
+        {
+          "round": 4,
+          "t": 1.0408113915540596,
+          "pos": 0.1632823403695239,
+          "reference": 1.1828231235344302,
+          "native": null
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "cells": 20,
+    "rounds": 100,
+    "reference_hits": 100,
+    "reference_no_press": 0,
+    "update_total": 19333,
+    "update_same": 19114,
+    "rounds_compared": 100,
+    "exact_decision_rounds": 0,
+    "wall_seconds": 22.224438190460205,
+    "update_parity": 0.9886722184865256,
+    "exact_decision_round_rate": 0.0
+  },
+  "bench_lock_after": [
+    true,
+    "350d30c5435b3c5f81b1735af8cccba8196a68ba7dbfbe14598ffaa7796a59e3"
+  ],
+  "bench_unchanged": true
+}

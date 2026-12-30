@@ -1,0 +1,7 @@
+py-a82 baseline            grid=sub seeds=1,2,3 matches=4
+  TOTAL 1195/1200 = 99.58 %   no-press 0   oracle 100.00 %   per R: 30:99.17  60:99.58  120:99.58  240:100.00  500:99.58   agent cpu 517 us/update   wall 124 s
+c-v2 (current exe)         grid=sub seeds=1,2,3 matches=4
+  TOTAL 1189/1200 = 99.08 %   no-press 2   oracle 100.00 %   per R: 30:97.92  60:99.17  120:100.00  240:99.58  500:98.75   agent cpu 32 us/update   wall 8 s
+py-a82 baseline            grid=g4 seeds=1,2 matches=10
+  TOTAL 2396/2400 = 99.83 %   no-press 0   oracle 100.00 %   per R: 60:99.67  120:99.83  144:99.83  240:100.00   agent cpu 540 us/update   wall 183 s
+AB_DONE

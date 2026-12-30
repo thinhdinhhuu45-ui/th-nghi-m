@@ -1,0 +1,10 @@
+{
+  "events": 281,
+  "update_total": 265,
+  "update_same": 265,
+  "update_parity": 1.0,
+  "rounds_compared": 5,
+  "exact_decision_rounds": 5,
+  "exact_decision_round_rate": 1.0,
+  "mismatch_samples": []
+}

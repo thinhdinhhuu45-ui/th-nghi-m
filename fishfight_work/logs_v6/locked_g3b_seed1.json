@@ -1,0 +1,300 @@
+{
+  "label": "locked_g3b",
+  "backend": "python",
+  "agent": "/home/user/th-nghi-m/fishfight_work/v6/reference/agent_locked.py",
+  "agent_sha256": "9f97f4e4042015b681e521d8e27a147489502457cab52f28cdf55bf838d2e894",
+  "grid": "sub",
+  "seeds": [
+    1
+  ],
+  "matches": 1,
+  "seed": 1,
+  "outlier": 0.0,
+  "fpsdrop": false,
+  "dedup": false,
+  "tau_shift": null,
+  "bench_lock_before": [
+    true,
+    "350d30c5435b3c5f81b1735af8cccba8196a68ba7dbfbe14598ffaa7796a59e3"
+  ],
+  "cells": [
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 30,
+      "tau": 5,
+      "rounds": 5,
+      "hits": 5,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 5
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 30,
+      "tau": 27.5,
+      "rounds": 5,
+      "hits": 5,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 5
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 30,
+      "tau": 50,
+      "rounds": 5,
+      "hits": 5,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 5
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 30,
+      "tau": 80,
+      "rounds": 5,
+      "hits": 5,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 5
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 60,
+      "tau": 5,
+      "rounds": 5,
+      "hits": 5,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 5
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 60,
+      "tau": 27.5,
+      "rounds": 5,
+      "hits": 5,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 5
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 60,
+      "tau": 50,
+      "rounds": 5,
+      "hits": 5,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 5
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 60,
+      "tau": 80,
+      "rounds": 5,
+      "hits": 5,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 5
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 120,
+      "tau": 5,
+      "rounds": 5,
+      "hits": 5,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 5
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 120,
+      "tau": 27.5,
+      "rounds": 5,
+      "hits": 5,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 5
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 120,
+      "tau": 50,
+      "rounds": 5,
+      "hits": 5,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 5
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 120,
+      "tau": 80,
+      "rounds": 5,
+      "hits": 5,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 5
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 240,
+      "tau": 5,
+      "rounds": 5,
+      "hits": 5,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 5
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 240,
+      "tau": 27.5,
+      "rounds": 5,
+      "hits": 5,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 5
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 240,
+      "tau": 50,
+      "rounds": 5,
+      "hits": 5,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 5
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 240,
+      "tau": 80,
+      "rounds": 5,
+      "hits": 5,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 5
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 500,
+      "tau": 5,
+      "rounds": 5,
+      "hits": 5,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 5
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 500,
+      "tau": 27.5,
+      "rounds": 5,
+      "hits": 5,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 5
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 500,
+      "tau": 50,
+      "rounds": 5,
+      "hits": 5,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 5
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 500,
+      "tau": 80,
+      "rounds": 5,
+      "hits": 5,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 5
+    }
+  ],
+  "totals": {
+    "rounds": 100,
+    "hits": 100,
+    "no_press": 0,
+    "oracle": 100,
+    "presses": 100
+  },
+  "mean_hit": 1.0,
+  "no_press_rate": 0.0,
+  "oracle_rate": 1.0,
+  "agent_cpu_us_per_update": 1034.6773035751598,
+  "wall_seconds": 20.430002689361572,
+  "convergence": {
+    "seed": 1,
+    "n_trials": 200,
+    "hit_after_shift": [
+      0.81,
+      0.865,
+      0.85,
+      0.91,
+      0.935,
+      0.93,
+      0.945,
+      0.94,
+      0.96,
+      0.955,
+      0.97,
+      0.985,
+      0.995,
+      0.99,
+      0.975
+    ],
+    "tau_err_ms_median": [
+      28.15,
+      26.26,
+      24.59,
+      22.56,
+      19.19,
+      17.29,
+      15.71,
+      13.27,
+      12.03,
+      10.65,
+      9.84,
+      9.07,
+      8.16,
+      7.3,
+      6.48
+    ],
+    "recovery_rounds_p98": 15.0,
+    "recovery_rounds_mean": 3.37,
+    "rounds_to_98pct": null
+  },
+  "bench_lock_after": [
+    true,
+    "350d30c5435b3c5f81b1735af8cccba8196a68ba7dbfbe14598ffaa7796a59e3"
+  ],
+  "bench_unchanged": true
+}

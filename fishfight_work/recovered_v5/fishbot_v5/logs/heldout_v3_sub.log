@@ -1,0 +1,2 @@
+v3_heldout_sub             grid=sub seeds=7,8,9,10 matches=4
+  TOTAL 1595/1600 = 99.69 %   no-press 1   oracle 100.00 %   per R: 30:99.69  60:99.69  120:99.69  240:99.38  500:100.00   agent cpu 56 us/update   wall 17 s

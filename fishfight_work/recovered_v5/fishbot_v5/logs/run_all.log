@@ -1,0 +1,24 @@
+[PASS] compile harness (gcc)        0 warnings
+[PASS] compile Windows exe (zig)    FishFight_Bot_v3.exe 79360 B
+[PASS] main loop calls every module 49 functions reachable from main()
+[PASS] exe input = SendInput only, no injection API SendInput present; imports: GDI32 USER32 WINMM KERNEL32 + UCRT; dwmapi/avrt loaded dynamically
+[PASS] every core function executes gcov: all core functions ran (vision + agent)
+ORIG   8/8 OK   needle |err| median 0.01 px   find 0.8 ms  measure 0.21 ms (max 0.42)
+TRAN   8/8 OK   needle |err| median 0.01 px   find 2.2 ms  measure 0.21 ms (max 0.37)
+DIM45  8/8 OK   needle |err| median 0.01 px   find 0.8 ms  measure 0.23 ms (max 0.36)
+DIM30  8/8 OK   needle |err| median 0.02 px   find 0.7 ms  measure 0.22 ms (max 0.35)
+WHITE  6/8 OK   needle |err| median 0.17 px   find 0.8 ms  measure 0.22 ms (max 0.40)
+       itemlevel_slap.png BAD eN=20.06/2.6 ez=-/4.0
+       yt_1sVTcXHxxqU.jpg BAD eN=137.50/3.3 ez=31.0/1.5
+negatives: NEG 0/77 FP, NEGD 0/77 FP, NEGT 0/77 FP
+REAL_IMAGES_GATE PASS
+[PASS] real/distorted images + negatives per-frame latency (locked strip): measure 0.21 ms avg, 0.42 ms max; search 0.8 ms
+[PASS] sub-pixel translation scan   median residual 0.019 px (whole-pixel ~0.29)
+[PASS] sim baseline 30-500 Hz       200/200 = 100.00 % (need >= 98.0)  agent 34 us/update
+[PASS] sim FPS halves mid-round     199/200 = 99.50 % (need >= 97.0)  agent 34 us/update
+[PASS] sim 2 % single-sample noise  199/200 = 99.50 % (need >= 97.0)  agent 40 us/update
+[PASS] sim latency jump +30 ms      396/400 = 99.00 % (need >= 95.0)  agent 40 us/update
+      tau shift +30 ms at match 1 round 2: before 100.00 % | rounds after shift: #0 100% #1 95% #2 95% #3 100% #4 100% #5 100% #6 95% #7 95%
+[PASS] locked bench unchanged       verify OK 350d30c5435b3c5f81b1735af8cccba8196a68ba7dbfbe14598ffaa7796a59e3
+
+RUN_ALL PASS  (12 checks, 0 failed, 115 s)

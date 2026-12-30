@@ -1,0 +1,2 @@
+v5_heldout                 grid=g4 seeds=7,8,9,10 matches=10
+  TOTAL 4784/4800 = 99.67 %   no-press 1   oracle 100.00 %   per R: 60:99.67  120:99.50  144:99.83  240:99.67   agent cpu 65 us/update   wall 41 s

@@ -1,0 +1,5 @@
+c                          grid=g4 seeds=1,2,3,4,5,6 matches=10
+  TOTAL 7172/7200 = 99.61 %   no-press 0   oracle 100.00 %   per R: 60:99.39  120:99.61  144:99.67  240:99.78   agent cpu 58 us/update   wall 57 s
+dev_baseline seeds=[1, 2, 3, 4, 5, 6] modes=60,120,drops,uncapped: 7172/7200 hit = 99.61 %
+  misses by (mode, round): 120 r4:1/432  60 r4:7/432  drops r1:1/288  drops r3:4/288  drops r4:15/288
+  misses by (mode, read Hz): 120@144:1  60@60:4  60@120:2  60@144:1  drops@60:7  drops@120:5  drops@144:4  drops@240:4

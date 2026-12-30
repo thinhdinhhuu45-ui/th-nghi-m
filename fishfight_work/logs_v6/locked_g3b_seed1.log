@@ -1,0 +1,24 @@
+locked_g3b seed=1 R=30 tau=5: 5/5 no_press=0
+locked_g3b seed=1 R=30 tau=27.5: 5/5 no_press=0
+locked_g3b seed=1 R=30 tau=50: 5/5 no_press=0
+locked_g3b seed=1 R=30 tau=80: 5/5 no_press=0
+locked_g3b seed=1 R=60 tau=5: 5/5 no_press=0
+locked_g3b seed=1 R=60 tau=27.5: 5/5 no_press=0
+locked_g3b seed=1 R=60 tau=50: 5/5 no_press=0
+locked_g3b seed=1 R=60 tau=80: 5/5 no_press=0
+locked_g3b seed=1 R=120 tau=5: 5/5 no_press=0
+locked_g3b seed=1 R=120 tau=27.5: 5/5 no_press=0
+locked_g3b seed=1 R=120 tau=50: 5/5 no_press=0
+locked_g3b seed=1 R=120 tau=80: 5/5 no_press=0
+locked_g3b seed=1 R=240 tau=5: 5/5 no_press=0
+locked_g3b seed=1 R=240 tau=27.5: 5/5 no_press=0
+locked_g3b seed=1 R=240 tau=50: 5/5 no_press=0
+locked_g3b seed=1 R=240 tau=80: 5/5 no_press=0
+locked_g3b seed=1 R=500 tau=5: 5/5 no_press=0
+locked_g3b seed=1 R=500 tau=27.5: 5/5 no_press=0
+locked_g3b seed=1 R=500 tau=50: 5/5 no_press=0
+locked_g3b seed=1 R=500 tau=80: 5/5 no_press=0
+  [G3b] hit rate by round after latency shift: 81.0 86.5 85.0 91.0 93.5 93.0 94.5 94.0 96.0 95.5 97.0 98.5 99.5 99.0 97.5
+  [G3b] |tau_hat - tau| median ms by round   : 28.15 26.26 24.59 22.56 19.19 17.29 15.71 13.27 12.03 10.65 9.84 9.07 8.16 7.3 6.48
+  [G3b] rounds to >=98%: None   recovery rounds mean 3.37 p98 15.0
+{"label": "locked_g3b", "backend": "python", "totals": {"rounds": 100, "hits": 100, "no_press": 0, "oracle": 100, "presses": 100}, "mean_hit": 1.0, "no_press_rate": 0.0, "oracle_rate": 1.0, "agent_cpu_us_per_update": 1034.6773035751598, "wall_seconds": 20.430002689361572, "bench_unchanged": true}

@@ -1,0 +1,50 @@
+### vround=0 gate=0 refine=0
+ideal human (sd 0, bias 0) @60Hz t40 s1   51/60   =  85.0 %   r0: 92% r1:100% r2: 83% r3:100% r4: 50% | R: start +30 -> end +50 ms (after 10 rounds +53) | median press error -7 ms
+ideal human (sd 0, bias 0) @144Hz t28 s1   58/60   =  96.7 %   r0:100% r1:100% r2:100% r3: 92% r4: 92% | R: start +30 -> end +30 ms (after 10 rounds +37) | median press error -4 ms
+good player  (sd 20 ms, bias -40) @60Hz t40 s1   52/60   =  86.7 %   r0:100% r1:100% r2: 92% r3: 75% r4: 67% | R: start +30 -> end +10 ms (after 10 rounds -10) | median press error -7 ms
+good player  (sd 20 ms, bias -40) @144Hz t28 s1   51/60   =  85.0 %   r0:100% r1: 92% r2:100% r3: 75% r4: 58% | R: start +30 -> end -0 ms (after 10 rounds -4) | median press error -2 ms
+casual player (sd 35 ms, bias +30) @60Hz t40 s1   47/60   =  78.3 %   r0:100% r1:100% r2: 92% r3: 67% r4: 33% | R: start +30 -> end +76 ms (after 10 rounds +86) | median press error -4 ms
+casual player (sd 35 ms, bias +30) @144Hz t28 s1   52/60   =  86.7 %   r0:100% r1:100% r2:100% r3:100% r4: 33% | R: start +30 -> end +59 ms (after 10 rounds +67) | median press error -3 ms
+slow/early    (sd 50 ms, bias -80) @60Hz t40 s1   47/60   =  78.3 %   r0: 92% r1:100% r2: 83% r3: 67% r4: 50% | R: start +30 -> end -34 ms (after 10 rounds -28) | median press error -3 ms
+slow/early    (sd 50 ms, bias -80) @144Hz t28 s1   43/60   =  71.7 %   r0:100% r1:100% r2: 83% r3: 58% r4: 17% | R: start +30 -> end -35 ms (after 10 rounds -46) | median press error -7 ms
+ALL 401/480 = 83.5 %
+### vround=1 gate=1 refine=0
+ideal human (sd 0, bias 0) @60Hz t40 s1   57/60   =  95.0 %   r0:100% r1: 92% r2:100% r3:100% r4: 83% | R: start +30 -> end +48 ms (after 10 rounds +59) | median press error -4 ms
+ideal human (sd 0, bias 0) @144Hz t28 s1   57/60   =  95.0 %   r0:100% r1:100% r2: 92% r3: 92% r4: 92% | R: start +30 -> end +36 ms (after 10 rounds +38) | median press error -4 ms
+good player  (sd 20 ms, bias -40) @60Hz t40 s1   52/60   =  86.7 %   r0: 92% r1: 92% r2:100% r3:100% r4: 50% | R: start +30 -> end +8 ms (after 10 rounds +4) | median press error +3 ms
+good player  (sd 20 ms, bias -40) @144Hz t28 s1   55/60   =  91.7 %   r0:100% r1:100% r2:100% r3: 92% r4: 67% | R: start +30 -> end -12 ms (after 10 rounds -6) | median press error -4 ms
+casual player (sd 35 ms, bias +30) @60Hz t40 s1   44/60   =  73.3 %   r0: 92% r1: 83% r2: 75% r3: 75% r4: 42% | R: start +30 -> end +87 ms (after 10 rounds +77) | median press error +0 ms
+casual player (sd 35 ms, bias +30) @144Hz t28 s1   53/60   =  88.3 %   r0:100% r1:100% r2: 92% r3: 92% r4: 58% | R: start +30 -> end +53 ms (after 10 rounds +63) | median press error -2 ms
+slow/early    (sd 50 ms, bias -80) @60Hz t40 s1   47/60   =  78.3 %   r0:100% r1: 92% r2: 83% r3: 75% r4: 42% | R: start +30 -> end +5 ms (after 10 rounds -35) | median press error -0 ms
+slow/early    (sd 50 ms, bias -80) @144Hz t28 s1   44/60   =  73.3 %   r0:100% r1: 75% r2: 75% r3: 83% r4: 33% | R: start +30 -> end -66 ms (after 10 rounds -51) | median press error -12 ms
+ALL 409/480 = 85.2 %
+### vround=1 gate=1 refine=1
+ideal human (sd 0, bias 0) @60Hz t40 s1   60/60   = 100.0 %   r0:100% r1:100% r2:100% r3:100% r4:100% | R: start +30 -> end +50 ms (after 10 rounds +57) | median press error -2 ms
+ideal human (sd 0, bias 0) @144Hz t28 s1   57/60   =  95.0 %   r0:100% r1:100% r2: 92% r3: 92% r4: 92% | R: start +30 -> end +35 ms (after 10 rounds +44) | median press error -3 ms
+good player  (sd 20 ms, bias -40) @60Hz t40 s1   56/60   =  93.3 %   r0:100% r1:100% r2:100% r3:100% r4: 67% | R: start +30 -> end +9 ms (after 10 rounds +5) | median press error +3 ms
+good player  (sd 20 ms, bias -40) @144Hz t28 s1   57/60   =  95.0 %   r0:100% r1:100% r2:100% r3:100% r4: 75% | R: start +30 -> end +4 ms (after 10 rounds -7) | median press error -1 ms
+casual player (sd 35 ms, bias +30) @60Hz t40 s1   49/60   =  81.7 %   r0:100% r1:100% r2: 83% r3: 92% r4: 33% | R: start +30 -> end +86 ms (after 10 rounds +72) | median press error +3 ms
+casual player (sd 35 ms, bias +30) @144Hz t28 s1   48/60   =  80.0 %   r0:100% r1:100% r2: 75% r3: 67% r4: 58% | R: start +30 -> end +72 ms (after 10 rounds +62) | median press error -4 ms
+slow/early    (sd 50 ms, bias -80) @60Hz t40 s1   45/60   =  75.0 %   r0:100% r1: 83% r2: 75% r3: 75% r4: 42% | R: start +30 -> end -52 ms (after 10 rounds -37) | median press error -2 ms
+slow/early    (sd 50 ms, bias -80) @144Hz t28 s1   46/60   =  76.7 %   r0:100% r1: 92% r2: 75% r3: 75% r4: 42% | R: start +30 -> end -64 ms (after 10 rounds -54) | median press error -7 ms
+ALL 418/480 = 87.1 %
+### vround=1 gate=1 refine=1 human=last
+ideal human (sd 0, bias 0) @60Hz t40 s1   60/60   = 100.0 %   r0:100% r1:100% r2:100% r3:100% r4:100% | R: start +30 -> end +52 ms (after 10 rounds +48) | median press error -2 ms
+ideal human (sd 0, bias 0) @144Hz t28 s1   59/60   =  98.3 %   r0:100% r1:100% r2:100% r3: 92% r4:100% | R: start +30 -> end +37 ms (after 10 rounds +42) | median press error -3 ms
+good player  (sd 20 ms, bias -40) @60Hz t40 s1   53/60   =  88.3 %   r0: 92% r1: 92% r2: 92% r3: 92% r4: 75% | R: start +30 -> end +16 ms (after 10 rounds +7) | median press error -5 ms
+good player  (sd 20 ms, bias -40) @144Hz t28 s1   57/60   =  95.0 %   r0:100% r1:100% r2:100% r3:100% r4: 75% | R: start +30 -> end -9 ms (after 10 rounds -9) | median press error -3 ms
+casual player (sd 35 ms, bias +30) @60Hz t40 s1   47/60   =  78.3 %   r0:100% r1:100% r2: 92% r3: 83% r4: 17% | R: start +30 -> end +90 ms (after 10 rounds +80) | median press error -2 ms
+casual player (sd 35 ms, bias +30) @144Hz t28 s1   50/60   =  83.3 %   r0:100% r1:100% r2:100% r3: 83% r4: 33% | R: start +30 -> end +66 ms (after 10 rounds +58) | median press error -1 ms
+slow/early    (sd 50 ms, bias -80) @60Hz t40 s1   45/60   =  75.0 %   r0:100% r1:100% r2: 83% r3: 67% r4: 25% | R: start +30 -> end -28 ms (after 10 rounds -39) | median press error -4 ms
+slow/early    (sd 50 ms, bias -80) @144Hz t28 s1   46/60   =  76.7 %   r0:100% r1:100% r2: 75% r3: 83% r4: 25% | R: start +30 -> end -47 ms (after 10 rounds -53) | median press error -3 ms
+ALL 417/480 = 86.9 %
+### vround=1 gate=1 refine=1 dt=0.30
+ideal human (sd 0, bias 0) @60Hz t40 s1   60/60   = 100.0 %   r0:100% r1:100% r2:100% r3:100% r4:100% | R: start +30 -> end +50 ms (after 10 rounds +59) | median press error -2 ms
+ideal human (sd 0, bias 0) @144Hz t28 s1   58/60   =  96.7 %   r0:100% r1:100% r2:100% r3: 92% r4: 92% | R: start +30 -> end +45 ms (after 10 rounds +40) | median press error -2 ms
+good player  (sd 20 ms, bias -40) @60Hz t40 s1   54/60   =  90.0 %   r0:100% r1: 92% r2:100% r3: 92% r4: 67% | R: start +30 -> end +14 ms (after 10 rounds +4) | median press error +1 ms
+good player  (sd 20 ms, bias -40) @144Hz t28 s1   53/60   =  88.3 %   r0:100% r1:100% r2:100% r3: 92% r4: 50% | R: start +30 -> end +1 ms (after 10 rounds -7) | median press error +1 ms
+casual player (sd 35 ms, bias +30) @60Hz t40 s1   52/60   =  86.7 %   r0:100% r1:100% r2:100% r3: 67% r4: 67% | R: start +30 -> end +65 ms (after 10 rounds +80) | median press error -0 ms
+casual player (sd 35 ms, bias +30) @144Hz t28 s1   48/60   =  80.0 %   r0:100% r1:100% r2: 92% r3: 75% r4: 33% | R: start +30 -> end +48 ms (after 10 rounds +58) | median press error -2 ms
+slow/early    (sd 50 ms, bias -80) @60Hz t40 s1   46/60   =  76.7 %   r0:100% r1:100% r2: 83% r3: 67% r4: 33% | R: start +30 -> end -30 ms (after 10 rounds -39) | median press error -1 ms
+slow/early    (sd 50 ms, bias -80) @144Hz t28 s1   48/60   =  80.0 %   r0:100% r1:100% r2: 83% r3: 67% r4: 50% | R: start +30 -> end -62 ms (after 10 rounds -49) | median press error -12 ms
+ALL 419/480 = 87.3 %

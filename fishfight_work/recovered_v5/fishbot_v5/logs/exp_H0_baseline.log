@@ -1,0 +1,2 @@
+c                          grid=g4 seeds=1,2,3,4,5,6 matches=10
+  TOTAL 7172/7200 = 99.61 %   no-press 0   oracle 100.00 %   per R: 60:99.39  120:99.61  144:99.67  240:99.78   agent cpu 59 us/update   wall 58 s

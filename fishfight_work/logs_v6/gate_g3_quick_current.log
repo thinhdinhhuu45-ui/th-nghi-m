@@ -1,0 +1,5 @@
+[LOCK] benchmark hash verified: 350d30c5435b3c5f81b1735a
+== Gate 3: physics grid (7 x 7 cells, 4 matches/cell)
+  [G3] R=  30 Hz  mean hit 100.000%  worst 100.000%  (11s)
+  [G3] R=  60 Hz  mean hit 99.286%  worst 95.000%  (21s)
+  [G3] R= 100 Hz  mean hit 100.000%  worst 100.000%  (36s)

@@ -1,0 +1,4 @@
+c-v3 fit0.5s/chg0.1s       grid=g4 seeds=1,2,3,4 matches=10
+  TOTAL 4775/4800 = 99.48 %   no-press 0   oracle 100.00 %   per R: 60:99.17  120:99.75  144:99.58  240:99.42   agent cpu 36 us/update   wall 24 s
+c-v3 fit0.5s/chg0.1s       grid=sub seeds=1,2,3 matches=4
+  TOTAL 1190/1200 = 99.17 %   no-press 2   oracle 100.00 %   per R: 30:97.92  60:99.17  120:100.00  240:99.58  500:99.17   agent cpu 37 us/update   wall 9 s

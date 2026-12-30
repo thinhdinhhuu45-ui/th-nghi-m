@@ -1,0 +1,266 @@
+{
+ "fandom_FishFightBar.png": {
+  "bar_x": [
+   9,
+   59
+  ],
+  "bar_y": [
+   18,
+   566
+  ],
+  "needle_band": [
+   389,
+   401
+  ],
+  "needle_y": 394.96,
+  "needle_pos": 0.6879,
+  "zone": [
+   298,
+   374
+  ],
+  "zone_pos": [
+   0.5109,
+   0.6515
+  ],
+  "zone_flags": [
+   "ok",
+   "ok"
+  ],
+  "bar_len_px": 548,
+  "img_wh": [
+   70,
+   577
+  ]
+ },
+ "gamersberg_bar.webp": {
+  "bar_x": [
+   3,
+   18
+  ],
+  "bar_y": [
+   6,
+   177
+  ],
+  "needle_band": [
+   122,
+   125
+  ],
+  "needle_y": 123.47,
+  "needle_pos": 0.687,
+  "zone": [
+   94,
+   116
+  ],
+  "zone_pos": [
+   0.5146,
+   0.6491
+  ],
+  "zone_flags": [
+   "ok",
+   "ok"
+  ],
+  "bar_len_px": 171,
+  "img_wh": [
+   22,
+   181
+  ]
+ },
+ "spot_ui.jpg": {
+  "bar_x": [
+   947,
+   979
+  ],
+  "bar_y": [
+   179,
+   549
+  ],
+  "needle_band": [
+   470,
+   478
+  ],
+  "needle_y": 473.79,
+  "needle_pos": 0.7967,
+  "zone": [
+   317,
+   395
+  ],
+  "zone_pos": [
+   0.373,
+   0.5865
+  ],
+  "zone_flags": [
+   "ok",
+   "ok"
+  ],
+  "bar_len_px": 370,
+  "img_wh": [
+   1200,
+   675
+  ]
+ },
+ "deltias_slapping.jpg": {
+  "bar_x": [
+   1516,
+   1566
+  ],
+  "bar_y": [
+   264,
+   873
+  ],
+  "needle_band": [
+   576,
+   590
+  ],
+  "needle_y": 583.01,
+  "needle_pos": 0.5238,
+  "zone": [
+   550,
+   591
+  ],
+  "zone_pos": [
+   0.4696,
+   0.5386
+  ],
+  "zone_flags": [
+   "ok",
+   "occluded"
+  ],
+  "bar_len_px": 609,
+  "img_wh": [
+   1920,
+   1080
+  ]
+ },
+ "itemlevel_slap.png": {
+  "bar_x": [
+   1052,
+   1088
+  ],
+  "bar_y": [
+   134,
+   567
+  ],
+  "needle_band": [
+   388,
+   395
+  ],
+  "needle_y": 391.18,
+  "needle_pos": 0.5939,
+  "zone": [
+   372,
+   391
+  ],
+  "zone_pos": [
+   0.5497,
+   0.5958
+  ],
+  "zone_flags": [
+   "ok",
+   "occluded"
+  ],
+  "bar_len_px": 433,
+  "img_wh": [
+   1281,
+   656
+  ]
+ },
+ "yt_EbJdNBxwwec.jpg": {
+  "bar_x": [
+   1057,
+   1096
+  ],
+  "bar_y": [
+   130,
+   598
+  ],
+  "needle_band": [
+   276,
+   286
+  ],
+  "needle_y": 281.1,
+  "needle_pos": 0.3229,
+  "zone": [
+   248,
+   406
+  ],
+  "zone_pos": [
+   0.2521,
+   0.5919
+  ],
+  "zone_flags": [
+   "ok",
+   "ok"
+  ],
+  "bar_len_px": 468,
+  "img_wh": [
+   1280,
+   720
+  ]
+ },
+ "yt_VfvcXpnss4k.jpg": {
+  "bar_x": [
+   1156,
+   1210
+  ],
+  "bar_y": [
+   73,
+   663
+  ],
+  "needle_band": [
+   385,
+   402
+  ],
+  "needle_y": 393.44,
+  "needle_pos": 0.5431,
+  "zone": [
+   371,
+   417
+  ],
+  "zone_pos": [
+   0.5051,
+   0.5847
+  ],
+  "zone_flags": [
+   "ok",
+   "ok"
+  ],
+  "bar_len_px": 590,
+  "img_wh": [
+   1280,
+   720
+  ]
+ },
+ "yt_1sVTcXHxxqU.jpg": {
+  "bar_x": [
+   1123,
+   1171
+  ],
+  "bar_y": [
+   154,
+   697
+  ],
+  "needle_band": [
+   385,
+   397
+  ],
+  "needle_y": 390.87,
+  "needle_pos": 0.4362,
+  "zone": [
+   367,
+   519
+  ],
+  "zone_pos": [
+   0.3923,
+   0.674
+  ],
+  "zone_flags": [
+   "ok",
+   "ok"
+  ],
+  "bar_len_px": 543,
+  "img_wh": [
+   1280,
+   720
+  ]
+ }
+}

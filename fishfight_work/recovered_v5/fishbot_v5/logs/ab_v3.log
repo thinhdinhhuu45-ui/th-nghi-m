@@ -1,0 +1,119 @@
+c-v3 window+gate           grid=g4 seeds=1,2,3,4 matches=10
+  TOTAL 4775/4800 = 99.48 %   no-press 0   oracle 100.00 %   per R: 60:99.17  120:99.83  144:99.42  240:99.50   agent cpu 36 us/update   wall 25 s
+c-v3 window only (NO_GATE) grid=g4 seeds=1,2,3,4 matches=10
+  TOTAL 4775/4800 = 99.48 %   no-press 0   oracle 100.00 %   per R: 60:99.17  120:99.75  144:99.58  240:99.42   agent cpu 36 us/update   wall 25 s
+c-v3 window+gate           grid=sub seeds=1,2,3 matches=4
+  TOTAL 1185/1200 = 98.75 %   no-press 3   oracle 100.00 %   per R: 30:97.08  60:98.33  120:99.58  240:99.58  500:99.17   agent cpu 37 us/update   wall 8 s
+c-v3 lead+gate             grid=g4 seeds=1,2,3,4 matches=10
+  TOTAL 4763/4800 = 99.23 %   no-press 0   oracle 100.00 %   per R: 60:99.00  120:99.50  144:99.08  240:99.33   agent cpu 39 us/update   wall 26 s
+c-v3 lead only             grid=g4 seeds=1,2,3,4 matches=10
+  TOTAL 4764/4800 = 99.25 %   no-press 0   oracle 100.00 %   per R: 60:99.08  120:99.42  144:99.17  240:99.33   agent cpu 38 us/update   wall 25 s
+c-v3 no lead, gate         grid=g4 seeds=1,2,3,4 matches=10
+  TOTAL 4775/4800 = 99.48 %   no-press 0   oracle 100.00 %   per R: 60:99.17  120:99.83  144:99.42  240:99.50   agent cpu 37 us/update   wall 25 s
+c-v3 lead(tMin fixed)+gate grid=g4 seeds=1,2,3,4 matches=10
+  TOTAL 4766/4800 = 99.29 %   no-press 0   oracle 100.00 %   per R: 60:98.92  120:99.42  144:99.08  240:99.75   agent cpu 36 us/update   wall 25 s
+c-v3 lead(tMin fixed) only grid=g4 seeds=1,2,3,4 matches=10
+  TOTAL 4770/4800 = 99.38 %   no-press 0   oracle 100.00 %   per R: 60:99.17  120:99.33  144:99.25  240:99.75   agent cpu 34 us/update   wall 24 s
+c-v3 (time windows)        grid=sub seeds=4,5,6,7,8 matches=4
+  TOTAL 1989/2000 = 99.45 %   no-press 0   oracle 100.00 %   per R: 30:99.25  60:99.00  120:99.75  240:99.50  500:99.75   agent cpu 37 us/update   wall 15 s
+c-v2 (current exe)         grid=sub seeds=4,5,6,7,8 matches=4
+  TOTAL 1980/2000 = 99.00 %   no-press 1   oracle 100.00 %   per R: 30:99.25  60:99.00  120:99.50  240:98.50  500:98.75   agent cpu 38 us/update   wall 16 s
+=== MICRO TESTS 2026-12-29T11:18:09Z (needle mode 2, time windows) ===
+--- outlier=0.02
+c-v3 outlier=0.02          grid=sub seeds=1,2 matches=4 outlier=0.020
+  TOTAL 784/800 = 98.00 %   no-press 2   oracle 100.00 %   per R: 30:95.62  60:96.25  120:99.38  240:100.00  500:98.75   agent cpu 33 us/update   wall 8 s
+c-v2 outlier=0.02          grid=sub seeds=1,2 matches=4 outlier=0.020
+  TOTAL 784/800 = 98.00 %   no-press 1   oracle 100.00 %   per R: 30:95.62  60:96.25  120:99.38  240:100.00  500:98.75   agent cpu 35 us/update   wall 8 s
+--- fpsdrop=1
+c-v3 fpsdrop=1             grid=sub seeds=1,2 matches=4 fpsdrop
+  TOTAL 785/800 = 98.12 %   no-press 0   oracle 100.00 %   per R: 30:94.38  60:98.12  120:100.00  240:98.12  500:100.00   agent cpu 35 us/update   wall 5 s
+c-v2 fpsdrop=1             grid=sub seeds=1,2 matches=4 fpsdrop
+  TOTAL 784/800 = 98.00 %   no-press 0   oracle 100.00 %   per R: 30:94.38  60:98.12  120:100.00  240:98.12  500:99.38   agent cpu 36 us/update   wall 5 s
+--- dedup=1
+c-v3 dedup=1               grid=sub seeds=1,2 matches=4 dedup
+  TOTAL 788/800 = 98.50 %   no-press 2   oracle 100.00 %   per R: 30:98.12  60:98.75  120:100.00  240:98.12  500:97.50   agent cpu 38 us/update   wall 4 s
+c-v2 dedup=1               grid=sub seeds=1,2 matches=4 dedup
+  TOTAL 789/800 = 98.62 %   no-press 1   oracle 100.00 %   per R: 30:98.12  60:98.75  120:100.00  240:98.75  500:97.50   agent cpu 37 us/update   wall 4 s
+--- taushift=3,2,30
+c-v3 taushift              grid=sub seeds=1 matches=6
+  TOTAL 599/600 = 99.83 %   no-press 0   oracle 100.00 %   per R: 30:100.00  60:99.17  120:100.00  240:100.00  500:100.00   agent cpu 37 us/update   wall 4 s
+  tau shift +30 ms at match 3 round 2: before 99.71 % | rounds after shift: #0 100% #1 100% #2 100% #3 100% #4 100% #5 100% #6 100% #7 100%
+c-v2 taushift              grid=sub seeds=1 matches=6
+  TOTAL 596/600 = 99.33 %   no-press 0   oracle 100.00 %   per R: 30:100.00  60:99.17  120:100.00  240:99.17  500:98.33   agent cpu 35 us/update   wall 4 s
+  tau shift +30 ms at match 3 round 2: before 99.41 % | rounds after shift: #0 100% #1 95% #2 100% #3 100% #4 100% #5 100% #6 95% #7 100%
+--- grid=fps
+c-v3 fps                   grid=fps seeds=1,2 matches=6
+  TOTAL 832/840 = 99.05 %   no-press 0   oracle 100.00 %   per R: 30:99.17  45:98.33  60:97.50  90:100.00  120:100.00  240:100.00  500:98.33   agent cpu 36 us/update   wall 5 s
+c-v2 fps                   grid=fps seeds=1,2 matches=6
+  TOTAL 834/840 = 99.29 %   no-press 0   oracle 100.00 %   per R: 30:99.17  45:98.33  60:97.50  90:100.00  120:100.00  240:100.00  500:100.00   agent cpu 35 us/update   wall 5 s
+py-a82 fps                 grid=fps seeds=1 matches=6
+  TOTAL 419/420 = 99.76 %   no-press 0   oracle 100.00 %   per R: 30:100.00  45:100.00  60:100.00  90:100.00  120:98.33  240:100.00  500:100.00   agent cpu 355 us/update   wall 21 s
+--- g4 regression of final build (needle mode irrelevant for sim; checks agent unchanged)
+c-v3 FINAL g4              grid=g4 seeds=1,2,3,4 matches=10
+  TOTAL 4775/4800 = 99.48 %   no-press 0   oracle 100.00 %   per R: 60:99.17  120:99.75  144:99.58  240:99.42   agent cpu 35 us/update   wall 24 s
+MICRO_DONE
+60-only LEAD=0 seeds=[1, 2, 3, 4] modes=60: 4790/4800 hit = 99.79 %
+60-only LEAD=2 seeds=[1, 2, 3, 4] modes=60: 4783/4800 hit = 99.65 %
+120-only LEAD=0 seeds=[1, 2, 3, 4] modes=120: 4797/4800 hit = 99.94 %
+120-only LEAD=2 seeds=[1, 2, 3, 4] modes=120: 4795/4800 hit = 99.90 %
+uncapped-only LEAD=0 seeds=[1, 2, 3, 4] modes=uncapped: 4792/4800 hit = 99.83 %
+uncapped-only LEAD=2 seeds=[1, 2, 3, 4] modes=uncapped: 4794/4800 hit = 99.88 %
+60-only LEAD=2 stepP=trimmed8 seeds=[1, 2, 3, 4] modes=60: 4789/4800 hit = 99.77 %
+drops-only LEAD=2 stepP=trimmed8 seeds=[1, 2, 3, 4] modes=drops: 4709/4800 hit = 98.10 %
+g4 LEAD=2 stepP=trimmed8 seeds=[1, 2, 3, 4] modes=60,120,drops,uncapped: 4775/4800 hit = 99.48 %
+  misses by (mode, round): 120 r3:1/288  60 r3:3/288  60 r4:6/288  drops r3:2/192  drops r4:12/192  uncapped r2:1/192
+drops-only LEAD=0 (same seeds) seeds=[1, 2, 3, 4] modes=drops: 4662/4800 hit = 97.12 %
+120-only LEAD=2 stepP=trimmed8 seeds=[1, 2, 3, 4] modes=120: 4798/4800 hit = 99.96 %
+uncapped-only LEAD=2 stepP=trimmed8 seeds=[1, 2, 3, 4] modes=uncapped: 4797/4800 hit = 99.94 %
+c-v3 LEAD=2 trimmed8 sub   grid=sub seeds=4,5,6,7,8 matches=4
+  TOTAL 1978/2000 = 98.90 %   no-press 1   oracle 100.00 %   per R: 30:96.00  60:99.25  120:99.75  240:99.75  500:99.75   agent cpu 38 us/update   wall 15 s
+g4 LEAD=stepP-rq seeds=[1, 2, 3, 4] modes=60,120,drops,uncapped: 4783/4800 hit = 99.65 %
+  misses by (mode, round): 120 r4:1/288  60 r4:5/288  drops r3:1/192  drops r4:10/192
+drops-only LEAD=stepP-rq seeds=[1, 2, 3, 4] modes=drops: 4720/4800 hit = 98.33 %
+c-v3 LEAD=stepP-rq sub     grid=sub seeds=4,5,6,7,8 matches=4
+  TOTAL 1990/2000 = 99.50 %   no-press 0   oracle 100.00 %   per R: 30:99.25  60:99.25  120:99.50  240:100.00  500:99.50   agent cpu 36 us/update   wall 14 s
+=== CONFIRM FINAL DEFAULTS (USE_LEAD=1 stepP-rq, needle mode 2) 2026-12-29T11:36:02Z ===
+c-v3 FINAL g4              grid=g4 seeds=1,2,3,4 matches=10
+  TOTAL 4783/4800 = 99.65 %   no-press 0   oracle 100.00 %   per R: 60:99.50  120:99.67  144:99.58  240:99.83   agent cpu 37 us/update   wall 25 s
+c-v3 FINAL g4 fresh seeds  grid=g4 seeds=5,6 matches=10
+  TOTAL 2389/2400 = 99.54 %   no-press 0   oracle 100.00 %   per R: 60:99.00  120:99.67  144:99.67  240:99.83   agent cpu 35 us/update   wall 12 s
+c-v2 g4 fresh seeds        grid=g4 seeds=5,6 matches=10
+  TOTAL 2387/2400 = 99.46 %   no-press 0   oracle 100.00 %   per R: 60:98.67  120:99.67  144:99.83  240:99.67   agent cpu 36 us/update   wall 12 s
+c-v3 FINAL sub             grid=sub seeds=4,5,6,7,8 matches=4
+  TOTAL 1990/2000 = 99.50 %   no-press 0   oracle 100.00 %   per R: 30:99.25  60:99.25  120:99.50  240:100.00  500:99.50   agent cpu 36 us/update   wall 14 s
+c-v3 FINAL fps             grid=fps seeds=1,2,3,4 matches=6
+  TOTAL 1675/1680 = 99.70 %   no-press 0   oracle 100.00 %   per R: 30:99.17  45:100.00  60:99.58  90:99.58  120:100.00  240:100.00  500:99.58   agent cpu 36 us/update   wall 10 s
+c-v2 fps                   grid=fps seeds=1,2,3,4 matches=6
+  TOTAL 1668/1680 = 99.29 %   no-press 0   oracle 100.00 %   per R: 30:99.17  45:98.75  60:98.33  90:100.00  120:100.00  240:99.17  500:99.58   agent cpu 37 us/update   wall 10 s
+c-v3 FINAL 60-only seeds=[1, 2, 3, 4] modes=60: 4788/4800 hit = 99.75 %
+c-v3 FINAL 120-only seeds=[1, 2, 3, 4] modes=120: 4797/4800 hit = 99.94 %
+c-v3 FINAL uncapped-only seeds=[1, 2, 3, 4] modes=uncapped: 4793/4800 hit = 99.85 %
+c-v3 FINAL drops-only seeds=[1, 2, 3, 4] modes=drops: 4720/4800 hit = 98.33 %
+c-v3 FINAL outlier=0.02    grid=sub seeds=1,2 matches=4 outlier=0.020
+  TOTAL 788/800 = 98.50 %   no-press 3   oracle 100.00 %   per R: 30:96.88  60:98.12  120:100.00  240:100.00  500:97.50   agent cpu 31 us/update   wall 8 s
+c-v3 FINAL fpsdrop=1       grid=sub seeds=1,2 matches=4 fpsdrop
+  TOTAL 779/800 = 97.38 %   no-press 2   oracle 100.00 %   per R: 30:91.25  60:97.50  120:100.00  240:98.75  500:99.38   agent cpu 32 us/update   wall 5 s
+c-v3 FINAL dedup=1         grid=sub seeds=1,2 matches=4 dedup
+  TOTAL 795/800 = 99.38 %   no-press 1   oracle 100.00 %   per R: 30:98.12  60:99.38  120:100.00  240:99.38  500:100.00   agent cpu 33 us/update   wall 4 s
+c-v3 FINAL taushift        grid=sub seeds=1 matches=6
+  TOTAL 598/600 = 99.67 %   no-press 0   oracle 100.00 %   per R: 30:99.17  60:100.00  120:99.17  240:100.00  500:100.00   agent cpu 37 us/update   wall 5 s
+  tau shift +30 ms at match 3 round 2: before 100.00 % | rounds after shift: #0 100% #1 100% #2 90% #3 100% #4 100% #5 100% #6 100% #7 100%
+py-a82 g4 seed 5           grid=g4 seeds=5 matches=10
+  TOTAL 1197/1200 = 99.75 %   no-press 0   oracle 100.00 %   per R: 60:99.67  120:100.00  144:99.33  240:100.00   agent cpu 382 us/update   wall 59 s
+CONFIRM_DONE
+=== rqP trimmed (lead = stepP - rqP) 2026-12-29T11:40:52Z
+c-v3 rqP fpsdrop=1         grid=sub seeds=1,2 matches=4 fpsdrop
+  TOTAL 788/800 = 98.50 %   no-press 0   oracle 100.00 %   per R: 30:94.38  60:99.38  120:99.38  240:99.38  500:100.00   agent cpu 36 us/update   wall 5 s
+c-v3 rqP g4                grid=g4 seeds=1,2,3,4 matches=10
+  TOTAL 4783/4800 = 99.65 %   no-press 0   oracle 100.00 %   per R: 60:99.58  120:99.67  144:99.58  240:99.75   agent cpu 38 us/update   wall 27 s
+c-v3 rqP sub               grid=sub seeds=4,5,6,7,8 matches=4
+  TOTAL 1991/2000 = 99.55 %   no-press 1   oracle 100.00 %   per R: 30:99.25  60:99.50  120:99.50  240:99.50  500:100.00   agent cpu 38 us/update   wall 15 s
+c-v3 cue-source regression grid=g4 seeds=1,2 matches=10
+  TOTAL 2386/2400 = 99.42 %   no-press 0   oracle 100.00 %   per R: 60:99.33  120:99.33  144:99.17  240:99.83   agent cpu 37 us/update   wall 13 s
+c-v3 cue-source regression grid=g4 seeds=1,2,3,4 matches=10
+  TOTAL 4783/4800 = 99.65 %   no-press 0   oracle 100.00 %   per R: 60:99.58  120:99.67  144:99.58  240:99.75   agent cpu 38 us/update   wall 27 s
+c-v3 BOT source (press+feedback path) grid=g4 seeds=5,6 matches=10
+  TOTAL 2389/2400 = 99.54 %   no-press 0   oracle 100.00 %   per R: 60:99.00  120:99.50  144:99.83  240:99.83   agent cpu 18 us/update   wall 8 s
+c-v3 BOT tau learn +30ms   grid=g4 seeds=1 matches=4
+  TOTAL 472/480 = 98.33 %   no-press 0   oracle 100.00 %   per R: 60:95.83  120:98.33  144:99.17  240:100.00   agent cpu 27 us/update   wall 2 s
+  tau shift +30 ms at match 1 round 2: before 100.00 % | rounds after shift: #0 100% #1 92% #2 96% #3 100% #4 100% #5 100% #6 88% #7 92%

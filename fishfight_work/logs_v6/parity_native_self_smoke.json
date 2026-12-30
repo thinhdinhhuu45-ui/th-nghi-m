@@ -1,0 +1,458 @@
+{
+  "reference": "/home/user/th-nghi-m/fishfight_work/v6/build/fftest_v5",
+  "reference_backend": "native-c-via-ipc",
+  "reference_sha256": "ea873937a9b8f97cc623a3a4583bb18f73d426d40adb0ce2423dba1a79816f3a",
+  "native_binary": "/home/user/th-nghi-m/fishfight_work/v6/build/fftest_v5",
+  "native_sha256": "ea873937a9b8f97cc623a3a4583bb18f73d426d40adb0ce2423dba1a79816f3a",
+  "grid": "sub",
+  "seeds": [
+    1
+  ],
+  "matches": 1,
+  "seed": 20261229,
+  "tau_shift": null,
+  "bench_lock_before": [
+    true,
+    "350d30c5435b3c5f81b1735af8cccba8196a68ba7dbfbe14598ffaa7796a59e3"
+  ],
+  "cells": [
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 30,
+      "tau": 5,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 130,
+      "update_total": 114,
+      "update_same": 114,
+      "update_parity": 1.0,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 5,
+      "exact_decision_round_rate": 1.0,
+      "mismatch_samples": []
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 30,
+      "tau": 27.5,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 130,
+      "update_total": 114,
+      "update_same": 114,
+      "update_parity": 1.0,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 5,
+      "exact_decision_round_rate": 1.0,
+      "mismatch_samples": []
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 30,
+      "tau": 50,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 99,
+      "update_total": 83,
+      "update_same": 83,
+      "update_parity": 1.0,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 5,
+      "exact_decision_round_rate": 1.0,
+      "mismatch_samples": []
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 30,
+      "tau": 80,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 179,
+      "update_total": 163,
+      "update_same": 163,
+      "update_parity": 1.0,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 5,
+      "exact_decision_round_rate": 1.0,
+      "mismatch_samples": []
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 60,
+      "tau": 5,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 305,
+      "update_total": 289,
+      "update_same": 289,
+      "update_parity": 1.0,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 5,
+      "exact_decision_round_rate": 1.0,
+      "mismatch_samples": []
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 60,
+      "tau": 27.5,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 285,
+      "update_total": 269,
+      "update_same": 269,
+      "update_parity": 1.0,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 5,
+      "exact_decision_round_rate": 1.0,
+      "mismatch_samples": []
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 60,
+      "tau": 50,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 188,
+      "update_total": 172,
+      "update_same": 172,
+      "update_parity": 1.0,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 5,
+      "exact_decision_round_rate": 1.0,
+      "mismatch_samples": []
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 60,
+      "tau": 80,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 253,
+      "update_total": 237,
+      "update_same": 237,
+      "update_parity": 1.0,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 5,
+      "exact_decision_round_rate": 1.0,
+      "mismatch_samples": []
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 120,
+      "tau": 5,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 409,
+      "update_total": 393,
+      "update_same": 393,
+      "update_parity": 1.0,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 5,
+      "exact_decision_round_rate": 1.0,
+      "mismatch_samples": []
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 120,
+      "tau": 27.5,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 495,
+      "update_total": 479,
+      "update_same": 479,
+      "update_parity": 1.0,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 5,
+      "exact_decision_round_rate": 1.0,
+      "mismatch_samples": []
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 120,
+      "tau": 50,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 559,
+      "update_total": 543,
+      "update_same": 543,
+      "update_parity": 1.0,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 5,
+      "exact_decision_round_rate": 1.0,
+      "mismatch_samples": []
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 120,
+      "tau": 80,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 843,
+      "update_total": 827,
+      "update_same": 827,
+      "update_parity": 1.0,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 5,
+      "exact_decision_round_rate": 1.0,
+      "mismatch_samples": []
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 240,
+      "tau": 5,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 764,
+      "update_total": 748,
+      "update_same": 748,
+      "update_parity": 1.0,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 5,
+      "exact_decision_round_rate": 1.0,
+      "mismatch_samples": []
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 240,
+      "tau": 27.5,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 589,
+      "update_total": 573,
+      "update_same": 573,
+      "update_parity": 1.0,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 5,
+      "exact_decision_round_rate": 1.0,
+      "mismatch_samples": []
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 240,
+      "tau": 50,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 854,
+      "update_total": 838,
+      "update_same": 838,
+      "update_parity": 1.0,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 5,
+      "exact_decision_round_rate": 1.0,
+      "mismatch_samples": []
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 240,
+      "tau": 80,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 1230,
+      "update_total": 1214,
+      "update_same": 1214,
+      "update_parity": 1.0,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 5,
+      "exact_decision_round_rate": 1.0,
+      "mismatch_samples": []
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 500,
+      "tau": 5,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 3209,
+      "update_total": 3193,
+      "update_same": 3193,
+      "update_parity": 1.0,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 5,
+      "exact_decision_round_rate": 1.0,
+      "mismatch_samples": []
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 500,
+      "tau": 27.5,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 2559,
+      "update_total": 2543,
+      "update_same": 2543,
+      "update_parity": 1.0,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 5,
+      "exact_decision_round_rate": 1.0,
+      "mismatch_samples": []
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 500,
+      "tau": 50,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 1644,
+      "update_total": 1628,
+      "update_same": 1628,
+      "update_parity": 1.0,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 5,
+      "exact_decision_round_rate": 1.0,
+      "mismatch_samples": []
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 500,
+      "tau": 80,
+      "reference": {
+        "rounds": 5,
+        "hits": 5,
+        "no_press": 0,
+        "oracle": 5,
+        "presses": 5
+      },
+      "events": 1691,
+      "update_total": 1675,
+      "update_same": 1675,
+      "update_parity": 1.0,
+      "rounds_compared": 5,
+      "exact_decision_rounds": 5,
+      "exact_decision_round_rate": 1.0,
+      "mismatch_samples": []
+    }
+  ],
+  "summary": {
+    "cells": 20,
+    "rounds": 100,
+    "reference_hits": 100,
+    "reference_no_press": 0,
+    "update_total": 16095,
+    "update_same": 16095,
+    "rounds_compared": 100,
+    "exact_decision_rounds": 100,
+    "wall_seconds": 3.514237880706787,
+    "update_parity": 1.0,
+    "exact_decision_round_rate": 1.0
+  },
+  "bench_lock_after": [
+    true,
+    "350d30c5435b3c5f81b1735af8cccba8196a68ba7dbfbe14598ffaa7796a59e3"
+  ],
+  "bench_unchanged": true
+}

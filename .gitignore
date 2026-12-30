@@ -1,7 +1,7 @@
-# Recovered inputs and downloaded Drive artifacts are working data, not source.
+# Downloaded Drive artifacts are external working data.
 google_drive/
-fishfight_work/recovered_bench/
-fishfight_work/recovered_v5/
+
+# Recovered bench/source are locked evidence and are tracked for GitHub checkpoints.
 
 # Build outputs and local Python caches.
 *.exe

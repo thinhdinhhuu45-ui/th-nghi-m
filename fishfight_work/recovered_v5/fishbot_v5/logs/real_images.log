@@ -1,0 +1,9 @@
+ORIG   8/8 OK   needle |err| median 0.01 px   find 0.7 ms  measure 0.23 ms (max 0.59)
+TRAN   8/8 OK   needle |err| median 0.01 px   find 1.9 ms  measure 0.19 ms (max 0.33)
+DIM45  8/8 OK   needle |err| median 0.01 px   find 0.8 ms  measure 0.22 ms (max 0.47)
+DIM30  8/8 OK   needle |err| median 0.02 px   find 0.8 ms  measure 0.24 ms (max 0.54)
+WHITE  6/8 OK   needle |err| median 0.17 px   find 1.4 ms  measure 0.28 ms (max 0.65)
+       itemlevel_slap.png BAD eN=20.06/2.6 ez=-/4.0
+       yt_1sVTcXHxxqU.jpg BAD eN=137.50/3.3 ez=31.0/1.5
+negatives: NEG 0/77 FP, NEGD 0/77 FP, NEGT 0/77 FP
+REAL_IMAGES_GATE PASS

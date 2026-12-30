@@ -1,0 +1,21 @@
+native_v5_smoke seed=1 R=30 tau=5: 5/5 no_press=0
+native_v5_smoke seed=1 R=30 tau=27.5: 5/5 no_press=0
+native_v5_smoke seed=1 R=30 tau=50: 5/5 no_press=0
+native_v5_smoke seed=1 R=30 tau=80: 5/5 no_press=0
+native_v5_smoke seed=1 R=60 tau=5: 5/5 no_press=0
+native_v5_smoke seed=1 R=60 tau=27.5: 5/5 no_press=0
+native_v5_smoke seed=1 R=60 tau=50: 5/5 no_press=0
+native_v5_smoke seed=1 R=60 tau=80: 5/5 no_press=0
+native_v5_smoke seed=1 R=120 tau=5: 5/5 no_press=0
+native_v5_smoke seed=1 R=120 tau=27.5: 5/5 no_press=0
+native_v5_smoke seed=1 R=120 tau=50: 5/5 no_press=0
+native_v5_smoke seed=1 R=120 tau=80: 5/5 no_press=0
+native_v5_smoke seed=1 R=240 tau=5: 5/5 no_press=0
+native_v5_smoke seed=1 R=240 tau=27.5: 5/5 no_press=0
+native_v5_smoke seed=1 R=240 tau=50: 5/5 no_press=0
+native_v5_smoke seed=1 R=240 tau=80: 5/5 no_press=0
+native_v5_smoke seed=1 R=500 tau=5: 5/5 no_press=0
+native_v5_smoke seed=1 R=500 tau=27.5: 5/5 no_press=0
+native_v5_smoke seed=1 R=500 tau=50: 5/5 no_press=0
+native_v5_smoke seed=1 R=500 tau=80: 5/5 no_press=0
+{"label": "native_v5_smoke", "backend": "native-c-via-ipc", "totals": {"rounds": 100, "hits": 100, "no_press": 0, "oracle": 100, "presses": 100}, "mean_hit": 1.0, "no_press_rate": 0.0, "oracle_rate": 1.0, "agent_cpu_us_per_update": 64.7350904624112, "wall_seconds": 1.2639660835266113, "bench_unchanged": true}
