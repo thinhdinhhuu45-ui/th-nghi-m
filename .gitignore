@@ -9,3 +9,6 @@ google_drive/
 __pycache__/
 fishfight_work/runs/
 fishfight_work/v6/build/
+fishfight_work/.venv/
+fishfight_work/checkpoints/
+fishfight_work/research/candidates/*.zip

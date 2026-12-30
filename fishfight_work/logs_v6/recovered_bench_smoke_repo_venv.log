@@ -1,0 +1,8 @@
+PASS  (a) t_offset 4500 == t_offset 0 | R=120 tau=27.5 hits 5/5 vs 5/5; R=60 tau=50.0 hits 5/5 vs 5/5; R=240 tau=5.0 hits 5/5 vs 5/5 (10.3s)
+PASS  (b) zone tracker follows drift | max err 0.0048, updates 21, corrupted readings used 0
+PASS  (c) lag spike leaves tau unchanged; 2 consistent re-lock | tau 30.3 -> spike 30.3 -> 30.3 -> shift 66.8 ms
+PASS  (d) G1 8/8 and 0/77 FP | [G1] yt_1sVTcXHxxqU.jpg         PASS {'e_needle_px': 0.58, 'e_zlo_px': 0.29, 'e_zhi_px': 0.41, 'e_top': 1.0, 'e_bot': 0.0, 'e_xc': 0.0, 'e_w': 0.041, 'tol_needle_px': 3.26, 'tol_zone_px': 6.52} / [G1] yt_EbJdNBxwwec.jpg         PASS {'e_needle_px': 0.32, 'e_zlo_px': 1.35, 'e_zhi_px': 0.2, 'e_top': 0.0, 'e_bot': 1.0, 'e_xc': 0.0, 'e_w': 0.05, 'tol_needle_px': 2.81, 'tol_zone_px': 5.62} / [G1] real images: 8/8  negatives false-positives: 0/77  mean detector time 24.9 ms (8.8s)
+PASS  (e) prev_box agrees & faster | mean 18.6 -> 9.9 ms (x1.9), fallback OK
+      deltias_sl 1920x1080: 30.2->16.5 ms; fandom_Fis 70x577: 15.9->8.0 ms; gamersberg 22x181: 3.9->3.7 ms; itemlevel_ 1281x656: 17.0->8.6 ms; spot_ui.jp 1200x675: 15.7->7.8 ms; yt_1sVTcXH 1280x720: 22.6->11.6 ms; yt_EbJdNBx 1280x720: 18.2->9.9 ms; yt_VfvcXpn 1280x720: 25.3->13.4 ms
+
+SMOKE TEST: ALL PASS

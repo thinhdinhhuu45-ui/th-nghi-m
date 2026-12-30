@@ -1,0 +1,14 @@
+# per-machine screen region and tuning - each person selects their own bar
+autofish.json
+
+# runtime output
+autofish_log.txt
+debug.png
+autofish_trace.csv
+*.trace.csv
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/

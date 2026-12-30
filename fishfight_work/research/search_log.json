@@ -1,0 +1,38 @@
+{
+  "date_utc": "2026-12-29",
+  "tool": "web_search",
+  "depth": 2,
+  "note": "Search results are leads, not proof. Source snapshots and fetched pages are recorded separately.",
+  "queries": [
+    {"language": "en", "query": "Fish Fight SLAP Roblox bot auto press screen capture latency compensation GitHub"},
+    {"language": "en", "query": "Roblox skill check bar green zone auto click bot timing prediction GitHub"},
+    {"language": "en", "query": "Roblox fishing minigame perfect cast bot screen reading latency compensation"},
+    {"language": "en", "query": "robot skill check timing bar prediction quantized frame latency paper"},
+    {"language": "en", "query": "Roblox Fish Fight bot auto press latency screen capture video forum"},
+    {"language": "en", "query": "\"Fish Fight\" \"SLAP\" bot GitHub Roblox"},
+    {"language": "en", "query": "\"Fish Fight\" \"auto click\" Roblox bot"},
+    {"language": "en", "query": "YouTube Roblox Fish Fight SLAP auto click bot"},
+    {"language": "vi", "query": "bot Fish Fight thanh kim tự bấm độ trễ đọc màn hình GitHub"},
+    {"language": "id", "query": "bot Fish Fight auto click latensi baca layar GitHub"},
+    {"language": "pt", "query": "bot Fish Fight auto clique latência leitura tela GitHub"},
+    {"language": "es", "query": "bot Fish Fight auto clic latencia lectura pantalla GitHub"},
+    {"language": "ru", "query": "бот Fish Fight авто нажатие задержка чтение экрана GitHub"},
+    {"language": "en", "query": "site:github.com Roblox \"green zone\" needle timing bar bot"},
+    {"language": "en", "query": "site:github.com Roblox \"timing bar\" latency auto click"},
+    {"language": "en", "query": "site:reddit.com/r/roblox \"Fish Fight\" bot auto click"},
+    {"language": "en", "query": "site:devforum.roblox.com skill check bar auto click screen prediction"},
+    {"language": "en", "query": "triangle wave unfolding robust fitting quantized position measurements latency compensation"},
+    {"language": "en", "query": "Marzullo interval latency estimation frame quantized input jitter skill check"},
+    {"language": "en", "query": "particle filter bouncing ball triangle wave prediction latency skill check"}
+  ],
+  "sources": [
+    {"url": "https://github.com/kellantk/Scrooms-Macro", "commit": "115292971a0f7734621551071c71a02b6d921687", "status": "snapshot saved; not benchmarked"},
+    {"url": "https://github.com/longerhumid/scm-macro", "commit": "77b4c0da6dd708461b3b94ceefa5d51f734edc0a", "status": "README/license only; proprietary; excluded"},
+    {"url": "https://github.com/GooseWithTheStories/Slayers-2-fishing-farm", "commit": "cb44148c07cabeee8ea0d2b79fcb017d320f3077", "status": "snapshot saved; different minigame; not benchmarked"},
+    {"url": "https://github.com/brageat/skillsnap", "status": "fetch/API 404; excluded"},
+    {"url": "https://arxiv.org/abs/2611.07964", "status": "technical lead only"},
+    {"url": "https://en.wikipedia.org/wiki/Triangle_wave", "status": "technical lead only"},
+    {"url": "https://www.csl.sri.com/~rushby/papers/sensors.pdf", "status": "technical lead only"},
+    {"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13766161/", "status": "technical lead only"}
+  ]
+}

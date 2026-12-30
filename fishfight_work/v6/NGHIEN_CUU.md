@@ -69,3 +69,49 @@ Kết quả tìm kiếm theo các ngôn ngữ trên chủ yếu trả về hư�
 - `Hafizhvito/Auto-Fishing-Beta`: `37bb2f9dc3467b33cf3b64fe17880f9bb291deff`
 
 Kết luận trên đã được chốt trước khi bắt đầu port C; không thay đổi bench để phù hợp kết quả.
+
+## 6. Lượt tra cứu bổ sung bắt buộc — 2026-12-29 UTC
+
+Đây là lượt tra cứu một lần, không mở giai đoạn nghiên cứu thứ hai. Các truy vấn sau được chạy bằng `web_search` với `depth=2`; nguồn trang được fetch riêng khi cần.
+
+| Ngôn ngữ/kênh | Truy vấn |
+|---|---|
+| EN | `Fish Fight SLAP Roblox bot auto press screen capture latency compensation` |
+| EN | `Roblox skill check bar green zone auto click bot timing prediction GitHub` |
+| EN | `Roblox fishing minigame perfect cast bot screen reading latency compensation` |
+| EN | `robot skill check timing bar prediction quantized frame latency paper` |
+| EN | `Roblox Fish Fight bot auto press latency screen capture video forum` |
+| VI | `bot Fish Fight thanh kim tự bấm độ trễ đọc màn hình GitHub` |
+| ID | `bot Fish Fight auto click latensi baca layar GitHub` |
+| PT | `bot Fish Fight auto clique latência leitura tela GitHub` |
+| ES | `bot Fish Fight auto clic latencia lectura pantalla GitHub` |
+| RU | `бот Fish Fight авто нажатие задержка чтение экрана GitHub` |
+| EN/GitHub | `"Fish Fight" "SLAP" bot GitHub Roblox`; `"Fish Fight" "auto click" Roblox bot` |
+| EN/GitHub | `site:github.com Roblox "green zone" needle timing bar bot`; `site:github.com Roblox "timing bar" latency auto click` |
+| Cộng đồng/video | `site:reddit.com/r/roblox "Fish Fight" bot auto click`; `site:devforum.roblox.com skill check bar auto click screen prediction`; `YouTube Roblox Fish Fight SLAP auto click bot` |
+| Toán/kỹ thuật | `triangle wave unfolding robust fitting quantized position measurements latency compensation`; `Marzullo interval latency estimation frame quantized input jitter skill check`; `particle filter bouncing ball triangle wave prediction latency skill check` |
+
+### Bảng so sánh ứng viên
+
+| Ứng viên/nguồn | Điều có thể áp dụng | Điều không được suy ra | Quyết định |
+|---|---|---|---|
+| [Scrooms-Macro](https://github.com/kellantk/Scrooms-Macro), commit `115292971a0f7734621551071c71a02b6d921687` | Fit pha/vận tốc bền, đọc ảnh kim dừng để auto-tune latency; source MIT đã lưu trong repo. | Không suy ra FishFight đang quay tròn hoặc dùng hằng số của game khác. | Ứng viên cần bench gốc/holdout/ảnh thật; chưa đưa vào code. |
+| [Slayers-2 AutoFish](https://github.com/GooseWithTheStories/Slayers-2-fishing-farm), commit `cb44148c07cabeee8ea0d2b79fcb017d320f3077` | Fit cả quỹ đạo, bù latency và lệnh còn trong flight. | Plant của Fisch không phải kim triangle một lần bấm; 88% thực tế không phải trần FishFight. Không thấy LICENSE trong tree đã tải. | Không copy controller/hằng số; snapshot chỉ để review, chưa bench. |
+| [SCM Macro](https://github.com/longerhumid/scm-macro), commit `77b4c0da6dd708461b3b94ceefa5d51f734edc0a` | Timing bar và đo phản hồi sau bấm. | Không có source kiểm cài đặt; license proprietary. | Loại khỏi port. |
+| [SkillSnap](https://github.com/brageat/skillsnap) | Ý tưởng đo tốc độ thanh và press ahead. | Repo trả 404 khi kiểm; không có source để xác minh. | Loại khỏi port. |
+| Các kết quả executor/inject trong tìm kiếm (ví dụ `Sxowy/fish`, `devzfishit/fishit`) | Không dùng làm ứng viên hợp lệ. | Không suy ra độ chính xác hoặc tính an toàn từ README/tuyên bố. | Loại theo yêu cầu. |
+| [Quantized-position velocity estimation](https://pmc.ncbi.nlm.nih.gov/articles/PMC13766161/) | Gợi ý estimator cho phép đo vị trí lượng tử. | Không áp dụng trực tiếp khi đã unfold triangle; không copy ngưỡng. | Chỉ là hướng so sánh estimator; chưa dùng trong code. |
+| [Triangle wave](https://en.wikipedia.org/wiki/Triangle_wave) | Biểu diễn sóng tam giác dùng để unfold. | Không chứng minh thắng bench FishFight. | Nguyên tắc toán học, chưa thay model hiện tại. |
+| [Latency-aware skill selection/timing](https://arxiv.org/abs/2611.07964) | Gợi ý bài toán chọn thời điểm có latency. | Không chứng minh controller FishFight. | Chưa dùng. |
+| [Marzullo sensor fusion](https://www.csl.sri.com/~rushby/papers/sensors.pdf) | Giao khoảng có chứng minh sound khi giả thuyết lỗi được thỏa. | Không thay posterior locked nếu giả thuyết lỗi không đúng. | Chưa dùng. |
+
+### Ứng viên đã thử và trạng thái kiểm
+
+- Đã khảo sát source của Scrooms-Macro và Slayers-2 AutoFish, lưu tại `fishfight_work/research/candidates/` kèm metadata và license.
+- Đã loại SCM Macro/SkillSnap vì không có source kiểm chứng; loại executor/inject theo yêu cầu.
+- Chưa có ứng viên ngoài locked agent nào được đưa vào code. Trước khi một ý tưởng được áp dụng bắt buộc phải chạy bench gốc nguyên bản, holdout không dùng để tune và ảnh thật; nếu không có reference thì dùng ca đáp số đã biết/mô phỏng có lời giải kín.
+- Không tin tuyên bố “100%”; không dùng kết quả Linux mô phỏng làm bằng chứng Windows/Roblox thật.
+
+### Điểm dừng
+
+Truy vấn mới chủ yếu lặp lại các ứng viên trên hoặc trả về game khác; không còn ứng viên mới có bằng chứng source phù hợp. Lượt nghiên cứu này chốt tại đây; không mở giai đoạn thứ hai. Việc kiểm bench của ứng viên, nếu cần, là kiểm chứng triển khai chứ không phải tìm kiếm thêm.

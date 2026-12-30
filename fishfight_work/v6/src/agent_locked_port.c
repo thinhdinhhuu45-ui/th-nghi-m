@@ -273,6 +273,11 @@ typedef struct {
     int n_rej; int have_t_rej; double t_rej;
     double cal; int have_dt_cap; double dt_cap;
     FrameClock *clock; double t_clock;
+    /* frame_clock_compute is a pure function of the observation state.  The
+     * version lets feedback reuse it without changing the historical 4 ms
+     * stale-cache rule used by the Python reference. */
+    unsigned long state_version, clock_version;
+    int clock_calibrated;
 } RoundState;
 
 static void round_init(RoundState *r) {
@@ -285,7 +290,9 @@ static void round_free(RoundState *r) {
 }
 static void round_reset(RoundState *r) {
     int have = r->have_dt_cap; double dtc = r->dt_cap;
+    unsigned long version = r->state_version + 1;
     round_free(r);
+    r->state_version = version;
     if (have) { r->have_dt_cap = 1; r->dt_cap = dtc; }
 }
 static int obs_reserve(RoundState *r, int need) {
@@ -388,6 +395,9 @@ static int round_push_nearest(RoundState *r, double t, double p, double w, int r
     r->n_rej=0; r->have_t_rej=0; round_push(r,t,p,q,w,refit); return 1;
 }
 static int round_add(RoundState *r, double t, double p, int valid) {
+    /* dt_cap can change even for an invalid observation, so every add is a
+     * new observation state; the cache must not outlive it. */
+    r->state_version++;
     if (r->have_t_last && r->n > 0) {
         double d = t-r->t[r->n-1];
         r->dt_cap = !r->have_dt_cap ? d : 0.9*r->dt_cap + 0.1*d; r->have_dt_cap=1;
@@ -601,6 +611,10 @@ static FrameClock *frame_clock_compute(RoundState *r, int depth) {
         if (cal_ok && depth==0) {
             double ratio=lk->P_fit/lk->P, lim=resolved?0.07:0.05;
             if (fabs(ratio-1.0)>dmax(0.002,3.0*lk->sig_P/lk->P) && 1-lim<ratio && ratio<1+lim) {
+                /* A calibration changes the model and Python may calibrate
+                 * again on a later call.  Do not treat that result as a pure
+                 * reusable cache entry. */
+                r->clock_calibrated=1;
                 r->cal=dmin(1.1,dmax(0.9,r->cal*ratio)); r->b=r->b_ls*r->cal; r->have_b=1;
                 int na=n>MAX_FIT?n-MAX_FIT:0, nm=n-na, rec=0;
                 for(i=0;i<nm;i++)if(r->t[na+i]-r->t[n-1]>-0.4)rec++;
@@ -671,8 +685,19 @@ static FrameClock *frame_clock_compute(RoundState *r, int depth) {
     return c;
 }
 static FrameClock *round_frame_clock(RoundState *r, double now) {
+    /* Keep the reference's 4 ms stale-cache behavior when new observations
+     * arrive.  If the state is unchanged, however, recomputation at a later
+     * timestamp has exactly the same result; reuse it and advance t_clock so
+     * a later state change retains the same 4 ms semantics as Python. */
     if(r->clock && now-r->t_clock<0.004)return r->clock;
-    r->t_clock=now;FrameClock *nc=frame_clock_compute(r,0);free(r->clock);r->clock=nc;return nc;
+    if(r->clock && !r->clock_calibrated && r->clock_version==r->state_version) {
+        r->t_clock=now;
+        return r->clock;
+    }
+    r->t_clock=now;r->clock_calibrated=0;
+    FrameClock *nc=frame_clock_compute(r,0);free(r->clock);r->clock=nc;
+    if(nc)r->clock_version=r->state_version;
+    return nc;
 }
 
 /* ------------------------------- agent planning */

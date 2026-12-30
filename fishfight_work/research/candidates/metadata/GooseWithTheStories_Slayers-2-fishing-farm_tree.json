@@ -1,0 +1,71 @@
+{
+  "sha": "cb44148c07cabeee8ea0d2b79fcb017d320f3077",
+  "url": "https://api.github.com/repos/GooseWithTheStories/Slayers-2-fishing-farm/git/trees/cb44148c07cabeee8ea0d2b79fcb017d320f3077",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b1d653901e001c4d192e2d712ef20a604744895",
+      "size": 225,
+      "url": "https://api.github.com/repos/GooseWithTheStories/Slayers-2-fishing-farm/git/blobs/6b1d653901e001c4d192e2d712ef20a604744895"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68748a614ff444fc86dfaa8d8c23c7b032704d60",
+      "size": 13983,
+      "url": "https://api.github.com/repos/GooseWithTheStories/Slayers-2-fishing-farm/git/blobs/68748a614ff444fc86dfaa8d8c23c7b032704d60"
+    },
+    {
+      "path": "Run AutoFish.bat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96d07a6c14ca44f7a094636202708125bf84eaec",
+      "size": 3128,
+      "url": "https://api.github.com/repos/GooseWithTheStories/Slayers-2-fishing-farm/git/blobs/96d07a6c14ca44f7a094636202708125bf84eaec"
+    },
+    {
+      "path": "autofish.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19e72af841d4330039350015590c1a4b93bb7702",
+      "size": 1187,
+      "url": "https://api.github.com/repos/GooseWithTheStories/Slayers-2-fishing-farm/git/blobs/19e72af841d4330039350015590c1a4b93bb7702"
+    },
+    {
+      "path": "autofish.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "51cbf2f371c848168afa1fdf14ca05effe6384de",
+      "size": 70064,
+      "url": "https://api.github.com/repos/GooseWithTheStories/Slayers-2-fishing-farm/git/blobs/51cbf2f371c848168afa1fdf14ca05effe6384de"
+    },
+    {
+      "path": "autofish_gui.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8aa146ab3dd5f570fb0309f1718600a41df02177",
+      "size": 27743,
+      "url": "https://api.github.com/repos/GooseWithTheStories/Slayers-2-fishing-farm/git/blobs/8aa146ab3dd5f570fb0309f1718600a41df02177"
+    },
+    {
+      "path": "autofish_log.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f54212c8eb51fe1f73485d8d13cb087301daa6fb",
+      "size": 166036,
+      "url": "https://api.github.com/repos/GooseWithTheStories/Slayers-2-fishing-farm/git/blobs/f54212c8eb51fe1f73485d8d13cb087301daa6fb"
+    },
+    {
+      "path": "requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d2a1bbd5f230525f9ae33f8b421c1449603e028d",
+      "size": 577,
+      "url": "https://api.github.com/repos/GooseWithTheStories/Slayers-2-fishing-farm/git/blobs/d2a1bbd5f230525f9ae33f8b421c1449603e028d"
+    }
+  ],
+  "truncated": false
+}

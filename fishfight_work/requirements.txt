@@ -1,0 +1,3 @@
+# Development/bench dependencies; the final Windows executable must not need Python.
+numpy>=2.0
+opencv-python-headless>=4.8

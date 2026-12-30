@@ -1,0 +1,25 @@
+seed=1 R=60 tau=15: reference 50/50 update-parity=1.000000 exact-rounds=50/50
+seed=1 R=60 tau=27.5: reference 50/50 update-parity=1.000000 exact-rounds=50/50
+seed=1 R=60 tau=40: reference 50/50 update-parity=1.000000 exact-rounds=50/50
+seed=1 R=60 tau=50: reference 50/50 update-parity=1.000000 exact-rounds=50/50
+seed=1 R=60 tau=65: reference 50/50 update-parity=1.000000 exact-rounds=50/50
+seed=1 R=60 tau=80: reference 50/50 update-parity=1.000000 exact-rounds=50/50
+seed=1 R=120 tau=15: reference 50/50 update-parity=1.000000 exact-rounds=50/50
+seed=1 R=120 tau=27.5: reference 50/50 update-parity=1.000000 exact-rounds=50/50
+seed=1 R=120 tau=40: reference 50/50 update-parity=1.000000 exact-rounds=50/50
+seed=1 R=120 tau=50: reference 49/50 update-parity=1.000000 exact-rounds=50/50
+seed=1 R=120 tau=65: reference 50/50 update-parity=1.000000 exact-rounds=50/50
+seed=1 R=120 tau=80: reference 50/50 update-parity=1.000000 exact-rounds=50/50
+seed=1 R=144 tau=15: reference 50/50 update-parity=1.000000 exact-rounds=50/50
+seed=1 R=144 tau=27.5: reference 50/50 update-parity=1.000000 exact-rounds=50/50
+seed=1 R=144 tau=40: reference 50/50 update-parity=1.000000 exact-rounds=50/50
+seed=1 R=144 tau=50: reference 50/50 update-parity=1.000000 exact-rounds=50/50
+seed=1 R=144 tau=65: reference 50/50 update-parity=1.000000 exact-rounds=50/50
+seed=1 R=144 tau=80: reference 50/50 update-parity=1.000000 exact-rounds=50/50
+seed=1 R=240 tau=15: reference 50/50 update-parity=1.000000 exact-rounds=50/50
+seed=1 R=240 tau=27.5: reference 50/50 update-parity=1.000000 exact-rounds=50/50
+seed=1 R=240 tau=40: reference 50/50 update-parity=1.000000 exact-rounds=50/50
+seed=1 R=240 tau=50: reference 50/50 update-parity=1.000000 exact-rounds=50/50
+seed=1 R=240 tau=65: reference 50/50 update-parity=1.000000 exact-rounds=50/50
+seed=1 R=240 tau=80: reference 50/50 update-parity=1.000000 exact-rounds=50/50
+{"summary": {"cells": 24, "rounds": 1200, "reference_hits": 1199, "reference_no_press": 0, "update_total": 150931, "update_same": 150931, "rounds_compared": 1200, "exact_decision_rounds": 1200, "wall_seconds": 34.26538419723511, "update_parity": 1.0, "exact_decision_round_rate": 1.0}, "bench_unchanged": true}

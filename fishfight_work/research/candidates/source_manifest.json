@@ -1,0 +1,214 @@
+{
+  "fetched_utc": "2026-12-29",
+  "note": "Files ignored by the upstream runtime .gitignore (per-machine config and runtime logs) are not included.",
+  "repositories": [
+    {
+      "name": "Scrooms-Macro",
+      "url": "https://github.com/kellantk/Scrooms-Macro",
+      "commit": "115292971a0f7734621551071c71a02b6d921687",
+      "license": "MIT",
+      "directory": "Scrooms-Macro-main",
+      "files": [
+        {
+          "path": "Scrooms-Macro-main/.gitignore",
+          "bytes": 372,
+          "sha256": "57b886763a32135709621eede4a0426a176e1cca6cd3a29171004d0fef5e2355"
+        },
+        {
+          "path": "Scrooms-Macro-main/LICENSE",
+          "bytes": 1063,
+          "sha256": "d023c418dbd6f27737130c8867a45d3c9ed57b093228ad284ccd8125ea4acdfe"
+        },
+        {
+          "path": "Scrooms-Macro-main/PATCH_NOTES.txt",
+          "bytes": 10091,
+          "sha256": "1e3c575b0fe7949a96650b9e1d192a9ab6f773bf80af13588370c23bfb4a1b69"
+        },
+        {
+          "path": "Scrooms-Macro-main/README.md",
+          "bytes": 6735,
+          "sha256": "ee63ba3c00c5daeb5cc0547b7e6288643a836c559642e0c30bb7b95ee1ed313f"
+        },
+        {
+          "path": "Scrooms-Macro-main/README.txt",
+          "bytes": 2888,
+          "sha256": "ec6d5981485988b035b0033af07dd48458b77fd29d67d94de53bca3c13e9bc18"
+        },
+        {
+          "path": "Scrooms-Macro-main/ScroomMacro.pyw",
+          "bytes": 49741,
+          "sha256": "8ba757ba8c8c58f0a78b6ee783e457565d7d23d0b1acaa6a059923339459e615"
+        },
+        {
+          "path": "Scrooms-Macro-main/bot.py",
+          "bytes": 116290,
+          "sha256": "312704a2b179bf73f5b6eeb3e44a69aa35a397fb285f82b67226032563056c3b"
+        },
+        {
+          "path": "Scrooms-Macro-main/build_exe.bat",
+          "bytes": 2145,
+          "sha256": "de8920af13161d9fc30dff9f7cf72828001078472b290faacbe20269cc1e8c7c"
+        },
+        {
+          "path": "Scrooms-Macro-main/countin.py",
+          "bytes": 12467,
+          "sha256": "eb63ae38e43f824257f16740b7599eea698d0035f8fdb816cc7d6ff82afc3ead"
+        },
+        {
+          "path": "Scrooms-Macro-main/detect.py",
+          "bytes": 29424,
+          "sha256": "9a75b09034f879d7b29c9a8266713ff2cd33a5cfc8be3fcdef3ce69c517c0754"
+        },
+        {
+          "path": "Scrooms-Macro-main/hotkeys.py",
+          "bytes": 2445,
+          "sha256": "8330793e39319021c92df517205c8cd57c365fe446633b8a4d0c9896f54ea386"
+        },
+        {
+          "path": "Scrooms-Macro-main/keys.py",
+          "bytes": 11783,
+          "sha256": "36d0a343b42978fddc7549f1cdd26deba6c065b32e954d968a855cda7382e61c"
+        },
+        {
+          "path": "Scrooms-Macro-main/make_version.py",
+          "bytes": 1226,
+          "sha256": "623efd3613f471a97e27f1ba0e6ae70ed1c258f6a4a7b5f3e73f01fdc3c7b447"
+        },
+        {
+          "path": "Scrooms-Macro-main/notify.py",
+          "bytes": 6838,
+          "sha256": "b0e57effd8cc1fb008035752cbc9947ac8ef034e8d9c3cc375fb0a879d2d7566"
+        },
+        {
+          "path": "Scrooms-Macro-main/percussion.py",
+          "bytes": 5902,
+          "sha256": "bab1b681c272dc0c63fc704513dbb929eb30c899554716efc762191573fc9063"
+        },
+        {
+          "path": "Scrooms-Macro-main/scroom.ico",
+          "bytes": 20404,
+          "sha256": "c3a8db4aef6174fdf513d336f7db73f97db6564a10d7b156f035ad0203d5d058"
+        },
+        {
+          "path": "Scrooms-Macro-main/sim/__init__.py",
+          "bytes": 69,
+          "sha256": "e5b8d50f6105f6b357976682d1ff717f0caf0c562b62eeb9735781d14fee7957"
+        },
+        {
+          "path": "Scrooms-Macro-main/sim/core.py",
+          "bytes": 4975,
+          "sha256": "644f918ccc409cca89cac1afeb9348e608b2514d7640e38d28dcccabbf9f95da"
+        },
+        {
+          "path": "Scrooms-Macro-main/sim/games.py",
+          "bytes": 40511,
+          "sha256": "7731ed0b69f4333c6b49bb230305cbd91bafb9bd668465e9f82da6bb93ce8e48"
+        },
+        {
+          "path": "Scrooms-Macro-main/sim/run.py",
+          "bytes": 6820,
+          "sha256": "632b03061fba9c93028c5c5cdbaa9fdc53116de29f306cf0d62e5b8fa189eb22"
+        },
+        {
+          "path": "Scrooms-Macro-main/startup_check.py",
+          "bytes": 3209,
+          "sha256": "36798980e37dc1178951651d28c525ee73db59842be9343b2fe680c845716cc3"
+        },
+        {
+          "path": "Scrooms-Macro-main/strings.py",
+          "bytes": 15915,
+          "sha256": "7ca1f2b849403930e3f0a50c011fb5108554b79e78cf91de7f23e4ea0c0428e3"
+        },
+        {
+          "path": "Scrooms-Macro-main/tools/input_logger.py",
+          "bytes": 2106,
+          "sha256": "c9217bc2f5807a04980bef8709770c444e35847a2fa2e3e1c6fc1a39ec9d0c72"
+        },
+        {
+          "path": "Scrooms-Macro-main/tools/start_logger.bat",
+          "bytes": 117,
+          "sha256": "7f758625db2191e3d3e587fde1efc0615fc3ca34e675c5b95c3f65922dee4ac3"
+        },
+        {
+          "path": "Scrooms-Macro-main/updater.py",
+          "bytes": 1303,
+          "sha256": "318ed1c2f63d1eba6baf8dbb39e084d5cd184346cbb35c67e341c2641e83a596"
+        },
+        {
+          "path": "Scrooms-Macro-main/wind.py",
+          "bytes": 7259,
+          "sha256": "2e5ae2c68f2962b29f0e4e1a14928bf56de894b0351c1d4bb9aed1bf6134903b"
+        }
+      ],
+      "ignored_runtime_files": []
+    },
+    {
+      "name": "scm-macro",
+      "url": "https://github.com/longerhumid/scm-macro",
+      "commit": "77b4c0da6dd708461b3b94ceefa5d51f734edc0a",
+      "license": "proprietary; no source port",
+      "directory": "scm-macro-main",
+      "files": [
+        {
+          "path": "scm-macro-main/LICENSE.txt",
+          "bytes": 1810,
+          "sha256": "83cd556acb1d4f3bd4b4096994e24e589416392c7c99d5c4e8c050b03aca0a08"
+        },
+        {
+          "path": "scm-macro-main/README.md",
+          "bytes": 6049,
+          "sha256": "07eabc0caccc9ccc69cef167cdd33df02649ed9c956dfa3575e32fa385c7e216"
+        },
+        {
+          "path": "scm-macro-main/docs/panel.png",
+          "bytes": 119185,
+          "sha256": "d65b32a80ed0170df0b9adc3cd42b8a9b431529777c7a85fb33c53a860c2d488"
+        }
+      ],
+      "ignored_runtime_files": []
+    },
+    {
+      "name": "Slayers-2-fishing-farm",
+      "url": "https://github.com/GooseWithTheStories/Slayers-2-fishing-farm",
+      "commit": "cb44148c07cabeee8ea0d2b79fcb017d320f3077",
+      "license": "no LICENSE file in fetched tree; research review snapshot only",
+      "directory": "Slayers-2-fishing-farm-main",
+      "files": [
+        {
+          "path": "Slayers-2-fishing-farm-main/.gitignore",
+          "bytes": 225,
+          "sha256": "d75d084104becde831729423999ceb96040b070a5aa6e0e02e051b23096251e9"
+        },
+        {
+          "path": "Slayers-2-fishing-farm-main/README.md",
+          "bytes": 13983,
+          "sha256": "83c5925cf3cae839afbcc2daab603b9789b1358677dee8dc90d88a521eacb8e3"
+        },
+        {
+          "path": "Slayers-2-fishing-farm-main/Run AutoFish.bat",
+          "bytes": 3128,
+          "sha256": "e730034beb8fc6f323a8134e169548e8ff515f18c599fd752e50a11bc64af411"
+        },
+        {
+          "path": "Slayers-2-fishing-farm-main/autofish.py",
+          "bytes": 70064,
+          "sha256": "19a6adf79095018bd87304d1afa08137b17483046353b87f8060793c869179bf"
+        },
+        {
+          "path": "Slayers-2-fishing-farm-main/autofish_gui.py",
+          "bytes": 27743,
+          "sha256": "b6810ca723f5ae156d4ec4c419d2ce561afcfc93c10ba3e149a40e380d485e52"
+        },
+        {
+          "path": "Slayers-2-fishing-farm-main/requirements.txt",
+          "bytes": 577,
+          "sha256": "adb010ceb9d78ab8221618ae80ac5c4314c05d5dce2a564e2d6528cc66d3bee5"
+        }
+      ],
+      "ignored_runtime_files": [
+        "Slayers-2-fishing-farm-main/autofish.json",
+        "Slayers-2-fishing-farm-main/autofish_log.txt"
+      ]
+    }
+  ]
+}

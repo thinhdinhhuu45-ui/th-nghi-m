@@ -1,0 +1,14 @@
+# AutoFish dependencies
+#
+# Windows only. Screen capture and input go through the Win32 API via ctypes,
+# which is part of the standard library, so there is nothing to install for it.
+# tkinter (the window) also ships with Python on Windows.
+#
+#   pip install -r requirements.txt
+
+numpy>=1.20         # all of the detection and control maths
+
+# Optional. Only `python autofish.py test` uses it, to draw what the detector
+# found onto debug.png. Everything else runs fine without it - if the import
+# fails, test just skips the picture and still prints its numbers.
+pillow>=8.0

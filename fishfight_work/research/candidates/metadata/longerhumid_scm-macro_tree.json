@@ -1,0 +1,38 @@
+{
+  "sha": "77b4c0da6dd708461b3b94ceefa5d51f734edc0a",
+  "url": "https://api.github.com/repos/longerhumid/scm-macro/git/trees/77b4c0da6dd708461b3b94ceefa5d51f734edc0a",
+  "tree": [
+    {
+      "path": "LICENSE.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2b11bec97e0339e015d6f86bcb22ac87508ba995",
+      "size": 1810,
+      "url": "https://api.github.com/repos/longerhumid/scm-macro/git/blobs/2b11bec97e0339e015d6f86bcb22ac87508ba995"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c4553080ae6bb7ecccc52db2889de94a5f48102",
+      "size": 6049,
+      "url": "https://api.github.com/repos/longerhumid/scm-macro/git/blobs/3c4553080ae6bb7ecccc52db2889de94a5f48102"
+    },
+    {
+      "path": "docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "50c8c52ceb96623c6df9d6141e18fe0cfb581c7d",
+      "url": "https://api.github.com/repos/longerhumid/scm-macro/git/trees/50c8c52ceb96623c6df9d6141e18fe0cfb581c7d"
+    },
+    {
+      "path": "docs/panel.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "466ccd16ccec7f187cbff1e32e2aab14e25271f9",
+      "size": 119185,
+      "url": "https://api.github.com/repos/longerhumid/scm-macro/git/blobs/466ccd16ccec7f187cbff1e32e2aab14e25271f9"
+    }
+  ],
+  "truncated": false
+}

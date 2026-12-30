@@ -1,0 +1,25 @@
+locked_port_g4_precache_control seed=1 R=60 tau=15: 50/50 no_press=0
+locked_port_g4_precache_control seed=1 R=60 tau=27.5: 50/50 no_press=0
+locked_port_g4_precache_control seed=1 R=60 tau=40: 50/50 no_press=0
+locked_port_g4_precache_control seed=1 R=60 tau=50: 50/50 no_press=0
+locked_port_g4_precache_control seed=1 R=60 tau=65: 50/50 no_press=0
+locked_port_g4_precache_control seed=1 R=60 tau=80: 50/50 no_press=0
+locked_port_g4_precache_control seed=1 R=120 tau=15: 50/50 no_press=0
+locked_port_g4_precache_control seed=1 R=120 tau=27.5: 50/50 no_press=0
+locked_port_g4_precache_control seed=1 R=120 tau=40: 50/50 no_press=0
+locked_port_g4_precache_control seed=1 R=120 tau=50: 49/50 no_press=0
+locked_port_g4_precache_control seed=1 R=120 tau=65: 50/50 no_press=0
+locked_port_g4_precache_control seed=1 R=120 tau=80: 50/50 no_press=0
+locked_port_g4_precache_control seed=1 R=144 tau=15: 50/50 no_press=0
+locked_port_g4_precache_control seed=1 R=144 tau=27.5: 50/50 no_press=0
+locked_port_g4_precache_control seed=1 R=144 tau=40: 50/50 no_press=0
+locked_port_g4_precache_control seed=1 R=144 tau=50: 50/50 no_press=0
+locked_port_g4_precache_control seed=1 R=144 tau=65: 50/50 no_press=0
+locked_port_g4_precache_control seed=1 R=144 tau=80: 50/50 no_press=0
+locked_port_g4_precache_control seed=1 R=240 tau=15: 50/50 no_press=0
+locked_port_g4_precache_control seed=1 R=240 tau=27.5: 50/50 no_press=0
+locked_port_g4_precache_control seed=1 R=240 tau=40: 50/50 no_press=0
+locked_port_g4_precache_control seed=1 R=240 tau=50: 50/50 no_press=0
+locked_port_g4_precache_control seed=1 R=240 tau=65: 50/50 no_press=0
+locked_port_g4_precache_control seed=1 R=240 tau=80: 50/50 no_press=0
+{"label": "locked_port_g4_precache_control", "backend": "native-c-via-ipc", "totals": {"rounds": 1200, "hits": 1199, "no_press": 0, "oracle": 1200, "presses": 1200}, "mean_hit": 0.9991666666666666, "no_press_rate": 0.0, "oracle_rate": 1.0, "agent_cpu_us_per_update": 107.14361748080263, "wall_seconds": 18.084465742111206, "bench_unchanged": true}
