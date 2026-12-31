@@ -1,0 +1,3988 @@
+[
+  {
+    "file": "00000__ORIG__deltias_slapping.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 1517.0,
+      "bar_x1": 1565.0,
+      "bar_y0": 264.0,
+      "bar_y1": 873.0,
+      "needle_y": 583.0020274452031,
+      "zone_top": 549.9912109375,
+      "zone_bot": 583.0,
+      "needle_pos": 0.5238128529477883,
+      "zone_lo": 0.4696078896522522,
+      "zone_hi": 0.5254515599343186,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9836065769195557
+      ],
+      "f_red": 1.0,
+      "yellow": 0.4967213114754098,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": 0.20040886104106903,
+        "gamma": 1.0257129669189453,
+        "beta": 1.100423812866211,
+        "kR": 1.0108356475830078,
+        "kB": 1.0389875173568726,
+        "alpha": 252.9866180419922
+      }
+    }
+  },
+  {
+    "file": "00001__ORIG__fandom_FishFightBar.png.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 10.0,
+      "bar_x1": 58.0,
+      "bar_y0": 18.0,
+      "bar_y1": 566.0,
+      "needle_y": 394.8665296624585,
+      "zone_top": 298.756103515625,
+      "zone_bot": 372.9930419921875,
+      "needle_pos": 0.6877126453694499,
+      "zone_lo": 0.5123286843299866,
+      "zone_hi": 0.6496223211288452,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9763205647468567
+      ],
+      "f_red": 1.0,
+      "yellow": 0.3879781420765027,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": -0.027918176725506783,
+        "gamma": 0.9875085949897766,
+        "beta": -3.121694326400757,
+        "kR": 0.9964808225631714,
+        "kB": 1.019591212272644,
+        "alpha": 255.3070831298828
+      }
+    }
+  },
+  {
+    "file": "00002__ORIG__gamersberg_bar.webp.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 4.0,
+      "bar_x1": 17.0,
+      "bar_y0": 5.0,
+      "bar_y1": 177.0,
+      "needle_y": 123.44989671209107,
+      "zone_top": 93.34149932861328,
+      "zone_bot": 116.53560638427734,
+      "needle_pos": 0.688662190186576,
+      "zone_lo": 0.5136133432388306,
+      "zone_hi": 0.6542767882347107,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9884393215179443
+      ],
+      "f_red": 1.0,
+      "yellow": 0.3815028901734104,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": -0.04082087427377701,
+        "gamma": 0.9949243664741516,
+        "beta": -2.0300774574279785,
+        "kR": 0.9879959225654602,
+        "kB": 1.0454903841018677,
+        "alpha": 262.1498107910156
+      }
+    }
+  },
+  {
+    "file": "00003__ORIG__itemlevel_slap.png.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 1053.0,
+      "bar_x1": 1087.0,
+      "bar_y0": 134.0,
+      "bar_y1": 568.0,
+      "needle_y": 390.8831238470024,
+      "zone_top": 372.2398376464844,
+      "zone_bot": 390.5,
+      "needle_pos": 0.591896598725812,
+      "zone_lo": 0.5489397048950195,
+      "zone_hi": 0.5933179723502304,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9988505840301514
+      ],
+      "f_red": 1.0,
+      "yellow": 0.5080459770114942,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": -0.25112462043762207,
+        "gamma": 0.9896849393844604,
+        "beta": -3.1895699501037598,
+        "kR": 0.9944926500320435,
+        "kB": 0.9871455430984497,
+        "alpha": 256.64813232421875
+      }
+    }
+  },
+  {
+    "file": "00004__ORIG__spot_ui.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 948.0,
+      "bar_x1": 978.0,
+      "bar_y0": 179.0,
+      "bar_y1": 549.0,
+      "needle_y": 473.78098035418685,
+      "zone_top": 319.1181945800781,
+      "zone_bot": 393.1794738769531,
+      "needle_pos": 0.7967053523086132,
+      "zone_lo": 0.37869781255722046,
+      "zone_hi": 0.5815661549568176,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.993261456489563
+      ],
+      "f_red": 1.0,
+      "yellow": 0.33423180592991913,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": -0.056740470230579376,
+        "gamma": 0.9900327920913696,
+        "beta": 1.1720428466796875,
+        "kR": 0.9914683103561401,
+        "kB": 0.9323683977127075,
+        "alpha": 244.38583374023438
+      }
+    }
+  },
+  {
+    "file": "00005__ORIG__yt_1sVTcXHxxqU.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 1124.0,
+      "bar_x1": 1170.0,
+      "bar_y0": 155.0,
+      "bar_y1": 697.0,
+      "needle_y": 390.8401026454107,
+      "zone_top": 367.3370361328125,
+      "zone_bot": 518.900146484375,
+      "needle_pos": 0.43512934067418946,
+      "zone_lo": 0.3917657434940338,
+      "zone_hi": 0.6732475161552429,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9244935512542725
+      ],
+      "f_red": 0.5,
+      "yellow": 0.24861878453038674,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": 0.009287236258387566,
+        "gamma": 1.0097230672836304,
+        "beta": 4.826539039611816,
+        "kR": 1.0084984302520752,
+        "kB": 0.9713018536567688,
+        "alpha": 252.5004425048828
+      }
+    }
+  },
+  {
+    "file": "00006__ORIG__yt_EbJdNBxwwec.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 1058.0,
+      "bar_x1": 1095.0,
+      "bar_y0": 130.0,
+      "bar_y1": 599.0,
+      "needle_y": 281.12323089465724,
+      "zone_top": 246.8812713623047,
+      "zone_bot": 406.7992248535156,
+      "needle_pos": 0.32222437290971695,
+      "zone_lo": 0.2492137998342514,
+      "zone_hi": 0.5923224687576294,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9840425252914429
+      ],
+      "f_red": 1.0,
+      "yellow": 0.2,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": 0.45387303829193115,
+        "gamma": 0.9899906516075134,
+        "beta": 1.0104135274887085,
+        "kR": 1.0295372009277344,
+        "kB": 0.9994310736656189,
+        "alpha": 248.02761840820312
+      }
+    }
+  },
+  {
+    "file": "00007__ORIG__yt_VfvcXpnss4k.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 1157.0,
+      "bar_x1": 1209.0,
+      "bar_y0": 73.0,
+      "bar_y1": 663.0,
+      "needle_y": 393.4440940211389,
+      "zone_top": 370.7805480957031,
+      "zone_bot": 416.43328857421875,
+      "needle_pos": 0.543125583086676,
+      "zone_lo": 0.5047128200531006,
+      "zone_hi": 0.5837852358818054,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9712352156639099
+      ],
+      "f_red": 1.0,
+      "yellow": 0.4619289340101523,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": 0.007552138529717922,
+        "gamma": 1.0703163146972656,
+        "beta": 1.7285652160644531,
+        "kR": 1.0145622491836548,
+        "kB": 0.8875352144241333,
+        "alpha": 245.7476348876953
+      }
+    }
+  },
+  {
+    "file": "00008__NEG__deltias_header.png.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00009__NEG__fandom_FishFightArena.png.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00010__NEG__gamersberg_fishfights.webp.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00011__NEG__is_-fish-fight-s-5.webp.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00012__NEG__is_p-minigame-met-4.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00013__NEG__is_r-fish-fight-s-1.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00014__NEG__is_r-fish-fight-s-4.png.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00015__NEG__itemlevel_cover.png.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00016__NEG__itemlevel_rework.png.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00017__NEG__spot_arena.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00018__NEG__spot_minigame.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00019__NEG__yt_-gDyGRw0Rqk.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00020__NEG__yt_294HssSPVgg.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00021__NEG__yt_3pbsIbl2MWc.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00022__NEG__yt_42Jg97jYW1I.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00023__NEG__yt_4_jYsVqmFzI.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00024__NEG__yt_50Ynkwi74Dw.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00025__NEG__yt_8WVPvPnwPUo.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00026__NEG__yt_8zzC6y3saUw.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00027__NEG__yt_B040kFcftLQ.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00028__NEG__yt_BYE4qTNUpxI.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00029__NEG__yt_BsyPlVQ_7nc.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00030__NEG__yt_DfrWkANg_E4.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00031__NEG__yt_DsVxvCOoJr0.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00032__NEG__yt_E1pNIBOUy9E.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00033__NEG__yt_FfovW-stmHA.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00034__NEG__yt_G9uQjeN6SVg.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00035__NEG__yt_GNibCtQSkMo.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00036__NEG__yt_GaJZ7BvIJH8.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00037__NEG__yt_GbLsadM7ksg.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00038__NEG__yt_HNcgYD3chY0.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00039__NEG__yt_HxvjXm2YBZA.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00040__NEG__yt_JR7cUIaDSQ4.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00041__NEG__yt_KL8XKWy8Fq4.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00042__NEG__yt_KnCRhRG4dBU.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00043__NEG__yt_LyRfyG2hQao.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00044__NEG__yt_MOEEgvUnnUQ.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00045__NEG__yt_MZvPAZ4g3AI.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00046__NEG__yt_Mx8VJQLlyn0.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00047__NEG__yt_OpntMV9hlGY.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00048__NEG__yt_P35Ge0VJ4ws.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00049__NEG__yt_Q4LqW28Ry-8.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00050__NEG__yt_Rs-d-2FITWo.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00051__NEG__yt_V-RqfuAr0Y4.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00052__NEG__yt_VFgomDk10EU.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00053__NEG__yt_VcnqKzZjZ3I.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00054__NEG__yt_VzjxV81sanM.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00055__NEG__yt_Wg5Dyb-eW7U.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00056__NEG__yt_WqfNGCZU2Yk.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00057__NEG__yt_XSjERND1MIM.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00058__NEG__yt_XfceckQtIrA.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00059__NEG__yt_YxHe3KdGY4I.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00060__NEG__yt_af5hopsVveA.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00061__NEG__yt_bG8YkYApaV0.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00062__NEG__yt_blDUu1rLCwE.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00063__NEG__yt_cjGamsYMbcI.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00064__NEG__yt_d10bFknf6_k.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00065__NEG__yt_eqfoy20-ztM.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00066__NEG__yt_fHc6BVpn9uI.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00067__NEG__yt_fiRv8gxljyY.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00068__NEG__yt_gVLtRfd6Vcg.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00069__NEG__yt_hLPioYLs3fQ.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00070__NEG__yt_hWQoMP264hU.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00071__NEG__yt_k3UerifdsCU.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00072__NEG__yt_k7fReX5NoI0.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00073__NEG__yt_mGktSMxfiGk.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00074__NEG__yt_o2oXFTDVRvM.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00075__NEG__yt_owv1913EZoo.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00076__NEG__yt_ox70snhet1Y.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00077__NEG__yt_qr-7TyOe-DU.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00078__NEG__yt_tI4rrSr6sTo.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00079__NEG__yt_tSipV0A1lCQ.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00080__NEG__yt_tZooQqYN4Zk.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00081__NEG__yt_vP1l-DjDuug.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00082__NEG__yt_vnVMMhkvMkM.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00083__NEG__yt_xyXsE0-Z8lM.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00084__NEG__yt_zwmrmOKC6_o.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00085__G2__fandom_FishFightBar.png.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 17.0,
+      "bar_x1": 108.0,
+      "bar_y0": 33.0,
+      "bar_y1": 1037.0,
+      "needle_y": 723.2939656577967,
+      "zone_top": 546.86181640625,
+      "zone_bot": 683.7130126953125,
+      "needle_pos": 0.6875437904958134,
+      "zone_lo": 0.511814534664154,
+      "zone_hi": 0.649116575717926,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9840795993804932
+      ],
+      "f_red": 1.0,
+      "yellow": 0.39601990049751246,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": -0.17418834567070007,
+        "gamma": 1.0199450254440308,
+        "beta": -30.26519775390625,
+        "kR": 0.9909136891365051,
+        "kB": 1.0542807579040527,
+        "alpha": 341.5683898925781
+      }
+    }
+  },
+  {
+    "file": "00086__G2__fandom_FishFightBar.png.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 17.0,
+      "bar_x1": 108.0,
+      "bar_y0": 32.0,
+      "bar_y1": 1038.0,
+      "needle_y": 724.0006246949079,
+      "zone_top": 545.6768188476562,
+      "zone_bot": 685.3948974609375,
+      "needle_pos": 0.6878733843885764,
+      "zone_lo": 0.5106131434440613,
+      "zone_hi": 0.6504919528961182,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9801390171051025
+      ],
+      "f_red": 1.0,
+      "yellow": 0.3753723932472691,
+      "photocal": {
+        "dh": -5,
+        "dh_raw": -5.111611366271973,
+        "gamma": 0.8213172554969788,
+        "beta": -5.882869243621826,
+        "kR": 0.9899657964706421,
+        "kB": 1.0168980360031128,
+        "alpha": 295.03826904296875
+      }
+    }
+  },
+  {
+    "file": "00087__G2__fandom_FishFightBar.png.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 5.0,
+      "bar_x1": 26.0,
+      "bar_y0": 8.0,
+      "bar_y1": 257.0,
+      "needle_y": 179.2155979560946,
+      "zone_top": 136.2537384033203,
+      "zone_bot": 168.64991760253906,
+      "needle_pos": 0.6876128431971671,
+      "zone_lo": 0.5150752663612366,
+      "zone_hi": 0.649196445941925,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        0.6666666666666666,
+        0.6666666666666666,
+        0.9879999756813049
+      ],
+      "f_red": 1.0,
+      "yellow": 0.392,
+      "photocal": {
+        "dh": -5,
+        "dh_raw": -5.033221244812012,
+        "gamma": 1.0243936777114868,
+        "beta": -4.814269065856934,
+        "kR": 1.0643380880355835,
+        "kB": 0.8821984529495239,
+        "alpha": 357.3260498046875
+      }
+    }
+  },
+  {
+    "file": "00088__G2__fandom_FishFightBar.png.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 17.0,
+      "bar_x1": 109.0,
+      "bar_y0": 32.0,
+      "bar_y1": 1042.0,
+      "needle_y": 726.7093070860498,
+      "zone_top": 550.2498779296875,
+      "zone_bot": 684.49951171875,
+      "needle_pos": 0.6878309971149007,
+      "zone_lo": 0.5131186842918396,
+      "zone_hi": 0.6470292210578918,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9945598244667053
+      ],
+      "f_red": 1.0,
+      "yellow": 0.4114737883283877,
+      "photocal": {
+        "dh": -1,
+        "dh_raw": -0.5298311710357666,
+        "gamma": 1.496875286102295,
+        "beta": 42.55620193481445,
+        "kR": 0.9642163515090942,
+        "kB": 1.0147775411605835,
+        "alpha": 343.9670715332031
+      }
+    }
+  },
+  {
+    "file": "00089__G2__fandom_FishFightBar.png.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 13.0,
+      "bar_x1": 81.0,
+      "bar_y0": 24.0,
+      "bar_y1": 775.0,
+      "needle_y": 540.5265793689733,
+      "zone_top": 409.5436096191406,
+      "zone_bot": 510.8466796875,
+      "needle_pos": 0.687785059079858,
+      "zone_lo": 0.5133736729621887,
+      "zone_hi": 0.649596095085144,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9920212626457214
+      ],
+      "f_red": 1.0,
+      "yellow": 0.42154255319148937,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": -0.17157205939292908,
+        "gamma": 1.006231665611267,
+        "beta": 27.03879165649414,
+        "kR": 0.7049644589424133,
+        "kB": 0.9196722507476807,
+        "alpha": 247.5778350830078
+      }
+    }
+  },
+  {
+    "file": "00090__G2__fandom_FishFightBar.png.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 10.0,
+      "bar_x1": 58.0,
+      "bar_y0": 18.0,
+      "bar_y1": 567.0,
+      "needle_y": 395.51332531811937,
+      "zone_top": 295.82928466796875,
+      "zone_bot": 376.90301513671875,
+      "needle_pos": 0.6876381153335508,
+      "zone_lo": 0.5060642957687378,
+      "zone_hi": 0.6555610299110413,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9872727394104004
+      ],
+      "f_red": 1.0,
+      "yellow": 0.37454545454545457,
+      "photocal": {
+        "dh": 4,
+        "dh_raw": 3.8499536514282227,
+        "gamma": 0.8938573002815247,
+        "beta": -63.56692123413086,
+        "kR": 0.8076665997505188,
+        "kB": 1.1019564867019653,
+        "alpha": 536.7308349609375
+      }
+    }
+  },
+  {
+    "file": "00091__G2__fandom_FishFightBar.png.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 18.0,
+      "bar_x1": 107.0,
+      "bar_y0": 33.0,
+      "bar_y1": 1028.0,
+      "needle_y": 718.6309715815487,
+      "zone_top": 542.6810302734375,
+      "zone_bot": 679.5048828125,
+      "needle_pos": 0.6890763533482901,
+      "zone_lo": 0.5122422575950623,
+      "zone_hi": 0.650758683681488,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9829317331314087
+      ],
+      "f_red": 1.0,
+      "yellow": 0.3744979919678715,
+      "photocal": {
+        "dh": -5,
+        "dh_raw": -5.125481605529785,
+        "gamma": 1.312451958656311,
+        "beta": 42.54425048828125,
+        "kR": 0.8236570954322815,
+        "kB": 0.8965563774108887,
+        "alpha": 118.87367248535156
+      }
+    }
+  },
+  {
+    "file": "00092__G2__fandom_FishFightBar.png.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 20.0,
+      "bar_x1": 121.0,
+      "bar_y0": 36.0,
+      "bar_y1": 1165.0,
+      "needle_y": 812.4255746809745,
+      "zone_top": 611.177978515625,
+      "zone_bot": 770.876220703125,
+      "needle_pos": 0.6877108721709251,
+      "zone_lo": 0.5094578862190247,
+      "zone_hi": 0.6517947316169739,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9915929436683655
+      ],
+      "f_red": 1.0,
+      "yellow": 0.37964601769911505,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": 0.08312680572271347,
+        "gamma": 1.1692112684249878,
+        "beta": -7.305887699127197,
+        "kR": 0.9779462218284607,
+        "kB": 0.9280444383621216,
+        "alpha": 309.4112854003906
+      }
+    }
+  },
+  {
+    "file": "00093__G2__fandom_FishFightBar.png.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 13.0,
+      "bar_x1": 77.0,
+      "bar_y0": 24.0,
+      "bar_y1": 741.0,
+      "needle_y": 516.6509999435515,
+      "zone_top": 383.91015625,
+      "zone_bot": 493.6231384277344,
+      "needle_pos": 0.6871004183313131,
+      "zone_lo": 0.5019667744636536,
+      "zone_hi": 0.6563781499862671,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.988161563873291
+      ],
+      "f_red": 1.0,
+      "yellow": 0.36908077994428967,
+      "photocal": {
+        "dh": -6,
+        "dh_raw": -6.139573097229004,
+        "gamma": 1.7266687154769897,
+        "beta": 26.503599166870117,
+        "kR": 1.0259228944778442,
+        "kB": 0.9609144330024719,
+        "alpha": 201.25439453125
+      }
+    }
+  },
+  {
+    "file": "00094__G2__fandom_FishFightBar.png.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 10.0,
+      "bar_x1": 58.0,
+      "bar_y0": 8.0,
+      "bar_y1": 556.0,
+      "needle_y": 384.8688949619746,
+      "zone_top": 289.53106689453125,
+      "zone_bot": 363.6203308105469,
+      "needle_pos": 0.6877169616094427,
+      "zone_lo": 0.5137428045272827,
+      "zone_hi": 0.6507670283317566,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9826958179473877
+      ],
+      "f_red": 1.0,
+      "yellow": 0.38979963570127507,
+      "photocal": {
+        "dh": -6,
+        "dh_raw": -5.940160751342773,
+        "gamma": 0.6866784691810608,
+        "beta": -29.01498794555664,
+        "kR": 0.9969660043716431,
+        "kB": 0.9747382998466492,
+        "alpha": 257.74951171875
+      }
+    }
+  },
+  {
+    "file": "00095__G2__fandom_FishFightBar.png.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 5.0,
+      "bar_x1": 25.0,
+      "bar_y0": 8.0,
+      "bar_y1": 252.0,
+      "needle_y": 176.50611716627898,
+      "zone_top": 135.11767578125,
+      "zone_bot": 167.35520935058594,
+      "needle_pos": 0.6905988408454057,
+      "zone_lo": 0.5209740996360779,
+      "zone_hi": 0.6571934819221497,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9836734533309937
+      ],
+      "f_red": 1.0,
+      "yellow": 0.42857142857142855,
+      "photocal": {
+        "dh": -3,
+        "dh_raw": -2.800666332244873,
+        "gamma": 1.276542067527771,
+        "beta": -11.189831733703613,
+        "kR": 0.863839864730835,
+        "kB": 0.8936288952827454,
+        "alpha": 175.82960510253906
+      }
+    }
+  },
+  {
+    "file": "00096__G2__fandom_FishFightBar.png.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 19.0,
+      "bar_x1": 118.0,
+      "bar_y0": 30.0,
+      "bar_y1": 1126.0,
+      "needle_y": 783.8114596484562,
+      "zone_top": 589.2320556640625,
+      "zone_bot": 741.86572265625,
+      "needle_pos": 0.6877841785113652,
+      "zone_lo": 0.5102482438087463,
+      "zone_hi": 0.6504249572753906,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9781221747398376
+      ],
+      "f_red": 1.0,
+      "yellow": 0.3646308113035551,
+      "photocal": {
+        "dh": 4,
+        "dh_raw": 4.381008625030518,
+        "gamma": 1.1577074527740479,
+        "beta": -4.544534206390381,
+        "kR": 1.306880235671997,
+        "kB": 1.206465482711792,
+        "alpha": 216.6973876953125
+      }
+    }
+  },
+  {
+    "file": "00097__G2__gamersberg_bar.webp.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 2.0,
+      "bar_x1": 6.0,
+      "bar_y0": 2.0,
+      "bar_y1": 73.0,
+      "needle_y": 50.85820330662718,
+      "zone_top": 38.449275970458984,
+      "zone_bot": 47.71126937866211,
+      "needle_pos": 0.6881437085440448,
+      "zone_lo": 0.5133700966835022,
+      "zone_hi": 0.6579052209854126,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        0.5,
+        0.9930555820465088
+      ],
+      "f_red": 1.0,
+      "yellow": 0.4027777777777778,
+      "photocal": {
+        "dh": 2,
+        "dh_raw": 2.3450822830200195,
+        "gamma": 0.9627531170845032,
+        "beta": -58.977779388427734,
+        "kR": 1.0428944826126099,
+        "kB": 0.8660016059875488,
+        "alpha": 260.5778503417969
+      }
+    }
+  },
+  {
+    "file": "00098__G2__gamersberg_bar.webp.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 3.0,
+      "bar_x1": 14.0,
+      "bar_y0": 5.0,
+      "bar_y1": 146.0,
+      "needle_y": 101.52850953011118,
+      "zone_top": 76.30059051513672,
+      "zone_bot": 96.2684555053711,
+      "needle_pos": 0.6845993583695829,
+      "zone_lo": 0.5056779384613037,
+      "zone_hi": 0.6543862223625183,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9823943376541138
+      ],
+      "f_red": 1.0,
+      "yellow": 0.4014084507042254,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": -0.2239518165588379,
+        "gamma": 0.8562589883804321,
+        "beta": -39.88033676147461,
+        "kR": 1.0514835119247437,
+        "kB": 1.0338234901428223,
+        "alpha": 264.88519287109375
+      }
+    }
+  },
+  {
+    "file": "00099__G2__gamersberg_bar.webp.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 6.0,
+      "bar_x1": 36.0,
+      "bar_y0": 11.0,
+      "bar_y1": 358.0,
+      "needle_y": 250.44462399587763,
+      "zone_top": 189.58009338378906,
+      "zone_bot": 235.40919494628906,
+      "needle_pos": 0.690042144080339,
+      "zone_lo": 0.5146400332450867,
+      "zone_hi": 0.649594247341156,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9856321811676025
+      ],
+      "f_red": 1.0,
+      "yellow": 0.39080459770114945,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": 0.0032065212726593018,
+        "gamma": 0.9897509813308716,
+        "beta": 28.520477294921875,
+        "kR": 0.9895082712173462,
+        "kB": 1.0074341297149658,
+        "alpha": 195.17283630371094
+      }
+    }
+  },
+  {
+    "file": "00100__G2__gamersberg_bar.webp.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 3.0,
+      "bar_x1": 11.0,
+      "bar_y0": 4.0,
+      "bar_y1": 122.0,
+      "needle_y": 85.09927973234628,
+      "zone_top": 64.74359130859375,
+      "zone_bot": 80.35945892333984,
+      "needle_pos": 0.6872820316300532,
+      "zone_lo": 0.5147761702537537,
+      "zone_hi": 0.6555886268615723,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9831932783126831
+      ],
+      "f_red": 1.0,
+      "yellow": 0.3865546218487395,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": -0.08320502936840057,
+        "gamma": 1.014613389968872,
+        "beta": -1.9454872608184814,
+        "kR": 0.9834449291229248,
+        "kB": 1.1713051795959473,
+        "alpha": 266.5707092285156
+      }
+    }
+  },
+  {
+    "file": "00101__G2__gamersberg_bar.webp.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 4.0,
+      "bar_x1": 17.0,
+      "bar_y0": 5.0,
+      "bar_y1": 177.0,
+      "needle_y": 123.44588228295284,
+      "zone_top": 92.45366668701172,
+      "zone_bot": 117.62056732177734,
+      "needle_pos": 0.6886388504822839,
+      "zone_lo": 0.508451521396637,
+      "zone_hi": 0.6605846881866455,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9913294911384583
+      ],
+      "f_red": 1.0,
+      "yellow": 0.3930635838150289,
+      "photocal": {
+        "dh": -2,
+        "dh_raw": -1.5101046562194824,
+        "gamma": 1.1746394634246826,
+        "beta": -2.4276375770568848,
+        "kR": 1.0157238245010376,
+        "kB": 1.0866432189941406,
+        "alpha": 221.2899627685547
+      }
+    }
+  },
+  {
+    "file": "00102__G2__gamersberg_bar.webp.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 3.0,
+      "bar_x1": 15.0,
+      "bar_y0": 4.0,
+      "bar_y1": 152.0,
+      "needle_y": 105.35513501395702,
+      "zone_top": 79.75262451171875,
+      "zone_bot": 98.86717987060547,
+      "needle_pos": 0.6848319933375475,
+      "zone_lo": 0.5118420720100403,
+      "zone_hi": 0.6477512121200562,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        0.6666666666666666,
+        0.5,
+        0.9932885766029358
+      ],
+      "f_red": 1.0,
+      "yellow": 0.40939597315436244,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": 0.06836824864149094,
+        "gamma": 0.7720553278923035,
+        "beta": 2.6762516498565674,
+        "kR": 0.9877327084541321,
+        "kB": 1.032932996749878,
+        "alpha": 147.25587463378906
+      }
+    }
+  },
+  {
+    "file": "00103__G2__gamersberg_bar.webp.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 3.0,
+      "bar_x1": 12.0,
+      "bar_y0": 4.0,
+      "bar_y1": 126.0,
+      "needle_y": 87.91454907209575,
+      "zone_top": 65.85002136230469,
+      "zone_bot": 84.12181091308594,
+      "needle_pos": 0.6878241727220963,
+      "zone_lo": 0.5069673657417297,
+      "zone_hi": 0.6649328470230103,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        0.6666666666666666,
+        1.0,
+        1.0
+      ],
+      "f_red": 1.0,
+      "yellow": 0.2845528455284553,
+      "photocal": {
+        "dh": -4,
+        "dh_raw": -4.093762397766113,
+        "gamma": 1.0496922731399536,
+        "beta": -33.94508361816406,
+        "kR": 1.048198938369751,
+        "kB": 1.0221967697143555,
+        "alpha": 447.8109436035156
+      }
+    }
+  },
+  {
+    "file": "00104__G2__gamersberg_bar.webp.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 5.0,
+      "bar_x1": 24.0,
+      "bar_y0": 7.0,
+      "bar_y1": 235.0,
+      "needle_y": 163.9920255183413,
+      "zone_top": 124.58937072753906,
+      "zone_bot": 154.41062927246094,
+      "needle_pos": 0.6885615154313215,
+      "zone_lo": 0.515742838382721,
+      "zone_hi": 0.6509237885475159,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        0.3333333333333333,
+        0.6666666666666666,
+        0.9868995547294617
+      ],
+      "f_red": 1.0,
+      "yellow": 0.3930131004366812,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": -0.1293678879737854,
+        "gamma": 0.9894466400146484,
+        "beta": -24.070106506347656,
+        "kR": 0.9962243437767029,
+        "kB": 1.1251448392868042,
+        "alpha": 326.85528564453125
+      }
+    }
+  },
+  {
+    "file": "00105__G2__gamersberg_bar.webp.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 5.0,
+      "bar_x1": 24.0,
+      "bar_y0": 7.0,
+      "bar_y1": 241.0,
+      "needle_y": 168.4565271785601,
+      "zone_top": 126.89323425292969,
+      "zone_bot": 159.73040771484375,
+      "needle_pos": 0.6899851588827355,
+      "zone_lo": 0.5123642683029175,
+      "zone_hi": 0.6569675803184509,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        0.3333333333333333,
+        1.0,
+        0.9914893507957458
+      ],
+      "f_red": 1.0,
+      "yellow": 0.3829787234042553,
+      "photocal": {
+        "dh": -4,
+        "dh_raw": -4.112053394317627,
+        "gamma": 0.6335881352424622,
+        "beta": -36.97893524169922,
+        "kR": 1.0145612955093384,
+        "kB": 1.0348291397094727,
+        "alpha": 270.919677734375
+      }
+    }
+  },
+  {
+    "file": "00106__G2__gamersberg_bar.webp.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 3.0,
+      "bar_x1": 14.0,
+      "bar_y0": 4.0,
+      "bar_y1": 143.0,
+      "needle_y": 100.12690558023222,
+      "zone_top": 75.39437866210938,
+      "zone_bot": 93.64212036132812,
+      "needle_pos": 0.6915604718002318,
+      "zone_lo": 0.5136286020278931,
+      "zone_hi": 0.6521015763282776,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9928571581840515
+      ],
+      "f_red": 1.0,
+      "yellow": 0.42857142857142855,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": 0.061750419437885284,
+        "gamma": 0.9962809085845947,
+        "beta": 13.904935836791992,
+        "kR": 1.0095422267913818,
+        "kB": 1.0553709268569946,
+        "alpha": 227.90382385253906
+      }
+    }
+  },
+  {
+    "file": "00107__G2__gamersberg_bar.webp.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 3.0,
+      "bar_x1": 10.0,
+      "bar_y0": 3.0,
+      "bar_y1": 110.0,
+      "needle_y": 76.89942097103773,
+      "zone_top": 58.37133026123047,
+      "zone_bot": 72.34918212890625,
+      "needle_pos": 0.6906487941218479,
+      "zone_lo": 0.5174890756607056,
+      "zone_hi": 0.6574689745903015,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        0.3333333333333333,
+        1.0,
+        0.9907407164573669
+      ],
+      "f_red": 1.0,
+      "yellow": 0.4074074074074074,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": -0.2807904779911041,
+        "gamma": 1.327213168144226,
+        "beta": 2.7871944904327393,
+        "kR": 0.9923045039176941,
+        "kB": 1.0223445892333984,
+        "alpha": 405.85064697265625
+      }
+    }
+  },
+  {
+    "file": "00108__G2__gamersberg_bar.webp.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 6.0,
+      "bar_x1": 26.0,
+      "bar_y0": 9.0,
+      "bar_y1": 255.0,
+      "needle_y": 177.70289505139192,
+      "zone_top": 134.75152587890625,
+      "zone_bot": 168.8382110595703,
+      "needle_pos": 0.6857841262251704,
+      "zone_lo": 0.5111850500106812,
+      "zone_hi": 0.6538138389587402,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9878542423248291
+      ],
+      "f_red": 1.0,
+      "yellow": 0.3967611336032389,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": 0.43712422251701355,
+        "gamma": 1.829072117805481,
+        "beta": -6.051388740539551,
+        "kR": 1.2826417684555054,
+        "kB": 1.1521865129470825,
+        "alpha": 204.42689514160156
+      }
+    }
+  },
+  {
+    "file": "00109__G2__spot_ui.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 42.0,
+      "bar_x1": 64.0,
+      "bar_y0": 14.0,
+      "bar_y1": 297.0,
+      "needle_y": 239.81890972511056,
+      "zone_top": 119.99321746826172,
+      "zone_bot": 182.69639587402344,
+      "needle_pos": 0.7979466774738889,
+      "zone_lo": 0.37453433871269226,
+      "zone_hi": 0.5996339321136475,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9894366264343262
+      ],
+      "f_red": 1.0,
+      "yellow": 0.323943661971831,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": -0.2868897318840027,
+        "gamma": 1.3462369441986084,
+        "beta": -44.22206497192383,
+        "kR": 1.2508256435394287,
+        "kB": 1.0413693189620972,
+        "alpha": 222.56690979003906
+      }
+    }
+  },
+  {
+    "file": "00110__G2__spot_ui.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 50.0,
+      "bar_x1": 87.0,
+      "bar_y0": 18.0,
+      "bar_y1": 468.0,
+      "needle_y": 376.79435059545233,
+      "zone_top": 186.51400756835938,
+      "zone_bot": 280.5521545410156,
+      "needle_pos": 0.7973207791010052,
+      "zone_lo": 0.3744755685329437,
+      "zone_hi": 0.5856714248657227,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9844789505004883
+      ],
+      "f_red": 1.0,
+      "yellow": 0.3348115299334812,
+      "photocal": {
+        "dh": -5,
+        "dh_raw": -4.969448089599609,
+        "gamma": 0.995875358581543,
+        "beta": 59.591392517089844,
+        "kR": 0.9594637155532837,
+        "kB": 0.8396350741386414,
+        "alpha": 194.78506469726562
+      }
+    }
+  },
+  {
+    "file": "00111__G2__spot_ui.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 546.0,
+      "bar_x1": 561.0,
+      "bar_y0": 103.0,
+      "bar_y1": 315.0,
+      "needle_y": 272.158787278398,
+      "zone_top": 181.96011352539062,
+      "zone_bot": 227.0801544189453,
+      "needle_pos": 0.7979188079169717,
+      "zone_lo": 0.37245336174964905,
+      "zone_hi": 0.5900007486343384,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.98591548204422
+      ],
+      "f_red": 1.0,
+      "yellow": 0.323943661971831,
+      "photocal": {
+        "dh": -4,
+        "dh_raw": -4.221549987792969,
+        "gamma": 1.4820524454116821,
+        "beta": -4.233627796173096,
+        "kR": 0.999517560005188,
+        "kB": 1.0248305797576904,
+        "alpha": 248.52407836914062
+      }
+    }
+  },
+  {
+    "file": "00112__G2__spot_ui.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 27.0,
+      "bar_x1": 68.0,
+      "bar_y0": 33.0,
+      "bar_y1": 521.0,
+      "needle_y": 421.00916049489206,
+      "zone_top": 213.58750915527344,
+      "zone_bot": 319.2451171875,
+      "needle_pos": 0.7951007387190411,
+      "zone_lo": 0.3700563609600067,
+      "zone_hi": 0.5886170268058777,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9948875308036804
+      ],
+      "f_red": 1.0,
+      "yellow": 0.310838445807771,
+      "photocal": {
+        "dh": 2,
+        "dh_raw": 1.7717666625976562,
+        "gamma": 1.2152495384216309,
+        "beta": 25.6983642578125,
+        "kR": 1.0013327598571777,
+        "kB": 0.8640352487564087,
+        "alpha": 284.44989013671875
+      }
+    }
+  },
+  {
+    "file": "00113__G2__spot_ui.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 947.0,
+      "bar_x1": 979.0,
+      "bar_y0": 179.0,
+      "bar_y1": 549.0,
+      "needle_y": 473.89356525372517,
+      "zone_top": 316.7850036621094,
+      "zone_bot": 393.2926025390625,
+      "needle_pos": 0.7970096358208788,
+      "zone_lo": 0.3723919093608856,
+      "zone_hi": 0.5818719267845154,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9959568977355957
+      ],
+      "f_red": 1.0,
+      "yellow": 0.33153638814016173,
+      "photocal": {
+        "dh": 2,
+        "dh_raw": 2.0451366901397705,
+        "gamma": 1.0291475057601929,
+        "beta": 77.45521545410156,
+        "kR": 1.0091984272003174,
+        "kB": 1.006446123123169,
+        "alpha": 150.5628204345703
+      }
+    }
+  },
+  {
+    "file": "00114__G2__spot_ui.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 514.0,
+      "bar_x1": 529.0,
+      "bar_y0": 97.0,
+      "bar_y1": 297.0,
+      "needle_y": 256.0220617753949,
+      "zone_top": 171.43890380859375,
+      "zone_bot": 212.7314453125,
+      "needle_pos": 0.7951103088769744,
+      "zone_lo": 0.3721945285797119,
+      "zone_hi": 0.5836572051048279,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9925373196601868
+      ],
+      "f_red": 1.0,
+      "yellow": 0.3333333333333333,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": 0.10781349241733551,
+        "gamma": 1.046138048171997,
+        "beta": 1.4352518320083618,
+        "kR": 1.0091785192489624,
+        "kB": 1.0900002717971802,
+        "alpha": 221.619873046875
+      }
+    }
+  },
+  {
+    "file": "00115__G2__spot_ui.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 7.0,
+      "bar_x1": 18.0,
+      "bar_y0": 6.0,
+      "bar_y1": 158.0,
+      "needle_y": 122.79668263471237,
+      "zone_top": 62.441341400146484,
+      "zone_bot": 89.78191375732422,
+      "needle_pos": 0.7683992278599497,
+      "zone_lo": 0.3713246285915375,
+      "zone_hi": 0.5577757358551025,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9803921580314636
+      ],
+      "f_red": 1.0,
+      "yellow": 0.32679738562091504,
+      "photocal": {
+        "dh": -1,
+        "dh_raw": -1.4959291219711304,
+        "gamma": 1.0049386024475098,
+        "beta": 1.4079420566558838,
+        "kR": 0.9057002663612366,
+        "kB": 0.8356426358222961,
+        "alpha": 224.9229736328125
+      }
+    }
+  },
+  {
+    "file": "00116__G2__spot_ui.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 31.0,
+      "bar_x1": 43.0,
+      "bar_y0": 10.0,
+      "bar_y1": 173.0,
+      "needle_y": 139.8881195500532,
+      "zone_top": 71.32719421386719,
+      "zone_bot": 104.93724822998047,
+      "needle_pos": 0.7968596291414307,
+      "zone_lo": 0.37624046206474304,
+      "zone_hi": 0.588572084903717,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9847561120986938
+      ],
+      "f_red": 1.0,
+      "yellow": 0.3353658536585366,
+      "photocal": {
+        "dh": 5,
+        "dh_raw": 5.160873889923096,
+        "gamma": 1.066358208656311,
+        "beta": 14.915735244750977,
+        "kR": 0.9706602692604065,
+        "kB": 0.9596045017242432,
+        "alpha": 93.03404235839844
+      }
+    }
+  },
+  {
+    "file": "00117__G2__spot_ui.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 948.0,
+      "bar_x1": 978.0,
+      "bar_y0": 179.0,
+      "bar_y1": 549.0,
+      "needle_y": 473.8127121159011,
+      "zone_top": 319.82635498046875,
+      "zone_bot": 392.4488220214844,
+      "needle_pos": 0.7967911138267597,
+      "zone_lo": 0.380611777305603,
+      "zone_hi": 0.5795913934707642,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9878706336021423
+      ],
+      "f_red": 1.0,
+      "yellow": 0.33153638814016173,
+      "photocal": {
+        "dh": -2,
+        "dh_raw": -2.2090601921081543,
+        "gamma": 1.805970549583435,
+        "beta": 29.176271438598633,
+        "kR": 1.2112740278244019,
+        "kB": 1.0528172254562378,
+        "alpha": 208.89549255371094
+      }
+    }
+  },
+  {
+    "file": "00118__G2__spot_ui.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 189.0,
+      "bar_x1": 200.0,
+      "bar_y0": 65.0,
+      "bar_y1": 219.0,
+      "needle_y": 187.28136228932692,
+      "zone_top": 121.51902770996094,
+      "zone_bot": 155.54824829101562,
+      "needle_pos": 0.7940348200605645,
+      "zone_lo": 0.36700665950775146,
+      "zone_hi": 0.5944691300392151,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "f_red": 1.0,
+      "yellow": 0.3225806451612903,
+      "photocal": {
+        "dh": 3,
+        "dh_raw": 3.2155258655548096,
+        "gamma": 0.9388963580131531,
+        "beta": 31.948251724243164,
+        "kR": 0.9945958852767944,
+        "kB": 1.005515694618225,
+        "alpha": 126.48809051513672
+      }
+    }
+  },
+  {
+    "file": "00119__G2__spot_ui.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 10.0,
+      "bar_x1": 40.0,
+      "bar_y0": 20.0,
+      "bar_y1": 389.0,
+      "needle_y": 313.86619718309856,
+      "zone_top": 157.4797821044922,
+      "zone_bot": 235.1941375732422,
+      "needle_pos": 0.7963853582197793,
+      "zone_lo": 0.37257394194602966,
+      "zone_hi": 0.5858919620513916,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9905405640602112
+      ],
+      "f_red": 1.0,
+      "yellow": 0.327027027027027,
+      "photocal": {
+        "dh": -5,
+        "dh_raw": -4.974717617034912,
+        "gamma": 1.9163413047790527,
+        "beta": -70.21095275878906,
+        "kR": 1.242979884147644,
+        "kB": 1.0490407943725586,
+        "alpha": 436.2283020019531
+      }
+    }
+  },
+  {
+    "file": "00120__G2__spot_ui.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 9.0,
+      "bar_x1": 36.0,
+      "bar_y0": 56.0,
+      "bar_y1": 383.0,
+      "needle_y": 316.11471001511273,
+      "zone_top": 177.61508178710938,
+      "zone_bot": 246.47109985351562,
+      "needle_pos": 0.7954578287923937,
+      "zone_lo": 0.37191155552864075,
+      "zone_hi": 0.5855385065078735,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9954268336296082
+      ],
+      "f_red": 1.0,
+      "yellow": 0.3201219512195122,
+      "photocal": {
+        "dh": -3,
+        "dh_raw": -3.3703033924102783,
+        "gamma": 0.9989104866981506,
+        "beta": 27.10980796813965,
+        "kR": 1.0027388334274292,
+        "kB": 0.9351266622543335,
+        "alpha": 118.45890045166016
+      }
+    }
+  },
+  {
+    "file": "00121__G2__deltias_slapping.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 1517.0,
+      "bar_x1": 1565.0,
+      "bar_y0": 264.0,
+      "bar_y1": 873.0,
+      "needle_y": 582.9949681556598,
+      "zone_top": 550.548095703125,
+      "zone_bot": 583.0,
+      "needle_pos": 0.5238012613393428,
+      "zone_lo": 0.47052231431007385,
+      "zone_hi": 0.5254515599343186,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9885246157646179
+      ],
+      "f_red": 1.0,
+      "yellow": 0.5081967213114754,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": -0.08227482438087463,
+        "gamma": 1.017837405204773,
+        "beta": -47.99748611450195,
+        "kR": 0.9717016816139221,
+        "kB": 0.9242566823959351,
+        "alpha": 362.97076416015625
+      }
+    }
+  },
+  {
+    "file": "00122__G2__deltias_slapping.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 694.0,
+      "bar_x1": 715.0,
+      "bar_y0": 121.0,
+      "bar_y1": 399.0,
+      "needle_y": 266.24147921884725,
+      "zone_top": 251.73252868652344,
+      "zone_bot": 266.0,
+      "needle_pos": 0.5224513640965728,
+      "zone_lo": 0.470260888338089,
+      "zone_hi": 0.5251798561151079,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9838709831237793
+      ],
+      "f_red": 1.0,
+      "yellow": 0.5053763440860215,
+      "photocal": {
+        "dh": -3,
+        "dh_raw": -3.2203915119171143,
+        "gamma": 1.2575820684432983,
+        "beta": 31.6780948638916,
+        "kR": 1.039437174797058,
+        "kB": 0.889525294303894,
+        "alpha": 182.5959014892578
+      }
+    }
+  },
+  {
+    "file": "00123__G2__deltias_slapping.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 15.0,
+      "bar_x1": 37.0,
+      "bar_y0": 12.0,
+      "bar_y1": 308.0,
+      "needle_y": 167.01107175926387,
+      "zone_top": 152.772705078125,
+      "zone_bot": 167.0,
+      "needle_pos": 0.5236860532407563,
+      "zone_lo": 0.4755834639072418,
+      "zone_hi": 0.527027027027027,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "f_red": 1.0,
+      "yellow": 0.531986531986532,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": -0.23408585786819458,
+        "gamma": 1.5339818000793457,
+        "beta": -6.515228748321533,
+        "kR": 0.9231762886047363,
+        "kB": 0.8832756876945496,
+        "alpha": 300.47784423828125
+      }
+    }
+  },
+  {
+    "file": "00124__G2__deltias_slapping.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 1517.0,
+      "bar_x1": 1565.0,
+      "bar_y0": 264.0,
+      "bar_y1": 873.0,
+      "needle_y": 582.8763241822664,
+      "zone_top": 549.9329223632812,
+      "zone_bot": 582.5,
+      "needle_pos": 0.5236064436490417,
+      "zone_lo": 0.4695121943950653,
+      "zone_hi": 0.5246305418719212,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9754098653793335
+      ],
+      "f_red": 1.0,
+      "yellow": 0.5278688524590164,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": 0.3060632646083832,
+        "gamma": 0.9944635629653931,
+        "beta": -35.104251861572266,
+        "kR": 1.1141313314437866,
+        "kB": 1.124429702758789,
+        "alpha": 162.57977294921875
+      }
+    }
+  },
+  {
+    "file": "00125__G2__deltias_slapping.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 19.0,
+      "bar_x1": 52.0,
+      "bar_y0": 60.0,
+      "bar_y1": 478.0,
+      "needle_y": 278.2990795756317,
+      "zone_top": 256.59588623046875,
+      "zone_bot": 278.5,
+      "needle_pos": 0.5222466018555783,
+      "zone_lo": 0.4703250825405121,
+      "zone_hi": 0.5251196172248804,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9844868779182434
+      ],
+      "f_red": 1.0,
+      "yellow": 0.5011933174224343,
+      "photocal": {
+        "dh": -6,
+        "dh_raw": -6.250903129577637,
+        "gamma": 1.2952487468719482,
+        "beta": 33.922489166259766,
+        "kR": 0.9805616140365601,
+        "kB": 0.9871901273727417,
+        "alpha": 151.3627166748047
+      }
+    }
+  },
+  {
+    "file": "00126__G2__deltias_slapping.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 37.0,
+      "bar_x1": 70.0,
+      "bar_y0": 185.0,
+      "bar_y1": 610.0,
+      "needle_y": 407.91110028710494,
+      "zone_top": 384.64385986328125,
+      "zone_bot": 408.0,
+      "needle_pos": 0.5244967065578939,
+      "zone_lo": 0.4697502553462982,
+      "zone_hi": 0.5270588235294118,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9835680723190308
+      ],
+      "f_red": 1.0,
+      "yellow": 0.5117370892018779,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": -0.136227548122406,
+        "gamma": 1.0354117155075073,
+        "beta": 0.4055497646331787,
+        "kR": 0.8595906496047974,
+        "kB": 0.8598227500915527,
+        "alpha": 218.10557556152344
+      }
+    }
+  },
+  {
+    "file": "00127__G2__deltias_slapping.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 124.0,
+      "bar_x1": 172.0,
+      "bar_y0": 264.0,
+      "bar_y1": 873.0,
+      "needle_y": 583.0152323664851,
+      "zone_top": 550.89208984375,
+      "zone_bot": 583.0,
+      "needle_pos": 0.5238345359055584,
+      "zone_lo": 0.47108718752861023,
+      "zone_hi": 0.5254515599343186,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9844262003898621
+      ],
+      "f_red": 1.0,
+      "yellow": 0.5360655737704918,
+      "photocal": {
+        "dh": -1,
+        "dh_raw": -1.0143072605133057,
+        "gamma": 1.097346544265747,
+        "beta": -17.48006820678711,
+        "kR": 0.957608699798584,
+        "kB": 1.1024270057678223,
+        "alpha": 172.1044464111328
+      }
+    }
+  },
+  {
+    "file": "00128__G2__deltias_slapping.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00129__G2__deltias_slapping.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 1220.0,
+      "bar_x1": 1258.0,
+      "bar_y0": 213.0,
+      "bar_y1": 702.0,
+      "needle_y": 469.03721223588775,
+      "zone_top": 442.75311279296875,
+      "zone_bot": 469.0,
+      "needle_pos": 0.5235934810549852,
+      "zone_lo": 0.4698427617549896,
+      "zone_hi": 0.5255623721881391,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.981632649898529
+      ],
+      "f_red": 1.0,
+      "yellow": 0.5183673469387755,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": 0.20893938839435577,
+        "gamma": 1.7140910625457764,
+        "beta": -32.7040901184082,
+        "kR": 1.042704701423645,
+        "kB": 0.960536539554596,
+        "alpha": 390.4660339355469
+      }
+    }
+  },
+  {
+    "file": "00130__G2__deltias_slapping.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 197.0,
+      "bar_x1": 234.0,
+      "bar_y0": 205.0,
+      "bar_y1": 678.0,
+      "needle_y": 452.1267074894018,
+      "zone_top": 426.64935302734375,
+      "zone_bot": 451.5,
+      "needle_pos": 0.5224666120283336,
+      "zone_lo": 0.4686032831668854,
+      "zone_hi": 0.5232558139534884,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9862869381904602
+      ],
+      "f_red": 1.0,
+      "yellow": 0.5189873417721519,
+      "photocal": {
+        "dh": -1,
+        "dh_raw": -0.6709396243095398,
+        "gamma": 1.0070174932479858,
+        "beta": 6.010095119476318,
+        "kR": 1.2599492073059082,
+        "kB": 1.0270826816558838,
+        "alpha": 196.73313903808594
+      }
+    }
+  },
+  {
+    "file": "00131__G2__deltias_slapping.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 1023.0,
+      "bar_x1": 1056.0,
+      "bar_y0": 178.0,
+      "bar_y1": 588.0,
+      "needle_y": 392.6817016414372,
+      "zone_top": 370.8646240234375,
+      "zone_bot": 392.5,
+      "needle_pos": 0.5236139064425298,
+      "zone_lo": 0.4704015254974365,
+      "zone_hi": 0.525609756097561,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        0.6666666666666666,
+        0.9574209451675415
+      ],
+      "f_red": 1.0,
+      "yellow": 0.4306569343065693,
+      "photocal": {
+        "dh": 4,
+        "dh_raw": 3.950619697570801,
+        "gamma": 0.538719892501831,
+        "beta": 49.58308792114258,
+        "kR": 1.0784502029418945,
+        "kB": 1.0269302129745483,
+        "alpha": 275.3857421875
+      }
+    }
+  },
+  {
+    "file": "00132__G2__deltias_slapping.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 21.0,
+      "bar_x1": 68.0,
+      "bar_y0": 26.0,
+      "bar_y1": 619.0,
+      "needle_y": 336.3692447691636,
+      "zone_top": 303.7827453613281,
+      "zone_bot": 336.5,
+      "needle_pos": 0.5233882711115743,
+      "zone_lo": 0.4684363305568695,
+      "zone_hi": 0.5252951096121417,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9865319728851318
+      ],
+      "f_red": 1.0,
+      "yellow": 0.5,
+      "photocal": {
+        "dh": 3,
+        "dh_raw": 3.078826427459717,
+        "gamma": 1.7473583221435547,
+        "beta": 64.91838073730469,
+        "kR": 0.9762523174285889,
+        "kB": 0.9362528324127197,
+        "alpha": 145.77317810058594
+      }
+    }
+  },
+  {
+    "file": "00133__G2__itemlevel_slap.png.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 38.0,
+      "bar_x1": 48.0,
+      "bar_y0": 25.0,
+      "bar_y1": 179.0,
+      "needle_y": 115.35064313518146,
+      "zone_top": 109.38745880126953,
+      "zone_bot": 115.5,
+      "needle_pos": 0.5866924878907886,
+      "zone_lo": 0.5479705333709717,
+      "zone_hi": 0.5941558441558441,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9935483932495117
+      ],
+      "f_red": 1.0,
+      "yellow": 0.5225806451612903,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": -0.4323596656322479,
+        "gamma": 0.8441392779350281,
+        "beta": -48.72000503540039,
+        "kR": 0.9844318628311157,
+        "kB": 0.9870385527610779,
+        "alpha": 313.5195617675781
+      }
+    }
+  },
+  {
+    "file": "00134__G2__itemlevel_slap.png.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 11.0,
+      "bar_x1": 23.0,
+      "bar_y0": 10.0,
+      "bar_y1": 178.0,
+      "needle_y": 104.60322100398555,
+      "zone_top": 97.20877075195312,
+      "zone_bot": 104.5,
+      "needle_pos": 0.5631144107380093,
+      "zone_lo": 0.5190998315811157,
+      "zone_hi": 0.5684523809523809,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9674556255340576
+      ],
+      "f_red": 1.0,
+      "yellow": 0.5621301775147929,
+      "photocal": {
+        "dh": -5,
+        "dh_raw": -4.5961785316467285,
+        "gamma": 0.7317075133323669,
+        "beta": 16.96904945373535,
+        "kR": 0.7222863435745239,
+        "kB": 0.7809302806854248,
+        "alpha": 339.6460266113281
+      }
+    }
+  },
+  {
+    "file": "00135__G2__itemlevel_slap.png.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 814.0,
+      "bar_x1": 840.0,
+      "bar_y0": 104.0,
+      "bar_y1": 438.0,
+      "needle_y": 302.06909231565646,
+      "zone_top": 288.49249267578125,
+      "zone_bot": 302.0,
+      "needle_pos": 0.5930212344780134,
+      "zone_lo": 0.5523727536201477,
+      "zone_hi": 0.5958083832335329,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "f_red": 1.0,
+      "yellow": 0.6149253731343284,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": -0.24081724882125854,
+        "gamma": 1.0367158651351929,
+        "beta": -4.287354469299316,
+        "kR": 0.945694625377655,
+        "kB": 1.0355160236358643,
+        "alpha": 376.04290771484375
+      }
+    }
+  },
+  {
+    "file": "00136__G2__itemlevel_slap.png.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 19.0,
+      "bar_x1": 55.0,
+      "bar_y0": 28.0,
+      "bar_y1": 483.0,
+      "needle_y": 297.42277775341574,
+      "zone_top": 278.9075927734375,
+      "zone_bot": 297.5,
+      "needle_pos": 0.5921379730844302,
+      "zone_lo": 0.5514452457427979,
+      "zone_hi": 0.5945054945054945,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "f_red": 1.0,
+      "yellow": 0.5350877192982456,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": -0.08871554583311081,
+        "gamma": 1.0460165739059448,
+        "beta": 1.3995872735977173,
+        "kR": 1.0662364959716797,
+        "kB": 1.193993330001831,
+        "alpha": 148.659912109375
+      }
+    }
+  },
+  {
+    "file": "00137__G2__itemlevel_slap.png.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00138__G2__itemlevel_slap.png.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 55.0,
+      "bar_x1": 89.0,
+      "bar_y0": 131.0,
+      "bar_y1": 564.0,
+      "needle_y": 387.90926363545066,
+      "zone_top": 370.1233825683594,
+      "zone_bot": 388.0,
+      "needle_pos": 0.5933239344929576,
+      "zone_lo": 0.5522480010986328,
+      "zone_hi": 0.5958429561200924,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "f_red": 1.0,
+      "yellow": 0.5207373271889401,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": -0.21414829790592194,
+        "gamma": 0.9824230074882507,
+        "beta": 8.109283447265625,
+        "kR": 0.9932977557182312,
+        "kB": 0.9871346354484558,
+        "alpha": 236.92747497558594
+      }
+    }
+  },
+  {
+    "file": "00139__G2__itemlevel_slap.png.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 502.0,
+      "bar_x1": 517.0,
+      "bar_y0": 64.0,
+      "bar_y1": 269.0,
+      "needle_y": 185.69937236047406,
+      "zone_top": 176.9367218017578,
+      "zone_bot": 186.0,
+      "needle_pos": 0.5936554749291417,
+      "zone_lo": 0.5509108304977417,
+      "zone_hi": 0.6,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "f_red": 1.0,
+      "yellow": 0.5097087378640777,
+      "photocal": {
+        "dh": 5,
+        "dh_raw": 4.636209011077881,
+        "gamma": 0.8760282397270203,
+        "beta": 12.89443302154541,
+        "kR": 0.9755200147628784,
+        "kB": 0.984741747379303,
+        "alpha": 175.29983520507812
+      }
+    }
+  },
+  {
+    "file": "00140__G2__itemlevel_slap.png.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 165.0,
+      "bar_x1": 198.0,
+      "bar_y0": 134.0,
+      "bar_y1": 567.0,
+      "needle_y": 391.1281793587135,
+      "zone_top": 373.1495361328125,
+      "zone_bot": 391.0,
+      "needle_pos": 0.5938295135305162,
+      "zone_lo": 0.5523083806037903,
+      "zone_hi": 0.5958429561200924,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "f_red": 1.0,
+      "yellow": 0.6267281105990783,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": 0.23981142044067383,
+        "gamma": 0.9943118691444397,
+        "beta": -53.2242431640625,
+        "kR": 0.800106406211853,
+        "kB": 0.8052898049354553,
+        "alpha": 422.328125
+      }
+    }
+  },
+  {
+    "file": "00141__G2__itemlevel_slap.png.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 211.0,
+      "bar_x1": 259.0,
+      "bar_y0": 182.0,
+      "bar_y1": 771.0,
+      "needle_y": 531.4678231951609,
+      "zone_top": 506.7218322753906,
+      "zone_bot": 531.5,
+      "needle_pos": 0.5933239782600355,
+      "zone_lo": 0.5513104200363159,
+      "zone_hi": 0.5950764006791172,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.998305082321167
+      ],
+      "f_red": 1.0,
+      "yellow": 0.5322033898305085,
+      "photocal": {
+        "dh": -1,
+        "dh_raw": -0.5876966118812561,
+        "gamma": 0.9836523532867432,
+        "beta": 51.319122314453125,
+        "kR": 0.9980317950248718,
+        "kB": 0.9675145745277405,
+        "alpha": 159.22509765625
+      }
+    }
+  },
+  {
+    "file": "00142__G2__itemlevel_slap.png.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00143__G2__itemlevel_slap.png.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 648.0,
+      "bar_x1": 667.0,
+      "bar_y0": 83.0,
+      "bar_y1": 348.0,
+      "needle_y": 239.96998405654054,
+      "zone_top": 229.1027374267578,
+      "zone_bot": 240.0,
+      "needle_pos": 0.5923395624775115,
+      "zone_lo": 0.551331102848053,
+      "zone_hi": 0.5962264150943396,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "f_red": 1.0,
+      "yellow": 0.5263157894736842,
+      "photocal": {
+        "dh": -3,
+        "dh_raw": -3.3916819095611572,
+        "gamma": 0.9618644714355469,
+        "beta": 6.736126899719238,
+        "kR": 0.7354653477668762,
+        "kB": 0.9518129825592041,
+        "alpha": 151.59957885742188
+      }
+    }
+  },
+  {
+    "file": "00144__G2__itemlevel_slap.png.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 273.0,
+      "bar_x1": 306.0,
+      "bar_y0": 135.0,
+      "bar_y1": 567.0,
+      "needle_y": 391.52166997750663,
+      "zone_top": 374.6453857421875,
+      "zone_bot": 391.5,
+      "needle_pos": 0.5938001619849691,
+      "zone_lo": 0.5547347068786621,
+      "zone_hi": 0.5960648148148148,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9976905584335327
+      ],
+      "f_red": 1.0,
+      "yellow": 0.5427251732101617,
+      "photocal": {
+        "dh": -6,
+        "dh_raw": -5.75021505355835,
+        "gamma": 1.9154925346374512,
+        "beta": -25.98345375061035,
+        "kR": 0.7552146911621094,
+        "kB": 0.9659932851791382,
+        "alpha": 246.2573699951172
+      }
+    }
+  },
+  {
+    "file": "00145__G2__yt_EbJdNBxwwec.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 1129.0,
+      "bar_x1": 1169.0,
+      "bar_y0": 138.0,
+      "bar_y1": 638.0,
+      "needle_y": 299.8825777761121,
+      "zone_top": 262.34173583984375,
+      "zone_bot": 434.7257995605469,
+      "needle_pos": 0.3237651555522242,
+      "zone_lo": 0.24868346750736237,
+      "zone_hi": 0.5954515933990479,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9860279560089111
+      ],
+      "f_red": 1.0,
+      "yellow": 0.18163672654690619,
+      "photocal": {
+        "dh": -1,
+        "dh_raw": -0.7942058444023132,
+        "gamma": 0.9605878591537476,
+        "beta": 55.91217041015625,
+        "kR": 1.004346489906311,
+        "kB": 0.9802365899085999,
+        "alpha": 268.2147521972656
+      }
+    }
+  },
+  {
+    "file": "00146__G2__yt_EbJdNBxwwec.jpg.raw",
+    "result": {
+      "found": false
+    }
+  },
+  {
+    "file": "00147__G2__yt_EbJdNBxwwec.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 20.0,
+      "bar_x1": 56.0,
+      "bar_y0": 37.0,
+      "bar_y1": 505.0,
+      "needle_y": 188.20615829534245,
+      "zone_top": 167.3104705810547,
+      "zone_bot": 301.8601379394531,
+      "needle_pos": 0.3230900818276548,
+      "zone_lo": 0.2784411907196045,
+      "zone_hi": 0.5680772066116333,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9840085506439209
+      ],
+      "f_red": 1.0,
+      "yellow": 0.2345415778251599,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": 0.17719624936580658,
+        "gamma": 1.703977346420288,
+        "beta": -45.08616638183594,
+        "kR": 1.1717816591262817,
+        "kB": 0.967941403388977,
+        "alpha": 293.7535095214844
+      }
+    }
+  },
+  {
+    "file": "00148__G2__yt_EbJdNBxwwec.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 23.0,
+      "bar_x1": 54.0,
+      "bar_y0": 26.0,
+      "bar_y1": 428.0,
+      "needle_y": 155.84533697463272,
+      "zone_top": 126.71991729736328,
+      "zone_bot": 263.30609130859375,
+      "needle_pos": 0.32299835068316596,
+      "zone_lo": 0.25054705142974854,
+      "zone_hi": 0.5928012132644653,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.985111653804779
+      ],
+      "f_red": 1.0,
+      "yellow": 0.19602977667493796,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": 0.20563289523124695,
+        "gamma": 0.9865430593490601,
+        "beta": -0.6530051231384277,
+        "kR": 1.0167455673217773,
+        "kB": 0.9657622575759888,
+        "alpha": 246.0972442626953
+      }
+    }
+  },
+  {
+    "file": "00149__G2__yt_EbJdNBxwwec.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 28.0,
+      "bar_x1": 80.0,
+      "bar_y0": 45.0,
+      "bar_y1": 681.0,
+      "needle_y": 250.6414171174368,
+      "zone_top": 204.2737274169922,
+      "zone_bot": 420.9446105957031,
+      "needle_pos": 0.32333556150540377,
+      "zone_lo": 0.2504303753376007,
+      "zone_hi": 0.5926802158355713,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9866561889648438
+      ],
+      "f_red": 1.0,
+      "yellow": 0.18053375196232338,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": 0.09541104733943939,
+        "gamma": 0.7321898341178894,
+        "beta": 23.54987335205078,
+        "kR": 1.0105228424072266,
+        "kB": 0.9986202120780945,
+        "alpha": 205.1059112548828
+      }
+    }
+  },
+  {
+    "file": "00150__G2__yt_EbJdNBxwwec.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 242.0,
+      "bar_x1": 267.0,
+      "bar_y0": 92.0,
+      "bar_y1": 422.0,
+      "needle_y": 198.8429807334116,
+      "zone_top": 180.67849731445312,
+      "zone_bot": 281.2896728515625,
+      "needle_pos": 0.3237666082830654,
+      "zone_lo": 0.2687227129936218,
+      "zone_hi": 0.5766353607177734,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.981873095035553
+      ],
+      "f_red": 1.0,
+      "yellow": 0.21450151057401812,
+      "photocal": {
+        "dh": -5,
+        "dh_raw": -5.047112464904785,
+        "gamma": 1.557134985923767,
+        "beta": -56.91460418701172,
+        "kR": 0.9567866921424866,
+        "kB": 0.8860071301460266,
+        "alpha": 502.3165588378906
+      }
+    }
+  },
+  {
+    "file": "00151__G2__yt_EbJdNBxwwec.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 70.0,
+      "bar_x1": 120.0,
+      "bar_y0": 15.0,
+      "bar_y1": 629.0,
+      "needle_y": 213.614127152618,
+      "zone_top": 168.02745056152344,
+      "zone_bot": 378.37957763671875,
+      "needle_pos": 0.3234757771215277,
+      "zone_lo": 0.24923036992549896,
+      "zone_hi": 0.5934520959854126,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9845528602600098
+      ],
+      "f_red": 1.0,
+      "yellow": 0.17398373983739837,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": 0.29869335889816284,
+        "gamma": 1.413877248764038,
+        "beta": 30.56134605407715,
+        "kR": 1.0136692523956299,
+        "kB": 0.9721775650978088,
+        "alpha": 307.6894836425781
+      }
+    }
+  },
+  {
+    "file": "00152__G2__yt_EbJdNBxwwec.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 47.0,
+      "bar_x1": 73.0,
+      "bar_y0": 49.0,
+      "bar_y1": 380.0,
+      "needle_y": 155.94784127642512,
+      "zone_top": 132.3563232421875,
+      "zone_bot": 244.4542236328125,
+      "needle_pos": 0.3231052606538523,
+      "zone_lo": 0.2518317997455597,
+      "zone_hi": 0.5935173034667969,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9879518151283264
+      ],
+      "f_red": 1.0,
+      "yellow": 0.18373493975903615,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": 0.1324152946472168,
+        "gamma": 1.8496571779251099,
+        "beta": 5.453171253204346,
+        "kR": 1.1221843957901,
+        "kB": 0.9997983574867249,
+        "alpha": 147.5546875
+      }
+    }
+  },
+  {
+    "file": "00153__G2__yt_EbJdNBxwwec.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 57.0,
+      "bar_x1": 120.0,
+      "bar_y0": 44.0,
+      "bar_y1": 842.0,
+      "needle_y": 302.0618105973991,
+      "zone_top": 245.03573608398438,
+      "zone_bot": 515.0723876953125,
+      "needle_pos": 0.323385727565663,
+      "zone_lo": 0.2519244849681854,
+      "zone_hi": 0.5915694236755371,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9818522930145264
+      ],
+      "f_red": 1.0,
+      "yellow": 0.2002503128911139,
+      "photocal": {
+        "dh": 1,
+        "dh_raw": 1.0832151174545288,
+        "gamma": 1.763832926750183,
+        "beta": -12.42398738861084,
+        "kR": 1.0068118572235107,
+        "kB": 0.9087254405021667,
+        "alpha": 252.46205139160156
+      }
+    }
+  },
+  {
+    "file": "00154__G2__yt_EbJdNBxwwec.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 47.0,
+      "bar_x1": 78.0,
+      "bar_y0": 79.0,
+      "bar_y1": 485.0,
+      "needle_y": 209.57901005611313,
+      "zone_top": 180.53671264648438,
+      "zone_bot": 317.887451171875,
+      "needle_pos": 0.32162317747811114,
+      "zone_lo": 0.25009042024612427,
+      "zone_hi": 0.5908557772636414,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9803439974784851
+      ],
+      "f_red": 1.0,
+      "yellow": 0.20147420147420148,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": 0.276929646730423,
+        "gamma": 0.83921217918396,
+        "beta": -30.49671745300293,
+        "kR": 1.0765336751937866,
+        "kB": 1.1638418436050415,
+        "alpha": 205.68911743164062
+      }
+    }
+  },
+  {
+    "file": "00155__G2__yt_EbJdNBxwwec.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 10.0,
+      "bar_x1": 22.0,
+      "bar_y0": 4.0,
+      "bar_y1": 178.0,
+      "needle_y": 59.880529151375974,
+      "zone_top": 48.22769546508789,
+      "zone_bot": 105.48751831054688,
+      "needle_pos": 0.3211524663872182,
+      "zone_lo": 0.2541821599006653,
+      "zone_hi": 0.5890087485313416,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        0.6666666666666666,
+        1.0,
+        0.9942857027053833
+      ],
+      "f_red": 1.0,
+      "yellow": 0.18857142857142858,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": -0.08346893638372421,
+        "gamma": 0.9225956797599792,
+        "beta": 15.507120132446289,
+        "kR": 0.8825345635414124,
+        "kB": 0.8785141706466675,
+        "alpha": 147.25711059570312
+      }
+    }
+  },
+  {
+    "file": "00156__G2__yt_EbJdNBxwwec.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 161.0,
+      "bar_x1": 178.0,
+      "bar_y0": 66.0,
+      "bar_y1": 303.0,
+      "needle_y": 142.34104879258825,
+      "zone_top": 126.0902099609375,
+      "zone_bot": 204.94532775878906,
+      "needle_pos": 0.3221141299265327,
+      "zone_lo": 0.25354519486427307,
+      "zone_hi": 0.5904865860939026,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9978991746902466
+      ],
+      "f_red": 1.0,
+      "yellow": 0.18907563025210083,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": 0.0706041157245636,
+        "gamma": 1.0694019794464111,
+        "beta": 24.58909797668457,
+        "kR": 1.0143463611602783,
+        "kB": 1.0168695449829102,
+        "alpha": 177.81736755371094
+      }
+    }
+  },
+  {
+    "file": "00157__G2__yt_VfvcXpnss4k.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 177.0,
+      "bar_x1": 268.0,
+      "bar_y0": 123.0,
+      "bar_y1": 1118.0,
+      "needle_y": 662.6304174765804,
+      "zone_top": 623.4942016601562,
+      "zone_bot": 702.2681274414062,
+      "needle_pos": 0.5423421281171662,
+      "zone_lo": 0.5030092597007751,
+      "zone_hi": 0.5831840634346008,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9733935594558716
+      ],
+      "f_red": 1.0,
+      "yellow": 0.4397590361445783,
+      "photocal": {
+        "dh": -1,
+        "dh_raw": -0.9008576273918152,
+        "gamma": 0.9764336347579956,
+        "beta": 10.448734283447266,
+        "kR": 0.7943191528320312,
+        "kB": 0.7951784133911133,
+        "alpha": 321.88079833984375
+      }
+    }
+  },
+  {
+    "file": "00158__G2__yt_VfvcXpnss4k.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 743.0,
+      "bar_x1": 776.0,
+      "bar_y0": 46.0,
+      "bar_y1": 426.0,
+      "needle_y": 252.2061566850217,
+      "zone_top": 237.3090057373047,
+      "zone_bot": 267.0362243652344,
+      "needle_pos": 0.5426477807500572,
+      "zone_lo": 0.5034447312355042,
+      "zone_hi": 0.5843058824539185,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9790025949478149
+      ],
+      "f_red": 1.0,
+      "yellow": 0.45144356955380577,
+      "photocal": {
+        "dh": -5,
+        "dh_raw": -4.922736644744873,
+        "gamma": 0.8195765614509583,
+        "beta": 9.499839782714844,
+        "kR": 1.0178635120391846,
+        "kB": 0.9636862874031067,
+        "alpha": 157.13658142089844
+      }
+    }
+  },
+  {
+    "file": "00159__G2__yt_VfvcXpnss4k.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 60.0,
+      "bar_x1": 112.0,
+      "bar_y0": 74.0,
+      "bar_y1": 663.0,
+      "needle_y": 393.55157853461736,
+      "zone_top": 370.3531799316406,
+      "zone_bot": 416.5591125488281,
+      "needle_pos": 0.5425323914000295,
+      "zone_lo": 0.5031462907791138,
+      "zone_hi": 0.5832921862602234,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9745762944221497
+      ],
+      "f_red": 1.0,
+      "yellow": 0.4491525423728814,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": -0.27919936180114746,
+        "gamma": 1.4981725215911865,
+        "beta": -13.036627769470215,
+        "kR": 1.025998830795288,
+        "kB": 0.9756829738616943,
+        "alpha": 133.5373077392578
+      }
+    }
+  },
+  {
+    "file": "00160__G2__yt_VfvcXpnss4k.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 11.0,
+      "bar_x1": 98.0,
+      "bar_y0": 77.0,
+      "bar_y1": 1025.0,
+      "needle_y": 591.4593442031004,
+      "zone_top": 554.1644897460938,
+      "zone_bot": 628.8355102539062,
+      "needle_pos": 0.5426786331256334,
+      "zone_lo": 0.503338098526001,
+      "zone_hi": 0.5831598043441772,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9815595149993896
+      ],
+      "f_red": 1.0,
+      "yellow": 0.4636459430979979,
+      "photocal": {
+        "dh": 4,
+        "dh_raw": 3.7510249614715576,
+        "gamma": 1.4657443761825562,
+        "beta": -8.331223487854004,
+        "kR": 0.8412987589836121,
+        "kB": 0.8845961093902588,
+        "alpha": 366.3280334472656
+      }
+    }
+  },
+  {
+    "file": "00161__G2__yt_VfvcXpnss4k.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 775.0,
+      "bar_x1": 809.0,
+      "bar_y0": 49.0,
+      "bar_y1": 444.0,
+      "needle_y": 263.41663976749777,
+      "zone_top": 247.60549926757812,
+      "zone_bot": 278.97845458984375,
+      "needle_pos": 0.5428269361202476,
+      "zone_lo": 0.5027987360954285,
+      "zone_hi": 0.5847555994987488,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9797979593276978
+      ],
+      "f_red": 1.0,
+      "yellow": 0.5025252525252525,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": 0.2811565697193146,
+        "gamma": 1.0599017143249512,
+        "beta": -34.41508865356445,
+        "kR": 1.061099648475647,
+        "kB": 0.9529759287834167,
+        "alpha": 335.532958984375
+      }
+    }
+  },
+  {
+    "file": "00162__G2__yt_VfvcXpnss4k.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 57.0,
+      "bar_x1": 90.0,
+      "bar_y0": 48.0,
+      "bar_y1": 431.0,
+      "needle_y": 255.4107045205838,
+      "zone_top": 240.0294647216797,
+      "zone_bot": 271.089111328125,
+      "needle_pos": 0.5415423094532215,
+      "zone_lo": 0.5013824105262756,
+      "zone_hi": 0.5850890874862671,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.97265625
+      ],
+      "f_red": 1.0,
+      "yellow": 0.4635416666666667,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": -0.07098866254091263,
+        "gamma": 0.9598790407180786,
+        "beta": -14.852804183959961,
+        "kR": 0.9842852354049683,
+        "kB": 0.9301796555519104,
+        "alpha": 128.56874084472656
+      }
+    }
+  },
+  {
+    "file": "00163__G2__yt_VfvcXpnss4k.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 286.0,
+      "bar_x1": 312.0,
+      "bar_y0": 37.0,
+      "bar_y1": 334.0,
+      "needle_y": 197.99334140435835,
+      "zone_top": 186.34207153320312,
+      "zone_bot": 210.2345428466797,
+      "needle_pos": 0.5420651225735972,
+      "zone_lo": 0.5028352737426758,
+      "zone_hi": 0.5866482853889465,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.994966447353363
+      ],
+      "f_red": 1.0,
+      "yellow": 0.46308724832214765,
+      "photocal": {
+        "dh": -1,
+        "dh_raw": -0.8913167119026184,
+        "gamma": 1.0693162679672241,
+        "beta": 54.33358383178711,
+        "kR": 1.2697373628616333,
+        "kB": 1.1447491645812988,
+        "alpha": 210.33206176757812
+      }
+    }
+  },
+  {
+    "file": "00164__G2__yt_VfvcXpnss4k.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 1156.0,
+      "bar_x1": 1210.0,
+      "bar_y0": 72.0,
+      "bar_y1": 664.0,
+      "needle_y": 393.4447182257663,
+      "zone_top": 370.38983154296875,
+      "zone_bot": 416.7991943359375,
+      "needle_pos": 0.5429809429489295,
+      "zone_lo": 0.5040369033813477,
+      "zone_hi": 0.5841202735900879,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.979763925075531
+      ],
+      "f_red": 1.0,
+      "yellow": 0.4418212478920742,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": -0.16831311583518982,
+        "gamma": 1.0115885734558105,
+        "beta": 9.342495918273926,
+        "kR": 1.0048742294311523,
+        "kB": 0.9892575740814209,
+        "alpha": 327.3027038574219
+      }
+    }
+  },
+  {
+    "file": "00165__G2__yt_VfvcXpnss4k.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 460.0,
+      "bar_x1": 485.0,
+      "bar_y0": 35.0,
+      "bar_y1": 316.0,
+      "needle_y": 187.12254037199406,
+      "zone_top": 175.92266845703125,
+      "zone_bot": 198.53927612304688,
+      "needle_pos": 0.5413613536369896,
+      "zone_lo": 0.5015041828155518,
+      "zone_hi": 0.585548996925354,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9822695255279541
+      ],
+      "f_red": 1.0,
+      "yellow": 0.45390070921985815,
+      "photocal": {
+        "dh": -4,
+        "dh_raw": -3.860482931137085,
+        "gamma": 0.9893326759338379,
+        "beta": 56.434322357177734,
+        "kR": 0.9921491146087646,
+        "kB": 0.9066033959388733,
+        "alpha": 180.0553436279297
+      }
+    }
+  },
+  {
+    "file": "00166__G2__yt_VfvcXpnss4k.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 729.0,
+      "bar_x1": 813.0,
+      "bar_y0": 115.0,
+      "bar_y1": 1043.0,
+      "needle_y": 618.9005014237754,
+      "zone_top": 582.831787109375,
+      "zone_bot": 655.3424682617188,
+      "needle_pos": 0.5429962299825166,
+      "zone_lo": 0.5041290521621704,
+      "zone_hi": 0.5833431482315063,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.973089337348938
+      ],
+      "f_red": 1.0,
+      "yellow": 0.48439181916038754,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": 0.16339784860610962,
+        "gamma": 0.9965111613273621,
+        "beta": -36.891666412353516,
+        "kR": 0.9631382822990417,
+        "kB": 0.9512999057769775,
+        "alpha": 318.9639892578125
+      }
+    }
+  },
+  {
+    "file": "00167__G2__yt_VfvcXpnss4k.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 491.0,
+      "bar_x1": 570.0,
+      "bar_y0": 109.0,
+      "bar_y1": 991.0,
+      "needle_y": 587.8841970901096,
+      "zone_top": 553.36572265625,
+      "zone_bot": 622.6572265625,
+      "needle_pos": 0.5429526044105552,
+      "zone_lo": 0.5038160085678101,
+      "zone_hi": 0.5835115909576416,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9728199243545532
+      ],
+      "f_red": 1.0,
+      "yellow": 0.47678369195922987,
+      "photocal": {
+        "dh": 5,
+        "dh_raw": 4.982884407043457,
+        "gamma": 0.9614046216011047,
+        "beta": -34.61591339111328,
+        "kR": 0.96950763463974,
+        "kB": 0.9643725156784058,
+        "alpha": 355.587158203125
+      }
+    }
+  },
+  {
+    "file": "00168__G2__yt_VfvcXpnss4k.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 836.0,
+      "bar_x1": 912.0,
+      "bar_y0": 103.0,
+      "bar_y1": 932.0,
+      "needle_y": 552.9794310389657,
+      "zone_top": 520.085693359375,
+      "zone_bot": 586.2650146484375,
+      "needle_pos": 0.5427978661507427,
+      "zone_lo": 0.5031190514564514,
+      "zone_hi": 0.5841556191444397,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9771084189414978
+      ],
+      "f_red": 1.0,
+      "yellow": 0.4686746987951807,
+      "photocal": {
+        "dh": 4,
+        "dh_raw": 4.207627296447754,
+        "gamma": 1.3313729763031006,
+        "beta": -35.927024841308594,
+        "kR": 0.9427084922790527,
+        "kB": 0.9274285435676575,
+        "alpha": 372.2982177734375
+      }
+    }
+  },
+  {
+    "file": "00169__G2__yt_1sVTcXHxxqU.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 143.0,
+      "bar_x1": 177.0,
+      "bar_y0": 118.0,
+      "bar_y1": 534.0,
+      "needle_y": 299.4035865240531,
+      "zone_top": 284.21124267578125,
+      "zone_bot": 397.63153076171875,
+      "needle_pos": 0.436066313759743,
+      "zone_lo": 0.3995462656021118,
+      "zone_hi": 0.6745949983596802,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9148681163787842
+      ],
+      "f_red": 0.5,
+      "yellow": 0.24940047961630696,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": 0.05397603660821915,
+        "gamma": 1.5929733514785767,
+        "beta": 2.1909432411193848,
+        "kR": 0.9169377088546753,
+        "kB": 1.0508170127868652,
+        "alpha": 119.60638427734375
+      }
+    }
+  },
+  {
+    "file": "00170__G2__yt_1sVTcXHxxqU.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 1834.0,
+      "bar_x1": 1913.0,
+      "bar_y0": 251.0,
+      "bar_y1": 1139.0,
+      "needle_y": 638.8452182504672,
+      "zone_top": 598.609130859375,
+      "zone_bot": 848.482666015625,
+      "needle_pos": 0.4367626331649405,
+      "zone_lo": 0.39145171642303467,
+      "zone_hi": 0.6739669442176819,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.922947108745575
+      ],
+      "f_red": 0.5,
+      "yellow": 0.2744656917885264,
+      "photocal": {
+        "dh": -6,
+        "dh_raw": -5.872365951538086,
+        "gamma": 0.9703395366668701,
+        "beta": 24.3070068359375,
+        "kR": 0.9097018241882324,
+        "kB": 0.7342279553413391,
+        "alpha": 430.2445373535156
+      }
+    }
+  },
+  {
+    "file": "00171__G2__yt_1sVTcXHxxqU.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 1330.0,
+      "bar_x1": 1406.0,
+      "bar_y0": 109.0,
+      "bar_y1": 982.0,
+      "needle_y": 489.37260142249033,
+      "zone_top": 451.21942138671875,
+      "zone_bot": 695.957763671875,
+      "needle_pos": 0.43570744721934745,
+      "zone_lo": 0.3920039236545563,
+      "zone_hi": 0.6734911203384399,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9193363785743713
+      ],
+      "f_red": 0.5,
+      "yellow": 0.2551487414187643,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": -0.013448493555188179,
+        "gamma": 0.6642440557479858,
+        "beta": -41.99156951904297,
+        "kR": 1.2614158391952515,
+        "kB": 1.2506136894226074,
+        "alpha": 205.98944091796875
+      }
+    }
+  },
+  {
+    "file": "00172__G2__yt_1sVTcXHxxqU.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 1617.0,
+      "bar_x1": 1686.0,
+      "bar_y0": 221.0,
+      "bar_y1": 1005.0,
+      "needle_y": 563.1985120931753,
+      "zone_top": 524.1663208007812,
+      "zone_bot": 751.8336791992188,
+      "needle_pos": 0.436477693996397,
+      "zone_lo": 0.38669174909591675,
+      "zone_hi": 0.6783592700958252,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9248407483100891
+      ],
+      "f_red": 0.5,
+      "yellow": 0.2624203821656051,
+      "photocal": {
+        "dh": -1,
+        "dh_raw": -0.5148869752883911,
+        "gamma": 0.9993972778320312,
+        "beta": -49.33972930908203,
+        "kR": 0.8881580233573914,
+        "kB": 0.964264452457428,
+        "alpha": 488.6450500488281
+      }
+    }
+  },
+  {
+    "file": "00173__G2__yt_1sVTcXHxxqU.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 72.0,
+      "bar_x1": 122.0,
+      "bar_y0": 24.0,
+      "bar_y1": 603.0,
+      "needle_y": 276.3459910837836,
+      "zone_top": 247.51345825195312,
+      "zone_bot": 413.2783203125,
+      "needle_pos": 0.4358307272604207,
+      "zone_lo": 0.3860335946083069,
+      "zone_hi": 0.674055814743042,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9275861978530884
+      ],
+      "f_red": 0.5,
+      "yellow": 0.2189655172413793,
+      "photocal": {
+        "dh": 6,
+        "dh_raw": 6.0467400550842285,
+        "gamma": 0.9939291477203369,
+        "beta": 17.85500717163086,
+        "kR": 0.9915549159049988,
+        "kB": 1.2588262557983398,
+        "alpha": 195.38058471679688
+      }
+    }
+  },
+  {
+    "file": "00174__G2__yt_1sVTcXHxxqU.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 977.0,
+      "bar_x1": 1017.0,
+      "bar_y0": 134.0,
+      "bar_y1": 606.0,
+      "needle_y": 339.72649974388844,
+      "zone_top": 317.14910888671875,
+      "zone_bot": 452.1755065917969,
+      "needle_pos": 0.4358612282709501,
+      "zone_lo": 0.38802778720855713,
+      "zone_hi": 0.6762192845344543,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9260042309761047
+      ],
+      "f_red": 0.5,
+      "yellow": 0.2156448202959831,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": -0.022724265232682228,
+        "gamma": 1.0641052722930908,
+        "beta": -63.35746383666992,
+        "kR": 0.8458892703056335,
+        "kB": 0.9914316534996033,
+        "alpha": 445.6275329589844
+      }
+    }
+  },
+  {
+    "file": "00175__G2__yt_1sVTcXHxxqU.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 1129.0,
+      "bar_x1": 1204.0,
+      "bar_y0": 76.0,
+      "bar_y1": 968.0,
+      "needle_y": 464.9743814884253,
+      "zone_top": 426.8964538574219,
+      "zone_bot": 673.1621704101562,
+      "needle_pos": 0.4360699344040643,
+      "zone_lo": 0.39338168501853943,
+      "zone_hi": 0.6705853939056396,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9210526347160339
+      ],
+      "f_red": 0.5,
+      "yellow": 0.23404255319148937,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": 0.1197534129023552,
+        "gamma": 1.0721607208251953,
+        "beta": 13.788094520568848,
+        "kR": 1.1635879278182983,
+        "kB": 1.0921151638031006,
+        "alpha": 112.22174072265625
+      }
+    }
+  },
+  {
+    "file": "00176__G2__yt_1sVTcXHxxqU.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 1322.0,
+      "bar_x1": 1378.0,
+      "bar_y0": 182.0,
+      "bar_y1": 821.0,
+      "needle_y": 460.44053350799163,
+      "zone_top": 431.424560546875,
+      "zone_bot": 612.4293212890625,
+      "needle_pos": 0.4357441838935706,
+      "zone_lo": 0.3903357684612274,
+      "zone_hi": 0.6751632690429688,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.921093761920929
+      ],
+      "f_red": 0.5,
+      "yellow": 0.221875,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": 0.1593344360589981,
+        "gamma": 0.6473479866981506,
+        "beta": 3.660149097442627,
+        "kR": 1.0058363676071167,
+        "kB": 0.9991574287414551,
+        "alpha": 158.1251678466797
+      }
+    }
+  },
+  {
+    "file": "00177__G2__yt_1sVTcXHxxqU.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 34.0,
+      "bar_x1": 66.0,
+      "bar_y0": 44.0,
+      "bar_y1": 423.0,
+      "needle_y": 209.32818729658925,
+      "zone_top": 193.94166564941406,
+      "zone_bot": 296.98419189453125,
+      "needle_pos": 0.4362221300701563,
+      "zone_lo": 0.39562445878982544,
+      "zone_hi": 0.6701430082321167,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9236842393875122
+      ],
+      "f_red": 0.5,
+      "yellow": 0.25526315789473686,
+      "photocal": {
+        "dh": -5,
+        "dh_raw": -4.9395575523376465,
+        "gamma": 1.0910708904266357,
+        "beta": -23.238319396972656,
+        "kR": 1.0851621627807617,
+        "kB": 1.0729587078094482,
+        "alpha": 250.7606201171875
+      }
+    }
+  },
+  {
+    "file": "00178__G2__yt_1sVTcXHxxqU.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 415.0,
+      "bar_x1": 471.0,
+      "bar_y0": 181.0,
+      "bar_y1": 819.0,
+      "needle_y": 459.3465033971109,
+      "zone_top": 425.6141357421875,
+      "zone_bot": 613.7738037109375,
+      "needle_pos": 0.43627978588888855,
+      "zone_lo": 0.38340774178504944,
+      "zone_hi": 0.6798962354660034,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9256650805473328
+      ],
+      "f_red": 0.5,
+      "yellow": 0.17683881064162754,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": -0.07694429159164429,
+        "gamma": 1.0389419794082642,
+        "beta": 3.0609607696533203,
+        "kR": 0.9939978122711182,
+        "kB": 0.979208767414093,
+        "alpha": 306.2088623046875
+      }
+    }
+  },
+  {
+    "file": "00179__G2__yt_1sVTcXHxxqU.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 1882.0,
+      "bar_x1": 1960.0,
+      "bar_y0": 259.0,
+      "bar_y1": 1167.0,
+      "needle_y": 654.8541399789485,
+      "zone_top": 615.4671630859375,
+      "zone_bot": 871.1875,
+      "needle_pos": 0.43596270922791686,
+      "zone_lo": 0.39258497953414917,
+      "zone_hi": 0.6753166317939758,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9141914248466492
+      ],
+      "f_red": 0.5,
+      "yellow": 0.30363036303630364,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": 0.13858100771903992,
+        "gamma": 1.859606385231018,
+        "beta": -19.07280158996582,
+        "kR": 1.004671335220337,
+        "kB": 1.017125129699707,
+        "alpha": 262.95477294921875
+      }
+    }
+  },
+  {
+    "file": "00180__G2__yt_1sVTcXHxxqU.jpg.raw",
+    "result": {
+      "found": true,
+      "bar_x0": 31.0,
+      "bar_x1": 46.0,
+      "bar_y0": 11.0,
+      "bar_y1": 216.0,
+      "needle_y": 100.32286173641755,
+      "zone_top": 90.91595458984375,
+      "zone_bot": 148.62806701660156,
+      "needle_pos": 0.4357212767630124,
+      "zone_lo": 0.389833927154541,
+      "zone_hi": 0.6762344837188721,
+      "conf": 1.0,
+      "score": 5.6,
+      "needle_at_end": false,
+      "f_outline": [
+        1.0,
+        1.0,
+        0.9320388436317444
+      ],
+      "f_red": 0.5,
+      "yellow": 0.24271844660194175,
+      "photocal": {
+        "dh": 0,
+        "dh_raw": 0.13667555153369904,
+        "gamma": 1.0016719102859497,
+        "beta": -32.01454544067383,
+        "kR": 1.222383975982666,
+        "kB": 1.08518648147583,
+        "alpha": 204.46913146972656
+      }
+    }
+  }
+]

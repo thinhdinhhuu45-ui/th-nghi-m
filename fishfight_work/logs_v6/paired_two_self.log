@@ -1,0 +1,2 @@
+paired_self seed=1 R=60 tau=15: A=50/50 B=50/50
+{"label": "paired_self", "totals": {"a": {"rounds": 50, "hits": 50, "no_press": 0, "oracle": 50, "presses": 50}, "b": {"rounds": 50, "hits": 50, "no_press": 0, "oracle": 50, "presses": 50}}, "paired": {"a_only": 0, "b_only": 0, "both": 50, "neither": 0}, "wall_seconds": 0.49498796463012695, "bench_unchanged": true}

@@ -1,0 +1,11 @@
+fishfight_work/v6/src/agent_fast_port.c: In function 'agent_plan':
+fishfight_work/v6/src/agent_fast_port.c:760:30: warning: unused variable 't_rel' [-Wunused-variable]
+  760 |     double v=fabs(r->b)*SPAN,t_rel=t,H=t<5.5?0.45:1.4,need=need_at(t);
+      |                              ^~~~~
+fishfight_work/v6/src/agent_fast_port.c: In function 'agent_update':
+fishfight_work/v6/src/agent_fast_port.c:841:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  841 |     if(r->span<0.6&&t<5.0)return -1;if(r->rms>0.03)return -1;return agent_plan(g,t);
+      |     ^~
+fishfight_work/v6/src/agent_fast_port.c:841:37: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  841 |     if(r->span<0.6&&t<5.0)return -1;if(r->rms>0.03)return -1;return agent_plan(g,t);
+      |                                     ^~

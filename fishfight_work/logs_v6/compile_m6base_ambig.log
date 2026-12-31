@@ -1,0 +1,7 @@
+fishfight_work/v6/src/agent_experiment.c: In function 'agent_feedback':
+fishfight_work/v6/src/agent_experiment.c:1049:17: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+ 1049 |                 if(cand[k]<tmin)tmin=cand[k];if(cand[k]>tmax)tmax=cand[k];}
+      |                 ^~
+fishfight_work/v6/src/agent_experiment.c:1049:46: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+ 1049 |                 if(cand[k]<tmin)tmin=cand[k];if(cand[k]>tmax)tmax=cand[k];}
+      |                                              ^~

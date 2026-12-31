@@ -1,0 +1,13 @@
+seed=20261234 R=30.0 tau=23.75 fftest_experiment_m6_012_010: 99/100 no_press=0
+seed=20261234 R=30.0 tau=23.75 fftest_m6base_early099: 99/100 no_press=0
+seed=20261234 R=30.0 tau=23.75 fftest_m6base_early0995: 99/100 no_press=0
+seed=20261234 R=30.0 tau=23.75 fftest_m6base_early0998: 97/100 no_press=0
+seed=1 R=60.0 tau=15.0 fftest_experiment_m6_012_010: 49/50 no_press=0
+seed=1 R=60.0 tau=15.0 fftest_m6base_early099: 50/50 no_press=0
+seed=1 R=60.0 tau=15.0 fftest_m6base_early0995: 49/50 no_press=0
+seed=1 R=60.0 tau=15.0 fftest_m6base_early0998: 50/50 no_press=0
+seed=1 R=240.0 tau=65.0 fftest_experiment_m6_012_010: 49/50 no_press=0
+seed=1 R=240.0 tau=65.0 fftest_m6base_early099: 50/50 no_press=0
+seed=1 R=240.0 tau=65.0 fftest_m6base_early0995: 50/50 no_press=0
+seed=1 R=240.0 tau=65.0 fftest_m6base_early0998: 50/50 no_press=0
+{"cells": 3, "bench_unchanged": true}

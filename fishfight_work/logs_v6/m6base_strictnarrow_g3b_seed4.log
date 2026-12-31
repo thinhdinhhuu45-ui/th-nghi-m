@@ -1,0 +1,4 @@
+  [G3b] hit rate by round after latency shift: 82.0 84.5 95.5 100.0 96.0 98.5 100.0 99.5 100.0 100.0 100.0 100.0 100.0 100.0 99.5
+  [G3b] |tau_hat - tau| median ms by round   : 29.91 3.36 2.39 1.93 1.58 1.42 1.42 1.28 1.16 1.09 1.02 0.96 0.93 1.01 1.03
+  [G3b] rounds to >=98%: 5   recovery rounds mean 0.86 p98 6.0
+{"label": "native_g3b", "seed": 4, "trials": 200, "convergence": {"seed": 4, "n_trials": 200, "hit_after_shift": [0.82, 0.845, 0.955, 1.0, 0.96, 0.985, 1.0, 0.995, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.995], "tau_err_ms_median": [29.91, 3.36, 2.39, 1.93, 1.58, 1.42, 1.42, 1.28, 1.16, 1.09, 1.02, 0.96, 0.93, 1.01, 1.03], "recovery_rounds_p98": 6.0, "recovery_rounds_mean": 0.865, "rounds_to_98pct": 5}, "gate": {"rounds_to_98pct": 5, "pass": true}, "bench_unchanged": true}

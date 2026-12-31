@@ -1,0 +1,298 @@
+{
+  "scope": "NEW paired diagnostic; not the frozen benchmark and not holdout evidence",
+  "label": "paired_m6_resolved",
+  "binary": "/home/user/th-nghi-m/fishfight_work/v6/build/fftest_m6_require_resolved",
+  "binary_sha256": "5a1e0952eec33288908bb385ddcda7416584920c66699f9c47db3509a3688bd9",
+  "grid": "g4",
+  "seeds": [
+    1
+  ],
+  "seed": 20261229,
+  "matches": 10,
+  "bench_lock_before": [
+    true,
+    "350d30c5435b3c5f81b1735af8cccba8196a68ba7dbfbe14598ffaa7796a59e3"
+  ],
+  "cells": [
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 60,
+      "tau": 15,
+      "rounds": 50,
+      "hits": 50,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 50
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 60,
+      "tau": 27.5,
+      "rounds": 50,
+      "hits": 50,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 50
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 60,
+      "tau": 40,
+      "rounds": 50,
+      "hits": 50,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 50
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 60,
+      "tau": 50,
+      "rounds": 50,
+      "hits": 50,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 50
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 60,
+      "tau": 65,
+      "rounds": 50,
+      "hits": 50,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 50
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 60,
+      "tau": 80,
+      "rounds": 50,
+      "hits": 50,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 50
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 120,
+      "tau": 15,
+      "rounds": 50,
+      "hits": 50,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 50
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 120,
+      "tau": 27.5,
+      "rounds": 50,
+      "hits": 50,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 50
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 120,
+      "tau": 40,
+      "rounds": 50,
+      "hits": 50,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 50
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 120,
+      "tau": 50,
+      "rounds": 50,
+      "hits": 50,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 50
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 120,
+      "tau": 65,
+      "rounds": 50,
+      "hits": 50,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 50
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 120,
+      "tau": 80,
+      "rounds": 50,
+      "hits": 50,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 50
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 144,
+      "tau": 15,
+      "rounds": 50,
+      "hits": 50,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 50
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 144,
+      "tau": 27.5,
+      "rounds": 50,
+      "hits": 50,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 50
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 144,
+      "tau": 40,
+      "rounds": 50,
+      "hits": 50,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 50
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 144,
+      "tau": 50,
+      "rounds": 50,
+      "hits": 50,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 50
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 144,
+      "tau": 65,
+      "rounds": 50,
+      "hits": 50,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 50
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 144,
+      "tau": 80,
+      "rounds": 50,
+      "hits": 50,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 50
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 240,
+      "tau": 15,
+      "rounds": 50,
+      "hits": 50,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 50
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 240,
+      "tau": 27.5,
+      "rounds": 50,
+      "hits": 50,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 50
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 240,
+      "tau": 40,
+      "rounds": 50,
+      "hits": 50,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 50
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 240,
+      "tau": 50,
+      "rounds": 50,
+      "hits": 50,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 50
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 240,
+      "tau": 65,
+      "rounds": 50,
+      "hits": 50,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 50
+    },
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 240,
+      "tau": 80,
+      "rounds": 50,
+      "hits": 50,
+      "hit": 1.0,
+      "no_press": 0,
+      "oracle": 50
+    }
+  ],
+  "totals": {
+    "rounds": 1200,
+    "hits": 1200,
+    "no_press": 0,
+    "oracle": 1200,
+    "presses": 1200
+  },
+  "mean_hit": 1.0,
+  "no_press_rate": 0.0,
+  "oracle_rate": 1.0,
+  "wall_seconds": 21.872491359710693,
+  "bench_lock_after": [
+    true,
+    "350d30c5435b3c5f81b1735af8cccba8196a68ba7dbfbe14598ffaa7796a59e3"
+  ],
+  "bench_unchanged": true
+}

@@ -1,0 +1,37 @@
+{
+ "MAY_THAT_2026-12-30_1920x1200.png": {
+  "bar_x": [
+   1516,
+   1566
+  ],
+  "bar_y": [
+   310,
+   930
+  ],
+  "needle_band": [
+   555,
+   569
+  ],
+  "needle_y": 562.0,
+  "needle_pos": 0.4058,
+  "zone": [
+   564,
+   676
+  ],
+  "zone_pos": [
+   0.409,
+   0.5894
+  ],
+  "zone_flags": [
+   "est",
+   "ok"
+  ],
+  "bar_len_px": 621,
+  "img_wh": [
+   1920,
+   1200
+  ],
+  "border_px": 5,
+  "note": "Anh man hinh that tu laptop cua nguoi dung (Windows 11, Roblox cua so phong to, Blox Fruits - Sharkman Master SLAP). Vien den 5 px quanh thanh: cot 1511-1515 va 1567-1571, hang 305-309 va 931-935. Kim = dai den 15 px (555-569) che mep tren vung xanh; mep tren vung xanh (564) uoc luong theo doi xung (tam thanh 620 = tam vung xanh 620). Do bang script mau, khong do tay."
+ }
+}

@@ -1,0 +1,2 @@
+v3r2_no_speed_fast v0=1.40..2.00 bar/s  seeds=1,2
+  TOTAL 2252/2400 = 93.83 %  no-press 79  oracle 100.00 %  per R: 60:94.33 120:94.33 144:93.67 240:93.00  per round: r1:99.8 r2:99.8 r3:97.7 r4:92.7 r5:79.2  wall 7 s

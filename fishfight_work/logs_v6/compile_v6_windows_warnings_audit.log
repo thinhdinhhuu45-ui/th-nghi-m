@@ -1,0 +1,7 @@
+fishfight_work/v6/src/vision_v6.c:269:13: warning: unused function 'v6_track_reset' [-Wunused-function]
+  269 | static void v6_track_reset(void) { if(v6_tracking)v6_allocs.n=0; }
+      |             ^~~~~~~~~~~~~~
+fishfight_work/v6/src/vision_v6.c:270:13: warning: unused function 'v6_track_all' [-Wunused-function]
+  270 | static void v6_track_all(void) {
+      |             ^~~~~~~~~~~~
+2 warnings generated.

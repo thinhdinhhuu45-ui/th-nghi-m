@@ -1,0 +1,125 @@
+{
+  "scope": "locked physics simulation, not real play",
+  "binary": "/home/user/th-nghi-m/fishfight_work/v6/build/fftest_locked_port",
+  "grid": "g4",
+  "seeds": "1,2,3,4",
+  "matches_per_cell": 10,
+  "totals": {
+    "rounds": 4800,
+    "hits": 4794,
+    "no_press": 0,
+    "oracle": 4800
+  },
+  "oracle_gap_rounds": 6,
+  "misses": [
+    {
+      "seed": 1,
+      "R": 120,
+      "tau_ms": 50,
+      "m": 2,
+      "r": 4,
+      "mode": "drops",
+      "v": 1.474,
+      "w": 0.0654,
+      "hit": false,
+      "pressed": true,
+      "t_press": 2.0113,
+      "p_reg": 0.5748,
+      "oracle": true,
+      "tau_hat_ms": 47.999299710031366
+    },
+    {
+      "seed": 2,
+      "R": 60,
+      "tau_ms": 65,
+      "m": 0,
+      "r": 3,
+      "mode": "60",
+      "v": 1.757,
+      "w": 0.0617,
+      "hit": false,
+      "pressed": true,
+      "t_press": 4.121,
+      "p_reg": 0.4934,
+      "oracle": true,
+      "tau_hat_ms": 75.01422570969527
+    },
+    {
+      "seed": 2,
+      "R": 60,
+      "tau_ms": 80,
+      "m": 0,
+      "r": 4,
+      "mode": "60",
+      "v": 2.135,
+      "w": 0.0425,
+      "hit": false,
+      "pressed": true,
+      "t_press": 6.1014,
+      "p_reg": 0.8229,
+      "oracle": true,
+      "tau_hat_ms": 81.2792555601084
+    },
+    {
+      "seed": 2,
+      "R": 144,
+      "tau_ms": 65,
+      "m": 4,
+      "r": 3,
+      "mode": "60",
+      "v": 1.053,
+      "w": 0.0684,
+      "hit": false,
+      "pressed": true,
+      "t_press": 1.3817,
+      "p_reg": 0.1242,
+      "oracle": true,
+      "tau_hat_ms": 65.01543487610812
+    },
+    {
+      "seed": 3,
+      "R": 60,
+      "tau_ms": 27.5,
+      "m": 8,
+      "r": 4,
+      "mode": "60",
+      "v": 1.612,
+      "w": 0.0575,
+      "hit": false,
+      "pressed": true,
+      "t_press": 0.8568,
+      "p_reg": 0.1382,
+      "oracle": true,
+      "tau_hat_ms": 30.81672093614307
+    },
+    {
+      "seed": 4,
+      "R": 60,
+      "tau_ms": 50,
+      "m": 6,
+      "r": 4,
+      "mode": "drops",
+      "v": 1.535,
+      "w": 0.0529,
+      "hit": false,
+      "pressed": true,
+      "t_press": 4.9245,
+      "p_reg": 0.9321,
+      "oracle": true,
+      "tau_hat_ms": 51.99067826873931
+    }
+  ],
+  "miss_by_mode": {
+    "drops": 2,
+    "60": 4
+  },
+  "miss_by_round": {
+    "4": 4,
+    "3": 2
+  },
+  "bench_lock_before": [
+    true,
+    "350d30c5435b3c5f81b1735af8cccba8196a68ba7dbfbe14598ffaa7796a59e3"
+  ],
+  "bench_unchanged": true
+}

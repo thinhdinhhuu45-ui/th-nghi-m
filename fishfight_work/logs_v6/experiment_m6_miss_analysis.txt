@@ -1,0 +1,49 @@
+
+CELL 1 60 15
+ miss {'m': 2, 'r': 4, 'mode': 'drops', 'v': 1.693, 'w': 0.0601, 'hit': False, 'pressed': True, 't_press': 4.8501, 'p_reg': 0.8304, 'oracle': True, 'tau_hat_ms': 38.82906858274038}
+  m/r 2 1 tau_ms 14.41 fb_mid_ms 18.18 fb_width_ms 56.15 consistent 1.0 relock 0.0 plan 2.0 13.0 score 0.9957
+  m/r 2 2 tau_ms 13.64 fb_mid_ms -2.05 fb_width_ms 53.54 consistent 1.0 relock 0.0 plan 1.0 8.0 score 0.994
+  m/r 2 3 tau_ms 13.64 fb_mid_ms 38.84 fb_width_ms 35.97 consistent 0.0 relock 0.0 plan 1.0 8.0 score 0.9852
+  m/r 2 4 tau_ms 38.83 fb_mid_ms 38.84 fb_width_ms 32.03 consistent 0.0 relock 1.0 plan 1.0 6.0 score 0.9324
+
+CELL 1 60 27.5
+ miss {'m': 8, 'r': 4, 'mode': '60', 'v': 1.815, 'w': 0.0459, 'hit': False, 'pressed': True, 't_press': 5.6233, 'p_reg': 0.5153, 'oracle': True, 'tau_hat_ms': 26.87538729844647}
+  m/r 8 1 tau_ms 27.91 fb_mid_ms 30.63 fb_width_ms 54.35 consistent 1.0 relock 0.0 plan 3.0 -1.0 score 0.9951
+  m/r 8 2 tau_ms 27.62 fb_mid_ms 18.92 fb_width_ms 49.8 consistent 1.0 relock 0.0 plan 3.0 -1.0 score 0.999
+  m/r 8 3 tau_ms 26.88 fb_mid_ms 19.48 fb_width_ms 31.47 consistent 1.0 relock 0.0 plan 1.0 5.0 score 0.985
+  m/r 8 4 tau_ms 26.88 fb_mid_ms 40.52 fb_width_ms 31.07 consistent 0.0 relock 0.0 plan 3.0 -1.0 score 0.9391
+
+CELL 1 240 65
+ miss {'m': 2, 'r': 4, 'mode': 'drops', 'v': 1.356, 'w': 0.0735, 'hit': False, 'pressed': True, 't_press': 5.8631, 'p_reg': 0.4105, 'oracle': True, 'tau_hat_ms': 48.865592732505064}
+  m/r 2 1 tau_ms 47.09 fb_mid_ms 47.1 fb_width_ms 44.55 consistent 0.0 relock 1.0 plan 2.0 12.0 score 0.9957
+  m/r 2 2 tau_ms 47.09 fb_mid_ms 63.96 fb_width_ms 28.67 consistent 0.0 relock 0.0 plan 1.0 27.0 score 0.991
+  m/r 2 3 tau_ms 48.87 fb_mid_ms 55.36 fb_width_ms 52.93 consistent 1.0 relock 0.0 plan 3.0 -1.0 score 0.9851
+  m/r 2 4 tau_ms 48.87 fb_mid_ms 82.4 fb_width_ms 30.57 consistent 0.0 relock 0.0 plan 1.0 25.0 score 0.8539
+
+CELL 2 60 40
+ miss {'m': 0, 'r': 3, 'mode': '60', 'v': 1.757, 'w': 0.0617, 'hit': False, 'pressed': True, 't_press': 6.5623, 'p_reg': 0.2408, 'oracle': True, 'tau_hat_ms': 39.58304063799079}
+  m/r 0 0 tau_ms 52.25 fb_mid_ms 43.6 fb_width_ms 102.72 consistent 0.0 relock 0.0 plan 3.0 -1.0 score 0.9949
+  m/r 0 1 tau_ms 52.25 fb_mid_ms 22.09 fb_width_ms 66.23 consistent 0.0 relock 0.0 plan 3.0 -1.0 score 0.9851
+  m/r 0 2 tau_ms 52.25 fb_mid_ms 37.15 fb_width_ms 34.48 consistent 0.0 relock 0.0 plan 3.0 -1.0 score 0.8814
+  m/r 0 3 tau_ms 39.58 fb_mid_ms 35.78 fb_width_ms 32.05 consistent 0.0 relock 1.0 plan 1.0 19.0 score 0.6135
+
+CELL 3 240 65
+ miss {'m': 6, 'r': 4, 'mode': 'drops', 'v': 1.552, 'w': 0.0644, 'hit': False, 'pressed': True, 't_press': 6.0851, 'p_reg': 0.8766, 'oracle': True, 'tau_hat_ms': 44.387917639808265}
+  m/r 6 1 tau_ms 44.39 fb_mid_ms 44.55 fb_width_ms 46.07 consistent 0.0 relock 1.0 plan 1.0 16.0 score 0.995
+  m/r 6 2 tau_ms 44.39 fb_mid_ms 86.25 fb_width_ms 30.67 consistent 0.0 relock 0.0 plan 1.0 19.0 score 0.9853
+  m/r 6 3 tau_ms 44.39 fb_mid_ms 61.34 fb_width_ms 42.75 consistent 0.0 relock 0.0 plan 3.0 -1.0 score 0.9535
+  m/r 6 4 tau_ms 44.39 fb_mid_ms 69.59 fb_width_ms 29.49 consistent 0.0 relock 0.0 plan 1.0 9.0 score 0.8005
+
+CELL 4 60 40
+ miss {'m': 2, 'r': 4, 'mode': 'drops', 'v': 1.592, 'w': 0.0452, 'hit': False, 'pressed': True, 't_press': 6.9942, 'p_reg': 0.126, 'oracle': True, 'tau_hat_ms': 49.882345192335364}
+  m/r 2 1 tau_ms 46.7 fb_mid_ms 30.24 fb_width_ms 59.53 consistent 0.0 relock 0.0 plan 1.0 7.0 score 0.9971
+  m/r 2 2 tau_ms 29.73 fb_mid_ms 29.48 fb_width_ms 53.49 consistent 0.0 relock 1.0 plan 3.0 -1.0 score 0.9933
+  m/r 2 3 tau_ms 29.73 fb_mid_ms 43.06 fb_width_ms 50.73 consistent 0.0 relock 0.0 plan 3.0 -1.0 score 0.8062
+  m/r 2 4 tau_ms 49.88 fb_mid_ms 46.59 fb_width_ms 34.04 consistent 0.0 relock 1.0 plan 1.0 43.0 score 0.5679
+
+CELL 4 60 80
+ miss {'m': 8, 'r': 4, 'mode': '60', 'v': 1.915, 'w': 0.0947, 'hit': False, 'pressed': True, 't_press': 5.817, 'p_reg': 0.5312, 'oracle': True, 'tau_hat_ms': 90.69853074788833}
+  m/r 8 1 tau_ms 83.22 fb_mid_ms 66.13 fb_width_ms 95.41 consistent 0.0 relock 0.0 plan 3.0 -1.0 score 0.9975
+  m/r 8 2 tau_ms 70.72 fb_mid_ms 59.03 fb_width_ms 90.3 consistent 0.0 relock 1.0 plan 3.0 -1.0 score 0.9973
+  m/r 8 3 tau_ms 70.72 fb_mid_ms 89.7 fb_width_ms 39.2 consistent 0.0 relock 0.0 plan 3.0 -1.0 score 0.991
+  m/r 8 4 tau_ms 90.7 fb_mid_ms 96.64 fb_width_ms 33.53 consistent 0.0 relock 1.0 plan 3.0 -1.0 score 0.9156

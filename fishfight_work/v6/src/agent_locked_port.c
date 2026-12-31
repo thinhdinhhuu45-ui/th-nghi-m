@@ -11,6 +11,7 @@
 #include <string.h>
 #include <math.h>
 #include <stdint.h>
+#include "v6_api.h"
 
 #define LO_B 0.012
 #define HI_B 0.988
@@ -887,3 +888,26 @@ int main(int argc,char **argv) {
     fprintf(stderr,"usage: %s agent\n",argv[0]);return 1;
 }
 #endif
+
+/* Opaque live-loop API.  Keep this outside FF_TEST: the Windows build links
+ * this translation unit without its stdin/stdout test harness. */
+V6Agent *v6_agent_create(void) {
+    Agent *g=(Agent *)malloc(sizeof *g);if(!g)return NULL;agent_init(g);return (V6Agent *)g;
+}
+void v6_agent_destroy(V6Agent *p) {
+    Agent *g=(Agent *)p;if(!g)return;agent_destroy(g);free(g);
+}
+void v6_agent_start_match(V6Agent *p) { if(p)agent_start_match((Agent *)p); }
+void v6_agent_start_round(V6Agent *p) { if(p)agent_start_round((Agent *)p); }
+void v6_agent_set_zone(V6Agent *p,double lo,double hi) { if(p)agent_set_zone((Agent *)p,lo,hi); }
+double v6_agent_update(V6Agent *p,double t,double pos,int valid) {
+    return p?agent_update((Agent *)p,t,pos,valid):-1.0;
+}
+void v6_agent_feedback(V6Agent *p,double ts,double p_reg) { if(p)agent_feedback((Agent *)p,ts,p_reg); }
+double v6_agent_tau_ms(const V6Agent *p) { return p?agent_tau_ms((Agent *)p):-1.0; }
+void v6_agent_set_tau(V6Agent *p,double tau_seconds) {
+    Agent *g=(Agent *)p;if(!g)return;
+    if(tau_seconds<TAU_LO) tau_seconds=TAU_LO;
+    if(tau_seconds>TAU_HI) tau_seconds=TAU_HI;
+    g->lat.tau=tau_seconds;g->lat.sigma=0.02;g->lat.lo=TAU_LO;g->lat.hi=TAU_HI;
+}

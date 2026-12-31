@@ -1,0 +1,1 @@
+PREPARE w=9 h=74 ns=57 vhi=204.32\nPREPARE dark=187 nb=187 mask=321\nRUNS nr=1 [2,73]\nBRIDGED top=2 bot=73 nt=1 nb=1\nFINISHED top=2 bot=73 ftop=1 fbot=0.5\nFINAL L=71 top=2 bot=73 fred=1 yellow=0.402778 ftop=1 fbot=0.5 fside=0.993056 ga=37 gb=45 needle=50.8582 nba=48 nbb=50 dh=2 gamma=1.07717 beta=-50.4371 kR=0.972948 kB=0.81487 alpha=252.975\n

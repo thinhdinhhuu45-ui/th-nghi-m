@@ -1,0 +1,2 @@
+dtc_smoke seed=1 R=60 tau=15: A=10/10 B=10/10
+{"label": "dtc_smoke", "totals": {"a": {"rounds": 10, "hits": 10, "no_press": 0, "oracle": 10, "presses": 10}, "b": {"rounds": 10, "hits": 10, "no_press": 0, "oracle": 10, "presses": 10}}, "paired": {"a_only": 0, "b_only": 0, "both": 10, "neither": 0}, "wall_seconds": 0.0395352840423584, "bench_unchanged": true}

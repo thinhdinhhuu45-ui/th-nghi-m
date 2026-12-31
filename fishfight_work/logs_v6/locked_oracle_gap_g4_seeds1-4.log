@@ -1,0 +1,1 @@
+{"totals": {"rounds": 4800, "hits": 4794, "no_press": 0, "oracle": 4800}, "oracle_gap_rounds": 6, "miss_by_mode": {"drops": 2, "60": 4}, "miss_by_round": {"4": 4, "3": 2}, "bench_unchanged": true}

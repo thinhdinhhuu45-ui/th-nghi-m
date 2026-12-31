@@ -1,0 +1,48 @@
+{
+  "scope": "development-only speed-range diagnostic; not real play, holdout, or ceiling proof",
+  "binary": "/home/user/th-nghi-m/fishfight_work/v6/build/fftest_locked_port",
+  "v0": [
+    1.4,
+    2.0
+  ],
+  "seeds": [
+    1,
+    2
+  ],
+  "matches": 10,
+  "totals": {
+    "rounds": 2400,
+    "hits": 2308,
+    "no_press": 0,
+    "oracle": 2400,
+    "presses": 2400
+  },
+  "per_R": {
+    "60": [
+      569,
+      600
+    ],
+    "120": [
+      580,
+      600
+    ],
+    "144": [
+      583,
+      600
+    ],
+    "240": [
+      576,
+      600
+    ]
+  },
+  "wall_seconds": 61.744375467300415,
+  "bench_lock_before": [
+    true,
+    "350d30c5435b3c5f81b1735af8cccba8196a68ba7dbfbe14598ffaa7796a59e3"
+  ],
+  "bench_lock_after": [
+    true,
+    "350d30c5435b3c5f81b1735af8cccba8196a68ba7dbfbe14598ffaa7796a59e3"
+  ],
+  "bench_unchanged": true
+}

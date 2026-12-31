@@ -1,0 +1,4 @@
+fishfight_work/v6/src/fishfight_v6.c:93:5: warning: label followed by a declaration is a C23 extension [-Wc23-extensions]
+   93 |     HMODULE d=LoadLibraryA("dwmapi.dll");if(d){pDwmFlush=(PDwmFlush)GetProcAddress(d,"DwmFlush");pDwmGCTI=(PDwmGCTI)GetProcAddress(d,"DwmGetCompositionTimingInfo");}
+      |     ^
+1 warning generated.

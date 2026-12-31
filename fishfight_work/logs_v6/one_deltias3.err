@@ -1,0 +1,1 @@
+RUNS nr=3 [229,229] [263,576] [591,874]\nBRIDGED top=229 bot=576 nt=2 nb=1\nFINISHED top=264 bot=575 ftop=1 fbot=1\nFINAL L=311 top=264 bot=575 fred=0.5 yellow=0.240385 ftop=1 fbot=1 fside=1 ga=285 gb=311 needle=580.634 nba=-1 nbb=-1 dh=7 gamma=2.2 beta=131.525 kR=1.22335 kB=0.62 alpha=147.441\n

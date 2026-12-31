@@ -1,0 +1,55 @@
+{
+  "scope": "static PE/source checks only",
+  "exes": [
+    {
+      "path": "/home/user/th-nghi-m/fishfight_work/v6/build/FishFight_Bot_v6_MAX.exe",
+      "exists": true,
+      "bytes": 668160,
+      "sha256": "2e16ff27021adfdd0133bf23ef6ee8566b964c821927bef51e517b18e38d5167",
+      "imported_dlls": [
+        "GDI32.dll",
+        "USER32.dll",
+        "WINMM.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll"
+      ],
+      "forbidden_imports": []
+    },
+    {
+      "path": "/home/user/th-nghi-m/fishfight_work/v6/build/FishFight_Bot_v6.exe",
+      "exists": true,
+      "bytes": 668160,
+      "sha256": "c35381add98898a0b9c4fb443b1517eb99f2f64d0e1d0f206a55761ff154b704",
+      "imported_dlls": [
+        "GDI32.dll",
+        "USER32.dll",
+        "WINMM.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "KERNEL32.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll"
+      ],
+      "forbidden_imports": []
+    }
+  ],
+  "source": {
+    "f10_toggle": true,
+    "f12_quit": true,
+    "sendinput": true,
+    "gdi_capture": true,
+    "no_process_memory_api_in_runtime": true
+  },
+  "all_static_checks_pass": true
+}

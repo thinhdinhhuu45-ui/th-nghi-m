@@ -115,3 +115,46 @@ Kết luận trên đã được chốt trước khi bắt đầu port C; không
 ### Điểm dừng
 
 Truy vấn mới chủ yếu lặp lại các ứng viên trên hoặc trả về game khác; không còn ứng viên mới có bằng chứng source phù hợp. Lượt nghiên cứu này chốt tại đây; không mở giai đoạn thứ hai. Việc kiểm bench của ứng viên, nếu cần, là kiểm chứng triển khai chứ không phải tìm kiếm thêm.
+
+## 7. Ảnh nghiệm thu THÊM từ máy thật — 2026-12-30 UTC
+
+Nguồn do người dùng bổ sung: Google Drive folder `08_anh_may_that`, ID `15uv1dNzYn8JnIXXtd97sv94Aq0ZYbbYD`. Đã sao chép nguyên bản vào `v6/data/machine_real/`: ảnh gốc 1920×1200, ảnh crop thanh, `MAY_THAT_gt.json` và `GHI_CHU.md`.
+
+- Ảnh chụp Windows 11, Roblox cửa sổ phóng to, Blox Fruits / Sharkman Master / SLAP; đây là MỘT khung hình, không phải bằng chứng chơi thật, tốc độ khung, độ trễ hay trần C1–C5.
+- GT có `zone_flags=["est","ok"]`: mép trên vùng xanh bị kim che và được ước lượng theo đối xứng. Khi đối chiếu đã giữ cờ che/ước lượng; không báo nhầm là lỗi chỉ vì mép bị che.
+- Chạy thêm `v6/tools/machine_real_eval.py` với `build/vision_v6_test`: ảnh gốc và ảnh crop đều `ok=true` (`2/2`), bench unchanged. Ảnh gốc: thanh `x=1517..1565`, `y=310..930`, kim `y=562.009521`, `needle_pos=0.406466961`; vùng xanh `zlo=0.406451613`, `zhi=0.578204751`. Log: `logs_v6/machine_real_acceptance.json` và `.log`.
+- Đây chỉ là nghiệm thu vision thêm trên ảnh thật; chưa suy ra hit rate, Windows/Roblox runtime proof hoặc MAX.
+
+## 8. Thí nghiệm timing bổ sung — 2026-12-30 UTC
+
+Các harness mới chỉ gọi nguyên `physics_sim`; không sửa bench hoặc ngưỡng test. `paired_two_eval.py` dùng luồng ngẫu nhiên độc lập với chính sách để so sánh hai binary trên cùng quan sát, nhưng không thay thế bench gốc và holdout.
+
+| Ứng viên | Kết quả đo | Quyết định |
+|---|---|---|
+| `FF_REQUIRE_RESOLVED_LOCK` + m6 | G4 gốc `4795/4800`; G3b seeds 1–4 đều pass (`4,4,5,3`); sub `1594/1600`, fps `1674/1680` | Không chọn vì fps/sub thua locked `1595/1600`, `1677/1680`; full-grid chạy dở đã dừng, không dùng log partial. |
+| Giảm `FF_MIN_SPAN` xuống 0.35 s | G4 gốc: locked `4781`, m6 `4778`, resolved `4788` | Loại: bấm sớm làm tăng miss. |
+| `FF_AMBIG_FEEDBACK=1` | G4 gốc `4793/4800`, bằng m6 baseline | Không cải thiện; giữ như diagnostic. |
+| `FF_TAU_CLAMP=1` | G4 gốc m6 `4793/4800` | Không cải thiện. |
+| Giữ `dt_cap` giữa các round | Paired G4 trùng hoàn toàn outcome với m6 baseline (`4798/4800` mỗi bên) | Không có lợi đo được. |
+| `FF_RELOCK_CONFIRM=3` | Paired G4 `4799/4800`, nhưng G4 gốc chỉ `4791/4800` | Loại theo bench gốc; không chọn theo paired. |
+| `FF_STRICT_NARROW=1` (`v>1.3`, nửa vùng `<0.04`, unresolved lock) | Same-source A/B: G4 gốc default `4793`, strict `4794/4800`; sub default `1594`, strict `1593/1600`; fps cả hai `1677/1680`; paired default `4798`, strict `4799/4800` | Không chọn: strict thua một vòng ở `sub` so với default và locked `1595/1600`; chưa chạy full-grid/holdout. |
+| `FF_RELOCK_CONFIRM=3` + strict narrow | Paired G4 `4799/4800`, nhưng G4 gốc `4791/4800` | Loại. |
+| Tăng ngưỡng `need` sớm / giảm span có exception | Paired không cải thiện (`4795–4798/4800` tùy biến thể) | Loại. |
+| Frame uncertainty 2/5/10 ms | Các job G4 bị dừng do quá tải; không có JSON cuối, không dùng làm bằng chứng | Chưa kết luận; không tái chạy cùng lúc nhiều job. |
+
+Các miss paired G4 của locked/m6 tập trung ở round 4 và mode `drops`; đây là gợi ý để kiểm tra planner, không phải bằng chứng về game thật.
+
+### Kiểm tra harness paired và planner state
+
+- `physics_sim.run_cell` dùng một `random.Random(seed)` cho toàn bộ match/scenario, zone, capture, observation, press và feedback. Khi thời điểm bấm đổi, các lượt draw sau đó có thể đổi theo. `paired_two_eval.py` cố ý dùng các stream deterministic tách biệt theo `match/scenario/capture/observation/zone/press/feedback`, và precompute cùng capture/observation cho hai agent; mỗi policy nhận cùng press/feedback stream. Đây là diagnostic mới, không phải replay nguyên bản hay holdout.
+- Trace planner trên cell seed 3/R60/tau27.5 cho thấy strict đổi planner type từ `1` sang `3` tại match 2/round 4, `v=1.625587`, nửa vùng `0.031357`; điều này xác nhận macro được kích hoạt ở vùng hẹp. Sau lần bấm khác nhau, stream gốc tách nhau, nên không dùng các hàng trace sau đó để suy ra cải thiện.
+- `fftest_experiment_m6_012_010` và các binary `*_trace` cũ là snapshot, không có đầy đủ protocol `D/X/Y` của source hiện tại. Một lần chạy trace với binary cũ bị treo chờ protocol và đã dừng; không dùng nó làm baseline cho kết luận mới. Baseline và strict cuối cùng được build từ cùng source/flags và kiểm SHA.
+- Không có holdout, ceiling proof, Windows/Roblox runtime proof hoặc hai EXE đạt MAX.
+
+## 9. Kiểm chứng restoration và v3R2 độc lập — 2026-12-29 UTC
+
+- Đã build lại archived v3R2 từ `/tmp/v3r2_verify/src/fishfight_v3R2.c` với `gcc -std=gnu99 -O2 -DFF_TEST`; smoke và original bench đều pass. Development G4 seeds `1–4`, `10` match/cell: `4785/4800 = 99.6875%`, no-press `0`, oracle `4800/4800`, CPU `57.835 µs/update`, bench unchanged (`logs_v6/v3r2_g4_dev_verify.json`). Đây là kết quả độc lập của archived agent, không phải kết quả v6 production hay holdout.
+- Đã chạy cùng development speed ranges seeds `1,2`, `2400` rounds/range với v3R2 và bản tạm tắt một fast-leg freshness rule. V3R2/no-speed: `v0=0.55–1.0` `2386/2400` mỗi bên; `1.0–1.5` `2348/2400` so với `2342/2400` (no-press `0` so với `10`); `1.4–2.0` `2304/2400` so với `2252/2400` (no-press `7` so với `79`). Locked v6 trên cùng runner tùy biến đạt lần lượt `2396`, `2375`, `2308` hit; no-press `0`. Đây là diagnostic speed-range tùy biến, không phải original-bench hay holdout evidence; không dùng để chọn policy và không port rule vào v6.
+- Audit source thật so với backup đã xác nhận các thay đổi cast/`dpi_done` còn tồn tại trong working tree. Đã sửa harness `vision_v6_test_api` để nhận protocol `vis <list>` và thêm mode `agent` cho `agent_api_test` nhằm kiểm tra đúng wrapper `V6Agent`; cả hai harness được đưa vào `build_v6.sh`.
+- Sanitizer full vision ban đầu phát hiện heap-buffer-overflow ở flank và leak trên candidate fail. Đã clamp coordinates theo Python reference và đăng ký pointer helper vào tracker. Sau sửa, full 181 ảnh pass ASan/UBSan/LeakSanitizer exit `0`; G1 `8/8`, G2 `87/96`, real original/crop `2/2`, semantic khác biệt giữa hai harness `0`.
+- Final PE hashes sau sửa bộ nhớ: MAX `2e16ff27021adfdd0133bf23ef6ee8566b964c821927bef51e517b18e38d5167`; practical `c35381add98898a0b9c4fb443b1517eb99f2f64d0e1d0f206a55761ff154b704`; cả hai `668160` byte. Static checks pass nhưng không suy ra Windows/Roblox runtime, C1–C5, holdout hoặc ceiling.

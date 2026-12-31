@@ -1,0 +1,7 @@
+fishfight_work/v6/src/agent_locked_port.c: In function 'v6_agent_set_tau':
+fishfight_work/v6/src/agent_locked_port.c:910:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  910 |     if(tau_seconds<TAU_LO)tau_seconds=TAU_LO;if(tau_seconds>TAU_HI)tau_seconds=TAU_HI;
+      |     ^~
+fishfight_work/v6/src/agent_locked_port.c:910:46: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  910 |     if(tau_seconds<TAU_LO)tau_seconds=TAU_LO;if(tau_seconds>TAU_HI)tau_seconds=TAU_HI;
+      |                                              ^~

@@ -1,0 +1,127 @@
+
+CELL 1 60 40
+ miss {'m': 2, 'r': 4, 'mode': 'drops', 'v': 1.271, 'w': 0.0676, 'hit': False, 'pressed': True, 't_press': 4.9457, 'p_reg': 0.2401, 'oracle': True, 'tau_hat_ms': 40.226763558444844}
+  m/r 2 1 tau_ms 38.63 fb_mid_ms 38.85 fb_width_ms 55.03 consistent 1.0 relock 0.0 plan 1.0 15.0 score 0.992
+  m/r 2 2 tau_ms 55.04 fb_mid_ms 55.5 fb_width_ms 52.74 consistent 0.0 relock 1.0 plan 2.0 4.0 score 0.9978
+  m/r 2 3 tau_ms 64.77 fb_mid_ms 63.87 fb_width_ms 46.72 consistent 1.0 relock 0.0 plan 3.0 -1.0 score 0.9745
+  m/r 2 4 tau_ms 40.23 fb_mid_ms 39.97 fb_width_ms 33.03 consistent 0.0 relock 1.0 plan 1.0 7.0 score 0.9302
+
+CELL 1 60 50
+ miss {'m': 3, 'r': 4, 'mode': 'uncapped', 'v': 2.087, 'w': 0.0424, 'hit': False, 'pressed': True, 't_press': 5.9384, 'p_reg': 0.647, 'oracle': True, 'tau_hat_ms': 67.75961403113416}
+  m/r 3 1 tau_ms 45.24 fb_mid_ms 44.23 fb_width_ms 67.47 consistent 1.0 relock 0.0 plan 3.0 -1.0 score 0.995
+  m/r 3 2 tau_ms 45.21 fb_mid_ms 37.99 fb_width_ms 67.66 consistent 1.0 relock 0.0 plan 3.0 -1.0 score 0.9959
+  m/r 3 3 tau_ms 48.21 fb_mid_ms 46.8 fb_width_ms 37.31 consistent 1.0 relock 0.0 plan 3.0 -1.0 score 0.9713
+  m/r 3 4 tau_ms 67.76 fb_mid_ms 64.56 fb_width_ms 37.95 consistent 0.0 relock 1.0 plan 3.0 -1.0 score 0.8464
+
+CELL 1 120 40
+ miss {'m': 6, 'r': 4, 'mode': 'drops', 'v': 1.547, 'w': 0.0678, 'hit': False, 'pressed': True, 't_press': 6.8286, 'p_reg': 0.6361, 'oracle': True, 'tau_hat_ms': 52.039555343941984}
+  m/r 6 1 tau_ms 39.98 fb_mid_ms 33.78 fb_width_ms 59.81 consistent 1.0 relock 0.0 plan 3.0 -1.0 score 0.997
+  m/r 6 2 tau_ms 42.18 fb_mid_ms 48.51 fb_width_ms 29.22 consistent 1.0 relock 0.0 plan 1.0 29.0 score 0.9876
+  m/r 6 3 tau_ms 27.34 fb_mid_ms 26.54 fb_width_ms 45.86 consistent 0.0 relock 1.0 plan 1.0 10.0 score 0.9858
+  m/r 6 4 tau_ms 52.04 fb_mid_ms 52.54 fb_width_ms 30.4 consistent 0.0 relock 1.0 plan 1.0 34.0 score 0.699
+
+CELL 2 60 40
+ miss {'m': 0, 'r': 4, 'mode': '60', 'v': 2.135, 'w': 0.0425, 'hit': False, 'pressed': True, 't_press': 6.4219, 'p_reg': 0.6153, 'oracle': True, 'tau_hat_ms': 34.0456071593164}
+  m/r 0 1 tau_ms 26.98 fb_mid_ms 22.09 fb_width_ms 66.23 consistent 0.0 relock 1.0 plan 3.0 -1.0 score 0.9851
+  m/r 0 2 tau_ms 48.84 fb_mid_ms 45.6 fb_width_ms 34.76 consistent 0.0 relock 1.0 plan 3.0 -1.0 score 0.9063
+  m/r 0 3 tau_ms 49.85 fb_mid_ms 44.99 fb_width_ms 31.25 consistent 1.0 relock 0.0 plan 3.0 -1.0 score 0.8381
+  m/r 0 4 tau_ms 34.05 fb_mid_ms 33.38 fb_width_ms 31.21 consistent 0.0 relock 1.0 plan 1.0 10.0 score 0.7564
+
+CELL 2 60 50
+ miss {'m': 0, 'r': 3, 'mode': '60', 'v': 1.757, 'w': 0.0617, 'hit': False, 'pressed': True, 't_press': 4.3652, 'p_reg': 0.1755, 'oracle': True, 'tau_hat_ms': 61.4591944907056}
+  m/r 0 0 tau_ms 52.25 fb_mid_ms 43.6 fb_width_ms 102.72 consistent 0.0 relock 0.0 plan 3.0 -1.0 score 0.9949
+  m/r 0 1 tau_ms 41.18 fb_mid_ms 38.14 fb_width_ms 67.03 consistent 0.0 relock 1.0 plan 3.0 -1.0 score 0.9851
+  m/r 0 2 tau_ms 46.15 fb_mid_ms 42.83 fb_width_ms 34.62 consistent 1.0 relock 0.0 plan 3.0 -1.0 score 0.8915
+  m/r 0 3 tau_ms 61.46 fb_mid_ms 59.13 fb_width_ms 35.94 consistent 0.0 relock 1.0 plan 3.0 -1.0 score 0.9301
+ miss {'m': 2, 'r': 4, 'mode': 'drops', 'v': 1.403, 'w': 0.0757, 'hit': False, 'pressed': True, 't_press': 5.5391, 'p_reg': 0.1809, 'oracle': True, 'tau_hat_ms': 43.42140525821914}
+  m/r 2 1 tau_ms 21.95 fb_mid_ms 20.85 fb_width_ms 51.15 consistent 0.0 relock 1.0 plan 3.0 -1.0 score 0.9949
+  m/r 2 2 tau_ms 39.13 fb_mid_ms 38.87 fb_width_ms 55.81 consistent 0.0 relock 1.0 plan 1.0 8.0 score 0.9947
+  m/r 2 3 tau_ms 68.14 fb_mid_ms 63.05 fb_width_ms 58.25 consistent 0.0 relock 1.0 plan 3.0 -1.0 score 0.9725
+  m/r 2 4 tau_ms 43.42 fb_mid_ms 43.34 fb_width_ms 28.53 consistent 0.0 relock 1.0 plan 1.0 7.0 score 0.8403
+ miss {'m': 6, 'r': 4, 'mode': 'drops', 'v': 1.629, 'w': 0.0789, 'hit': False, 'pressed': True, 't_press': 5.5404, 'p_reg': 0.2613, 'oracle': True, 'tau_hat_ms': 44.75969056552193}
+  m/r 6 1 tau_ms 24.91 fb_mid_ms 29.86 fb_width_ms 41.84 consistent 1.0 relock 0.0 plan 1.0 28.0 score 0.9864
+  m/r 6 2 tau_ms 41.86 fb_mid_ms 41.78 fb_width_ms 54.39 consistent 0.0 relock 1.0 plan 1.0 10.0 score 0.9956
+  m/r 6 3 tau_ms 64.3 fb_mid_ms 61.98 fb_width_ms 38.02 consistent 0.0 relock 1.0 plan 3.0 -1.0 score 0.9585
+  m/r 6 4 tau_ms 44.76 fb_mid_ms 38.55 fb_width_ms 45.91 consistent 0.0 relock 1.0 plan 3.0 -1.0 score 0.8364
+
+CELL 2 144 15
+ miss {'m': 4, 'r': 4, 'mode': '60', 'v': 1.343, 'w': 0.0751, 'hit': False, 'pressed': True, 't_press': 0.9193, 'p_reg': 0.8465, 'oracle': True, 'tau_hat_ms': 12.3045959869233}
+  m/r 4 1 tau_ms 31.02 fb_mid_ms 30.15 fb_width_ms 31.73 consistent 0.0 relock 1.0 plan 1.0 27.0 score 0.995
+  m/r 4 2 tau_ms 8.81 fb_mid_ms 4.41 fb_width_ms 30.64 consistent 0.0 relock 1.0 plan 3.0 -1.0 score 0.9989
+  m/r 4 3 tau_ms 12.3 fb_mid_ms 17.49 fb_width_ms 26.14 consistent 1.0 relock 0.0 plan 3.0 -1.0 score 0.9785
+  m/r 4 4 tau_ms 12.3 fb_mid_ms None fb_width_ms None consistent 1.0 relock 0.0 plan 1.0 13.0 score 0.9851
+
+CELL 2 144 80
+ miss {'m': 6, 'r': 4, 'mode': 'drops', 'v': 1.712, 'w': 0.0642, 'hit': False, 'pressed': True, 't_press': 7.189, 'p_reg': 0.8803, 'oracle': True, 'tau_hat_ms': 89.2763747699904}
+  m/r 6 1 tau_ms 66.69 fb_mid_ms 66.43 fb_width_ms 45.59 consistent 1.0 relock 0.0 plan 1.0 14.0 score 0.9917
+  m/r 6 2 tau_ms 73.93 fb_mid_ms 75.22 fb_width_ms 30.21 consistent 1.0 relock 0.0 plan 1.0 8.0 score 0.9853
+  m/r 6 3 tau_ms 82.27 fb_mid_ms 90.8 fb_width_ms 30.35 consistent 0.0 relock 1.0 plan 1.0 16.0 score 0.9306
+  m/r 6 4 tau_ms 89.28 fb_mid_ms 99.14 fb_width_ms 30.24 consistent 1.0 relock 0.0 plan 1.0 59.0 score 0.5574
+
+CELL 3 120 80
+ miss {'m': 2, 'r': 4, 'mode': 'drops', 'v': 1.977, 'w': 0.0611, 'hit': False, 'pressed': True, 't_press': 5.6197, 'p_reg': 0.1918, 'oracle': True, 'tau_hat_ms': 62.37987762316781}
+  m/r 2 1 tau_ms 79.5 fb_mid_ms 87.73 fb_width_ms 37.96 consistent 1.0 relock 0.0 plan 1.0 32.0 score 0.9863
+  m/r 2 2 tau_ms 79.57 fb_mid_ms 79.7 fb_width_ms 45.88 consistent 1.0 relock 0.0 plan 1.0 13.0 score 0.9954
+  m/r 2 3 tau_ms 79.57 fb_mid_ms 79.77 fb_width_ms 30.16 consistent 1.0 relock 0.0 plan 1.0 8.0 score 0.9854
+  m/r 2 4 tau_ms 62.38 fb_mid_ms 63.24 fb_width_ms 47.18 consistent 0.0 relock 1.0 plan 1.0 7.0 score 0.84
+
+CELL 3 144 50
+ miss {'m': 3, 'r': 2, 'mode': 'uncapped', 'v': 0.92, 'w': 0.0878, 'hit': False, 'pressed': True, 't_press': 1.2534, 'p_reg': 0.1762, 'oracle': True, 'tau_hat_ms': 43.6500461736468}
+  m/r 3 0 tau_ms 41.57 fb_mid_ms 37.15 fb_width_ms 63.94 consistent 0.0 relock 1.0 plan 3.0 -1.0 score 0.9948
+  m/r 3 1 tau_ms 43.65 fb_mid_ms 41.07 fb_width_ms 68.47 consistent 1.0 relock 0.0 plan 3.0 -1.0 score 0.9968
+  m/r 3 2 tau_ms 43.65 fb_mid_ms None fb_width_ms None consistent 1.0 relock 0.0 plan 3.0 -1.0 score 0.9944
+
+CELL 3 144 80
+ miss {'m': 6, 'r': 4, 'mode': 'drops', 'v': 1.158, 'w': 0.0647, 'hit': False, 'pressed': True, 't_press': 6.0612, 'p_reg': 0.0913, 'oracle': True, 'tau_hat_ms': 81.28682658735397}
+  m/r 6 1 tau_ms 74.33 fb_mid_ms 78.68 fb_width_ms 49.25 consistent 1.0 relock 0.0 plan 3.0 -1.0 score 0.9946
+  m/r 6 2 tau_ms 74.8 fb_mid_ms 74.53 fb_width_ms 45.94 consistent 1.0 relock 0.0 plan 1.0 12.0 score 0.9948
+  m/r 6 3 tau_ms 57.7 fb_mid_ms 58.34 fb_width_ms 49.64 consistent 0.0 relock 1.0 plan 1.0 12.0 score 0.9837
+  m/r 6 4 tau_ms 81.29 fb_mid_ms 99.57 fb_width_ms 30.18 consistent 0.0 relock 1.0 plan 1.0 14.0 score 0.8001
+
+CELL 3 240 50
+ miss {'m': 2, 'r': 4, 'mode': 'drops', 'v': 1.015, 'w': 0.0605, 'hit': False, 'pressed': True, 't_press': 7.048, 'p_reg': 0.4924, 'oracle': True, 'tau_hat_ms': 60.139229880093254}
+  m/r 2 1 tau_ms 50.29 fb_mid_ms 43.38 fb_width_ms 31.56 consistent 1.0 relock 0.0 plan 1.0 30.0 score 0.9859
+  m/r 2 2 tau_ms 51.48 fb_mid_ms 58.83 fb_width_ms 28.85 consistent 1.0 relock 0.0 plan 1.0 5.0 score 0.9992
+  m/r 2 3 tau_ms 35.97 fb_mid_ms 35.25 fb_width_ms 70.73 consistent 0.0 relock 1.0 plan 3.0 -1.0 score 0.9947
+  m/r 2 4 tau_ms 60.14 fb_mid_ms 61.17 fb_width_ms 29.96 consistent 0.0 relock 1.0 plan 1.0 47.0 score 0.6699
+
+CELL 3 240 65
+ miss {'m': 3, 'r': 3, 'mode': 'uncapped', 'v': 1.141, 'w': 0.0893, 'hit': False, 'pressed': True, 't_press': 1.1039, 'p_reg': 0.7348, 'oracle': True, 'tau_hat_ms': 75.04159019474146}
+  m/r 3 0 tau_ms 53.89 fb_mid_ms 53.05 fb_width_ms 71.92 consistent 0.0 relock 1.0 plan 3.0 -1.0 score 0.9947
+  m/r 3 1 tau_ms 60.49 fb_mid_ms 60.09 fb_width_ms 56.86 consistent 1.0 relock 0.0 plan 3.0 -1.0 score 0.9949
+  m/r 3 2 tau_ms 60.15 fb_mid_ms 56.64 fb_width_ms 44.73 consistent 1.0 relock 0.0 plan 3.0 -1.0 score 0.9992
+  m/r 3 3 tau_ms 75.04 fb_mid_ms 111.61 fb_width_ms 59.11 consistent 0.0 relock 1.0 plan 3.0 -1.0 score 0.9943
+
+CELL 4 60 50
+ miss {'m': 6, 'r': 4, 'mode': 'drops', 'v': 1.08, 'w': 0.0651, 'hit': False, 'pressed': True, 't_press': 5.718, 'p_reg': 0.7394, 'oracle': True, 'tau_hat_ms': 78.58793033032416}
+  m/r 6 1 tau_ms 49.12 fb_mid_ms 39.07 fb_width_ms 55.62 consistent 1.0 relock 0.0 plan 3.0 -1.0 score 0.9948
+  m/r 6 2 tau_ms 48.74 fb_mid_ms 40.99 fb_width_ms 40.33 consistent 1.0 relock 0.0 plan 1.0 15.0 score 0.9973
+  m/r 6 3 tau_ms 36.18 fb_mid_ms 35.83 fb_width_ms 61.13 consistent 0.0 relock 1.0 plan 3.0 -1.0 score 0.9946
+  m/r 6 4 tau_ms 78.59 fb_mid_ms 76.76 fb_width_ms 50.33 consistent 0.0 relock 1.0 plan 3.0 -1.0 score 0.8395
+
+CELL 4 60 65
+ miss {'m': 6, 'r': 4, 'mode': 'drops', 'v': 1.937, 'w': 0.077, 'hit': False, 'pressed': True, 't_press': 4.2979, 'p_reg': 0.4272, 'oracle': True, 'tau_hat_ms': 80.17492274037595}
+  m/r 6 1 tau_ms 57.99 fb_mid_ms 58.69 fb_width_ms 45.96 consistent 0.0 relock 1.0 plan 1.0 15.0 score 0.9899
+  m/r 6 2 tau_ms 62.78 fb_mid_ms 61.33 fb_width_ms 47.52 consistent 1.0 relock 0.0 plan 3.0 -1.0 score 0.9855
+  m/r 6 3 tau_ms 67.76 fb_mid_ms 71.31 fb_width_ms 32.56 consistent 1.0 relock 0.0 plan 1.0 15.0 score 0.9448
+  m/r 6 4 tau_ms 80.17 fb_mid_ms 81.23 fb_width_ms 31.68 consistent 0.0 relock 1.0 plan 1.0 19.0 score 0.9591
+
+CELL 4 120 65
+ miss {'m': 6, 'r': 2, 'mode': 'drops', 'v': 1.327, 'w': 0.0974, 'hit': False, 'pressed': True, 't_press': 1.3227, 'p_reg': 0.1709, 'oracle': True, 'tau_hat_ms': 65.90979751332667}
+  m/r 6 0 tau_ms 66.18 fb_mid_ms 58.57 fb_width_ms 29.89 consistent 1.0 relock 0.0 plan 1.0 31.0 score 0.9915
+  m/r 6 1 tau_ms 65.91 fb_mid_ms 58.05 fb_width_ms 33.49 consistent 1.0 relock 0.0 plan 2.0 16.0 score 0.9973
+  m/r 6 2 tau_ms 65.91 fb_mid_ms None fb_width_ms None consistent 1.0 relock 0.0 plan 1.0 28.0 score 0.9851
+
+CELL 4 144 27.5
+ miss {'m': 2, 'r': 4, 'mode': 'drops', 'v': 1.347, 'w': 0.0779, 'hit': False, 'pressed': True, 't_press': 4.2141, 'p_reg': 0.2693, 'oracle': True, 'tau_hat_ms': 47.21071176565251}
+  m/r 2 1 tau_ms 26.76 fb_mid_ms 25.71 fb_width_ms 35.73 consistent 0.0 relock 1.0 plan 1.0 32.0 score 0.9919
+  m/r 2 2 tau_ms 15.14 fb_mid_ms 11.25 fb_width_ms 46.33 consistent 0.0 relock 1.0 plan 1.0 10.0 score 0.9939
+  m/r 2 3 tau_ms 13.87 fb_mid_ms 14.63 fb_width_ms 45.78 consistent 1.0 relock 0.0 plan 1.0 2.0 score 0.9701
+  m/r 2 4 tau_ms 47.21 fb_mid_ms 47.4 fb_width_ms 30.48 consistent 0.0 relock 1.0 plan 1.0 7.0 score 0.9311
+
+CELL 4 240 40
+ miss {'m': 2, 'r': 4, 'mode': 'drops', 'v': 1.461, 'w': 0.0587, 'hit': False, 'pressed': True, 't_press': 7.0852, 'p_reg': 0.6727, 'oracle': True, 'tau_hat_ms': 38.23336223556391}
+  m/r 2 1 tau_ms 38.41 fb_mid_ms 46.56 fb_width_ms 28.49 consistent 1.0 relock 0.0 plan 1.0 30.0 score 0.9937
+  m/r 2 2 tau_ms 38.67 fb_mid_ms 46.94 fb_width_ms 28.36 consistent 1.0 relock 0.0 plan 1.0 30.0 score 0.9924
+  m/r 2 3 tau_ms 62.68 fb_mid_ms 63.87 fb_width_ms 30.78 consistent 0.0 relock 1.0 plan 1.0 24.0 score 0.9862
+  m/r 2 4 tau_ms 38.23 fb_mid_ms 37.88 fb_width_ms 31.84 consistent 0.0 relock 1.0 plan 1.0 51.0 score 0.6486

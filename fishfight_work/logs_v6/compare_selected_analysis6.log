@@ -1,0 +1,12 @@
+
+INDEX 109 00109__G2__spot_ui.jpg.raw box (41, 66, 14, 297) 
+PY {'found': True, 'bar_x0': 43.0, 'bar_x1': 64.0, 'bar_y0': 14.0, 'bar_y1': 297.0, 'needle_y': 239.81601553248868, 'zone_top': 119.97212219238281, 'zone_bot': 182.68472290039062, 'needle_pos': 0.7979364506448363, 'zone_lo': 0.37445980310440063, 'zone_hi': 0.5995926856994629, 'conf': 1.0, 'score': 5.6, 'needle_at_end': False, 'f_outline': (1.0, 1.0, 0.9894366264343262), 'f_red': 1.0, 'yellow': 0.323943661971831, 'photocal': {'dh': 0, 'dh_raw': -0.33851873874664307, 'gamma': 1.3833385705947876, 'beta': -40.326194763183594, 'kR': 1.2546511888504028, 'kB': 1.034620761871338, 'alpha': 219.72898864746094}} 
+C ok=1 fail_line=0 found=1 x0=43 x1=64 y0=14 y1=297 needle_y=239.816 zone_top=119.977 zone_bot=182.314 needle_pos=0.797936 zone_lo=0.374478 zone_hi=0.598283 conf=1 score=5.6 
+
+INDEX 137 00137__G2__itemlevel_slap.png.raw box (86, 122, 134, 567) 
+PY {'found': True, 'bar_x0': 87.0, 'bar_x1': 121.0, 'bar_y0': 134.0, 'bar_y1': 567.0, 'needle_y': 391.1204040929835, 'zone_top': 372.952880859375, 'zone_bot': 391.0, 'needle_pos': 0.5938115567967287, 'zone_lo': 0.5518542528152466, 'zone_hi': 0.5958429561200924, 'conf': 1.0, 'score': 5.6, 'needle_at_end': False, 'f_outline': (1.0, 1.0, 0.9988479018211365), 'f_red': 1.0, 'yellow': 0.5276497695852534, 'photocal': {'dh': 0, 'dh_raw': -0.1340528130531311, 'gamma': 0.9998787045478821, 'beta': 51.12294006347656, 'kR': 0.6980857253074646, 'kB': 0.7771213054656982, 'alpha': 137.68380737304688}} 
+C ok=1 fail_line=0 found=1 x0=87 x1=121 y0=134 y1=567 needle_y=391.12 zone_top=372.953 zone_bot=391 needle_pos=0.593811 zone_lo=0.551854 zone_hi=0.595843 conf=1 score=5.6 
+
+INDEX 145 00145__G2__yt_EbJdNBxwwec.jpg.raw box (1128, 1170, 139, 638) 
+PY {'found': True, 'bar_x0': 1129.0, 'bar_x1': 1169.0, 'bar_y0': 138.0, 'bar_y1': 638.0, 'needle_y': 299.8825777761121, 'zone_top': 262.34173583984375, 'zone_bot': 434.7257995605469, 'needle_pos': 0.3237651555522242, 'zone_lo': 0.24868346750736237, 'zone_hi': 0.5954515933990479, 'conf': 1.0, 'score': 5.6, 'needle_at_end': False, 'f_outline': (1.0, 1.0, 0.9860279560089111), 'f_red': 1.0, 'yellow': 0.18163672654690619, 'photocal': {'dh': -1, 'dh_raw': -0.7942058444023132, 'gamma': 0.9605878591537476, 'beta': 55.91217041015625, 'kR': 1.004346489906311, 'kB': 0.9802365899085999, 'alpha': 268.2147521972656}} 
+C ok=1 fail_line=0 found=1 x0=1129 x1=1169 y0=138 y1=638 needle_y=299.883 zone_top=262.34 zone_bot=434.271 needle_pos=0.323765 zone_lo=0.248681 zone_hi=0.594542 conf=1 score=5.6 

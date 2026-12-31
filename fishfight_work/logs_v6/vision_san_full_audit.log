@@ -1,0 +1,81 @@
+00000__ORIG__deltias_slapping.jpg.raw VERT box=1517,1565,264,873 needle=0.523813009 zlo=0.469605982 zhi=0.525451541 top=264 bot=873 L=609 cols=1517,1565 gain=1.00/1.00 find_ms=582.285 meas_ms=582.285 full_x0=1517 full_x1=1565 full_y0=264 full_y1=873 full_needle_y=583.002136 full_zone_top=549.990051 full_zone_bot=583 full_conf=1 full_score=5.5999999
+00001__ORIG__fandom_FishFightBar.png.raw VERT box=10,58,18,566 needle=0.68771261 zlo=0.512328684 zhi=0.649622321 top=18 bot=566 L=548 cols=10,58 gain=1.00/1.00 find_ms=40.073 meas_ms=40.073 full_x0=10 full_x1=58 full_y0=18 full_y1=566 full_needle_y=394.866516 full_zone_top=298.756104 full_zone_bot=372.993042 full_conf=1 full_score=5.5999999
+00002__ORIG__gamersberg_bar.webp.raw VERT box=4,17,5,177 needle=0.688662171 zlo=0.513614237 zhi=0.654275656 top=5 bot=177 L=172 cols=4,17 gain=1.00/1.00 find_ms=12.539 meas_ms=12.539 full_x0=4 full_x1=17 full_y0=5 full_y1=177 full_needle_y=123.449898 full_zone_top=93.3416443 full_zone_bot=116.535416 full_conf=1 full_score=5.5999999
+00003__ORIG__itemlevel_slap.png.raw VERT box=1053,1087,134,568 needle=0.591896713 zlo=0.548939705 zhi=0.593317986 top=134 bot=568 L=434 cols=1053,1087 gain=1.00/1.00 find_ms=239.108 meas_ms=239.108 full_x0=1053 full_x1=1087 full_y0=134 full_y1=568 full_needle_y=390.883179 full_zone_top=372.239838 full_zone_bot=390.5 full_conf=1 full_score=5.5999999
+00004__ORIG__spot_ui.jpg.raw VERT box=948,978,179,549 needle=0.796705365 zlo=0.378697902 zhi=0.581566036 top=179 bot=549 L=370 cols=948,978 gain=1.00/1.00 find_ms=214.054 meas_ms=214.054 full_x0=948 full_x1=978 full_y0=179 full_y1=549 full_needle_y=473.780975 full_zone_top=319.118225 full_zone_bot=393.179443 full_conf=1 full_score=5.5999999
+00005__ORIG__yt_1sVTcXHxxqU.jpg.raw VERT box=1124,1170,155,697 needle=0.435129315 zlo=0.391763955 zhi=0.673250437 top=155 bot=697 L=542 cols=1124,1170 gain=1.00/1.00 find_ms=281.923 meas_ms=281.923 full_x0=1124 full_x1=1170 full_y0=155 full_y1=697 full_needle_y=390.840088 full_zone_top=367.33606 full_zone_bot=518.901733 full_conf=1 full_score=5.5999999
+00006__ORIG__yt_EbJdNBxwwec.jpg.raw VERT box=1058,1095,130,599 needle=0.322224498 zlo=0.2492138 zhi=0.592322469 top=130 bot=599 L=469 cols=1058,1095 gain=1.00/1.00 find_ms=262.411 meas_ms=262.411 full_x0=1058 full_x1=1095 full_y0=130 full_y1=599 full_needle_y=281.123291 full_zone_top=246.881271 full_zone_bot=406.799225 full_conf=1 full_score=5.5999999
+00007__ORIG__yt_VfvcXpnss4k.jpg.raw VERT box=1157,1209,73,663 needle=0.54312557 zlo=0.50470978 zhi=0.583787441 top=73 bot=663 L=590 cols=1157,1209 gain=1.00/1.00 find_ms=300.809 meas_ms=300.809 full_x0=1157 full_x1=1209 full_y0=73 full_y1=663 full_needle_y=393.444092 full_zone_top=370.778778 full_zone_bot=416.434601 full_conf=1 full_score=5.5999999
+00008__NEG__deltias_header.png.raw NOTFOUND find_ms=647.033
+00009__NEG__fandom_FishFightArena.png.raw NOTFOUND find_ms=82.489
+00010__NEG__gamersberg_fishfights.webp.raw NOTFOUND find_ms=74.553
+00011__NEG__is_-fish-fight-s-5.webp.raw NOTFOUND find_ms=118.846
+00012__NEG__is_p-minigame-met-4.jpg.raw NOTFOUND find_ms=190.582
+00013__NEG__is_r-fish-fight-s-1.jpg.raw NOTFOUND find_ms=316.174
+00014__NEG__is_r-fish-fight-s-4.png.raw NOTFOUND find_ms=189.710
+00015__NEG__itemlevel_cover.png.raw NOTFOUND find_ms=132.343
+00016__NEG__itemlevel_rework.png.raw NOTFOUND find_ms=177.808
+00017__NEG__spot_arena.jpg.raw NOTFOUND find_ms=149.137
+00018__NEG__spot_minigame.jpg.raw NOTFOUND find_ms=176.455
+00019__NEG__yt_-gDyGRw0Rqk.jpg.raw NOTFOUND find_ms=295.829
+00020__NEG__yt_294HssSPVgg.jpg.raw NOTFOUND find_ms=403.798
+00021__NEG__yt_3pbsIbl2MWc.jpg.raw NOTFOUND find_ms=325.120
+00022__NEG__yt_42Jg97jYW1I.jpg.raw NOTFOUND find_ms=223.323
+00023__NEG__yt_4_jYsVqmFzI.jpg.raw NOTFOUND find_ms=517.353
+00024__NEG__yt_50Ynkwi74Dw.jpg.raw NOTFOUND find_ms=290.748
+00025__NEG__yt_8WVPvPnwPUo.jpg.raw NOTFOUND find_ms=419.449
+00026__NEG__yt_8zzC6y3saUw.jpg.raw NOTFOUND find_ms=270.508
+00027__NEG__yt_B040kFcftLQ.jpg.raw NOTFOUND find_ms=535.745
+00028__NEG__yt_BYE4qTNUpxI.jpg.raw NOTFOUND find_ms=185.133
+00029__NEG__yt_BsyPlVQ_=================================================================
+==4409==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x7f91ce4497fe at pc 0x5607d9dfb383 bp 0x7fffd8af0e70 sp 0x7fffd8af0e68
+READ of size 1 at 0x7f91ce4497fe thread T0
+    #0 0x5607d9dfb382 in v6pix fishfight_work/v6/src/vision_v6.c:89
+    #1 0x5607d9dfb382 in v6_dark_flanks fishfight_work/v6/src/vision_v6.c:209
+    #2 0x5607d9dfb382 in v6_detect_full fishfight_work/v6/src/vision_v6.c:432
+    #3 0x5607d9dfb382 in v6_detect fishfight_work/v6/src/vision_v6.c:441
+    #4 0x5607d9dfd0f8 in main fishfight_work/v6/src/vision_v6_test.c:11
+    #5 0x7f91d6245249  (/lib/x86_64-linux-gnu/libc.so.6+0x27249)
+    #6 0x7f91d6245304 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x27304)
+    #7 0x5607d9dd93f0 in _start (/tmp/vision_v6_test_san+0x333f0)
+
+0x7f91ce4497fe is located 2 bytes to the left of 3686400-byte region [0x7f91ce449800,0x7f91ce7cd800)
+allocated by thread T0 here:
+    #0 0x7f91d6cb89cf in __interceptor_malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:69
+    #1 0x5607d9ddab01 in v6_xmalloc fishfight_work/v6/src/vision_v6.c:259
+    #2 0x5607d9dfcf55 in main fishfight_work/v6/src/vision_v6_test.c:9
+    #3 0x7f91d6245249  (/lib/x86_64-linux-gnu/libc.so.6+0x27249)
+
+SUMMARY: AddressSanitizer: heap-buffer-overflow fishfight_work/v6/src/vision_v6.c:89 in v6pix
+Shadow bytes around the buggy address:
+  0x0ff2b9c812a0: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x0ff2b9c812b0: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x0ff2b9c812c0: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x0ff2b9c812d0: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x0ff2b9c812e0: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+=>0x0ff2b9c812f0: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa[fa]
+  0x0ff2b9c81300: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0ff2b9c81310: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0ff2b9c81320: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0ff2b9c81330: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0ff2b9c81340: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+==4409==ABORTING

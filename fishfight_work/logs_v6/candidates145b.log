@@ -1,0 +1,10 @@
+components=1
+strips=189
+RAW box=1084,1118,273,454 area=6180
+RAW box=1108,1118,626,664 area=321
+RAW box=1119,1124,303,453 area=906
+RAW box=1123,1125,618,645 area=84
+RAW box=1129,1169,139,294 area=6396
+RAW box=1130,1168,306,639 area=13026
+RAW box=1174,1203,337,387 area=1021
+S rank=1 box=1119,1124,303,453 ok=0 fail=353 found=0 score=0 out=0,0,0,0,0

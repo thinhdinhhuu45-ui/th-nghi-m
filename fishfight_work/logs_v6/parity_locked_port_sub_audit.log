@@ -1,0 +1,21 @@
+seed=1 R=30 tau=5: reference 10/10 update-parity=1.000000 exact-rounds=10/10
+seed=1 R=30 tau=27.5: reference 10/10 update-parity=1.000000 exact-rounds=10/10
+seed=1 R=30 tau=50: reference 10/10 update-parity=1.000000 exact-rounds=10/10
+seed=1 R=30 tau=80: reference 10/10 update-parity=1.000000 exact-rounds=10/10
+seed=1 R=60 tau=5: reference 10/10 update-parity=1.000000 exact-rounds=10/10
+seed=1 R=60 tau=27.5: reference 10/10 update-parity=1.000000 exact-rounds=10/10
+seed=1 R=60 tau=50: reference 10/10 update-parity=1.000000 exact-rounds=10/10
+seed=1 R=60 tau=80: reference 10/10 update-parity=1.000000 exact-rounds=10/10
+seed=1 R=120 tau=5: reference 10/10 update-parity=1.000000 exact-rounds=10/10
+seed=1 R=120 tau=27.5: reference 10/10 update-parity=1.000000 exact-rounds=10/10
+seed=1 R=120 tau=50: reference 10/10 update-parity=1.000000 exact-rounds=10/10
+seed=1 R=120 tau=80: reference 10/10 update-parity=1.000000 exact-rounds=10/10
+seed=1 R=240 tau=5: reference 10/10 update-parity=1.000000 exact-rounds=10/10
+seed=1 R=240 tau=27.5: reference 10/10 update-parity=1.000000 exact-rounds=10/10
+seed=1 R=240 tau=50: reference 10/10 update-parity=1.000000 exact-rounds=10/10
+seed=1 R=240 tau=80: reference 10/10 update-parity=1.000000 exact-rounds=10/10
+seed=1 R=500 tau=5: reference 10/10 update-parity=1.000000 exact-rounds=10/10
+seed=1 R=500 tau=27.5: reference 10/10 update-parity=1.000000 exact-rounds=10/10
+seed=1 R=500 tau=50: reference 10/10 update-parity=1.000000 exact-rounds=10/10
+seed=1 R=500 tau=80: reference 10/10 update-parity=1.000000 exact-rounds=10/10
+{"summary": {"cells": 20, "rounds": 200, "reference_hits": 200, "reference_no_press": 0, "update_total": 34092, "update_same": 34092, "rounds_compared": 200, "exact_decision_rounds": 200, "wall_seconds": 22.657444715499878, "update_parity": 1.0, "exact_decision_round_rate": 1.0}, "bench_unchanged": true}

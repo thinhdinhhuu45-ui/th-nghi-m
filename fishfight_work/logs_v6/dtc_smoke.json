@@ -1,0 +1,68 @@
+{
+  "scope": "NEW paired two-policy diagnostic; not the frozen benchmark or holdout",
+  "label": "dtc_smoke",
+  "binary_a": "/home/user/th-nghi-m/fishfight_work/v6/build/fftest_experiment_m6_012_010",
+  "binary_b": "/home/user/th-nghi-m/fishfight_work/v6/build/fftest_m6base_dtc",
+  "sha256_a": "192b3319b76714003dd061520ecb361215a5ea29028f23582658933f9d8fa638",
+  "sha256_b": "e71683dd1bc35ed5afb9eddc2b5820363dfae51364829f1879b1e615d6a2b9eb",
+  "grid": "g4",
+  "seeds": [
+    1
+  ],
+  "seed": 20261229,
+  "matches": 2,
+  "cells": [
+    {
+      "seed": 1,
+      "cell_seed": 1,
+      "R": 60,
+      "tau": 15,
+      "a": {
+        "rounds": 10,
+        "hits": 10,
+        "no_press": 0,
+        "oracle": 10,
+        "presses": 10
+      },
+      "b": {
+        "rounds": 10,
+        "hits": 10,
+        "no_press": 0,
+        "oracle": 10,
+        "presses": 10
+      }
+    }
+  ],
+  "bench_lock_before": [
+    true,
+    "350d30c5435b3c5f81b1735af8cccba8196a68ba7dbfbe14598ffaa7796a59e3"
+  ],
+  "totals": {
+    "a": {
+      "rounds": 10,
+      "hits": 10,
+      "no_press": 0,
+      "oracle": 10,
+      "presses": 10
+    },
+    "b": {
+      "rounds": 10,
+      "hits": 10,
+      "no_press": 0,
+      "oracle": 10,
+      "presses": 10
+    }
+  },
+  "paired": {
+    "a_only": 0,
+    "b_only": 0,
+    "both": 10,
+    "neither": 0
+  },
+  "wall_seconds": 0.0395352840423584,
+  "bench_lock_after": [
+    true,
+    "350d30c5435b3c5f81b1735af8cccba8196a68ba7dbfbe14598ffaa7796a59e3"
+  ],
+  "bench_unchanged": true
+}

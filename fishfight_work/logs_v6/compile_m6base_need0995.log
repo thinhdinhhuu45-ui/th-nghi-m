@@ -1,0 +1,7 @@
+fishfight_work/v6/src/agent_experiment.c: In function 'agent_start_round':
+fishfight_work/v6/src/agent_experiment.c:872:32: warning: unused variable 'saved_dt' [-Wunused-variable]
+  872 |     int saved_have_dt=0;double saved_dt=0.0;
+      |                                ^~~~~~~~
+fishfight_work/v6/src/agent_experiment.c:872:9: warning: unused variable 'saved_have_dt' [-Wunused-variable]
+  872 |     int saved_have_dt=0;double saved_dt=0.0;
+      |         ^~~~~~~~~~~~~

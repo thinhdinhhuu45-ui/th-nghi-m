@@ -1,0 +1,64 @@
+{
+  "label": "native_g3b",
+  "backend": "native-c-via-ipc",
+  "binary": "/home/user/th-nghi-m/fishfight_work/v6/build/fftest_experiment_m2",
+  "binary_sha256": "fba099f064b5dbc97621da822811ed457e15a8265bc1665318811176681f49f1",
+  "native_match_protocol": true,
+  "trials": 200,
+  "seed": 1,
+  "bench_lock_before": [
+    true,
+    "350d30c5435b3c5f81b1735af8cccba8196a68ba7dbfbe14598ffaa7796a59e3"
+  ],
+  "convergence": {
+    "seed": 1,
+    "n_trials": 200,
+    "hit_after_shift": [
+      0.805,
+      0.91,
+      0.945,
+      0.96,
+      0.965,
+      0.98,
+      0.995,
+      0.98,
+      0.99,
+      0.995,
+      0.995,
+      0.995,
+      0.995,
+      0.995,
+      0.995
+    ],
+    "tau_err_ms_median": [
+      23.88,
+      17.89,
+      13.91,
+      5.54,
+      3.86,
+      3.1,
+      2.55,
+      2.35,
+      2.11,
+      2.06,
+      2.01,
+      2.2,
+      1.98,
+      2.14,
+      2.07
+    ],
+    "recovery_rounds_p98": 11.02000000000001,
+    "recovery_rounds_mean": 1.405,
+    "rounds_to_98pct": 5
+  },
+  "gate": {
+    "rounds_to_98pct": 5,
+    "pass": true
+  },
+  "bench_lock_after": [
+    true,
+    "350d30c5435b3c5f81b1735af8cccba8196a68ba7dbfbe14598ffaa7796a59e3"
+  ],
+  "bench_unchanged": true,
+  "wall_seconds": 326.5906810760498
+}

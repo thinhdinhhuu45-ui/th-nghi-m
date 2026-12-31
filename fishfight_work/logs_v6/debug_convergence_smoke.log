@@ -1,0 +1,6 @@
+{"summary": {"seed": 1, "n_trials": 5, "hit_after_shift": [0.8, 1.0, 1.0, 1.0, 1.0, 0.8, 0.8, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0], "tau_err_ms_median": [26.88, 25.4, 20.24, 18.1, 17.81, 17.77, 14.88, 13.03, 12.27, 10.5, 9.46, 8.91, 8.4, 7.99, 6.08], "recovery_rounds_p98": 6.52, "recovery_rounds_mean": 1.6, "rounds_to_98pct": 7}, "bench_unchanged": true}
+worst 2 R 330 tau 5.0 delta 37.866 recovery 7 hits [True, True, True, True, True, False, False, True, True, True, True, True, True, True, True]
+worst 4 R 60 tau 42.5 delta -20.612 recovery 1 hits [False, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
+worst 0 R 75 tau 72.5 delta -36.949 recovery 0 hits [True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
+worst 1 R 330 tau 57.5 delta -29.445 recovery 0 hits [True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
+worst 3 R 30 tau 57.5 delta -25.327 recovery 0 hits [True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]

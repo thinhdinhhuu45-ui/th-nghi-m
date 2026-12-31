@@ -1,0 +1,106 @@
+In file included from fishfight_work/v6/src/vision_v6.c:10,
+                 from fishfight_work/v6/src/vision_v6_test.c:1:
+fishfight_work/v6/src/photocal_v6.c: In function 'pc_percentile':
+fishfight_work/v6/src/photocal_v6.c:29:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   29 |     if (i >= n) i = n - 1; if (j >= n) j = n - 1;
+      |     ^~
+fishfight_work/v6/src/photocal_v6.c:29:28: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   29 |     if (i >= n) i = n - 1; if (j >= n) j = n - 1;
+      |                            ^~
+fishfight_work/v6/src/photocal_v6.c: In function 'pc_resample':
+fishfight_work/v6/src/photocal_v6.c:131:9: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  131 |         if (k < 0) k = 0; if (k >= nt) k = nt - 1; idx[i] = k;
+      |         ^~
+fishfight_work/v6/src/photocal_v6.c:131:27: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  131 |         if (k < 0) k = 0; if (k >= nt) k = nt - 1; idx[i] = k;
+      |                           ^~
+fishfight_work/v6/src/photocal_v6.c: In function 'pc_invert':
+fishfight_work/v6/src/photocal_v6.c:255:9: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  255 |         if(c==1&&hi[k])u=249.0;if(c==2&&hi[k])u=255.0;if(c==0&&lo[k])u=fmin(10.0,u);
+      |         ^~
+fishfight_work/v6/src/photocal_v6.c:255:32: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  255 |         if(c==1&&hi[k])u=249.0;if(c==2&&hi[k])u=255.0;if(c==0&&lo[k])u=fmin(10.0,u);
+      |                                ^~
+fishfight_work/v6/src/vision_v6.c: In function 'v6_pct':
+fishfight_work/v6/src/vision_v6.c:27:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   27 |     if(n<=0)return 0;float *a=(float *)malloc((size_t)n*sizeof(float));if(!a)return 0;
+      |     ^~
+fishfight_work/v6/src/vision_v6.c:27:22: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   27 |     if(n<=0)return 0;float *a=(float *)malloc((size_t)n*sizeof(float));if(!a)return 0;
+      |                      ^~~~~
+fishfight_work/v6/src/vision_v6.c: In function 'v6_range_pct':
+fishfight_work/v6/src/vision_v6.c:34:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   34 |     if(a>b)return -INFINITY;float *tmp=(float *)malloc((size_t)(b-a+1)*sizeof(float));if(!tmp)return -INFINITY;
+      |     ^~
+fishfight_work/v6/src/vision_v6.c:34:29: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   34 |     if(a>b)return -INFINITY;float *tmp=(float *)malloc((size_t)(b-a+1)*sizeof(float));if(!tmp)return -INFINITY;
+      |                             ^~~~~
+fishfight_work/v6/src/vision_v6.c:35:5: warning: this 'for' clause does not guard... [-Wmisleading-indentation]
+   35 |     for(int i=a;i<=b;i++)tmp[i-a]=v[i];float out=v6_pct(tmp,b-a+1,q);free(tmp);return out;
+      |     ^~~
+fishfight_work/v6/src/vision_v6.c:35:40: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'for'
+   35 |     for(int i=a;i<=b;i++)tmp[i-a]=v[i];float out=v6_pct(tmp,b-a+1,q);free(tmp);return out;
+      |                                        ^~~~~
+fishfight_work/v6/src/vision_v6.c: In function 'v6_components':
+fishfight_work/v6/src/vision_v6.c:127:9: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  127 |         if(used[i])continue;V6Box box=comps[i];used[i]=1;int changed=1;
+      |         ^~
+fishfight_work/v6/src/vision_v6.c:127:29: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  127 |         if(used[i])continue;V6Box box=comps[i];used[i]=1;int changed=1;
+      |                             ^~~~~
+fishfight_work/v6/src/vision_v6.c:130:13: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  130 |             if(ox<0.7f*wmin)continue;int gap=fmax(box.y0,d.y0)-fmin(box.y1,d.y1)-1;int tot_h=(box.y1-box.y0+1)+(d.y1-d.y0+1);
+      |             ^~
+fishfight_work/v6/src/vision_v6.c:130:38: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  130 |             if(ox<0.7f*wmin)continue;int gap=fmax(box.y0,d.y0)-fmin(box.y1,d.y1)-1;int tot_h=(box.y1-box.y0+1)+(d.y1-d.y0+1);
+      |                                      ^~~
+fishfight_work/v6/src/vision_v6.c: In function 'v6_strips':
+fishfight_work/v6/src/vision_v6.c:151:13: warning: this 'while' clause does not guard... [-Wmisleading-indentation]
+  151 |             while(y<h&&!im->mask[y*w+x])y++;if(y>=h)break;int a=y;
+      |             ^~~~~
+fishfight_work/v6/src/vision_v6.c:151:45: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'while'
+  151 |             while(y<h&&!im->mask[y*w+x])y++;if(y>=h)break;int a=y;
+      |                                             ^~
+fishfight_work/v6/src/vision_v6.c:152:13: warning: this 'while' clause does not guard... [-Wmisleading-indentation]
+  152 |             while(y<h&&im->mask[y*w+x])y++;int e=y,l=e-a;if(l<min_h)continue;
+      |             ^~~~~
+fishfight_work/v6/src/vision_v6.c:152:44: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'while'
+  152 |             while(y<h&&im->mask[y*w+x])y++;int e=y,l=e-a;if(l<min_h)continue;
+      |                                            ^~~
+fishfight_work/v6/src/vision_v6.c:154:56: warning: using floating-point absolute value function 'fabs' when argument is of integer type 'int' [-Wabsolute-value]
+  154 |             for(int i=0;i<na;i++)if(x-active[i].x1<=2&&fabs(a-active[i].sref)<=tol&&fabs(e-active[i].eref)<=tol){hit=i;break;}
+      |                                                        ^~~~
+fishfight_work/v6/src/vision_v6.c:154:85: warning: using floating-point absolute value function 'fabs' when argument is of integer type 'int' [-Wabsolute-value]
+  154 |             for(int i=0;i<na;i++)if(x-active[i].x1<=2&&fabs(a-active[i].sref)<=tol&&fabs(e-active[i].eref)<=tol){hit=i;break;}
+      |                                                                                     ^~~~
+fishfight_work/v6/src/vision_v6.c:164:5: warning: this 'for' clause does not guard... [-Wmisleading-indentation]
+  164 |     for(int i=0;i<na;i++)v6_strip_add(&done,&ns,&cs,active[i]);free(active);
+      |     ^~~
+fishfight_work/v6/src/vision_v6.c:164:64: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'for'
+  164 |     for(int i=0;i<na;i++)v6_strip_add(&done,&ns,&cs,active[i]);free(active);
+      |                                                                ^~~~
+fishfight_work/v6/src/vision_v6.c:192:9: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  192 |         if(used[i])continue;V6Box box=merged[i];used[i]=1;int changed=1;
+      |         ^~
+fishfight_work/v6/src/vision_v6.c:192:29: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  192 |         if(used[i])continue;V6Box box=merged[i];used[i]=1;int changed=1;
+      |                             ^~~~~
+fishfight_work/v6/src/vision_v6.c:195:13: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  195 |             if(ox<0.7f*wmin)continue;int gap=fmax(box.y0,d.y0)-fmin(box.y1,d.y1)-1;int tot_h=(box.y1-box.y0+1)+(d.y1-d.y0+1);
+      |             ^~
+fishfight_work/v6/src/vision_v6.c:195:38: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  195 |             if(ox<0.7f*wmin)continue;int gap=fmax(box.y0,d.y0)-fmin(box.y1,d.y1)-1;int tot_h=(box.y1-box.y0+1)+(d.y1-d.y0+1);
+      |                                      ^~~
+fishfight_work/v6/src/vision_v6.c: In function 'v6_analyse':
+fishfight_work/v6/src/vision_v6.c:297:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  297 |     if(bestA<0)V6_FAIL();int cx0=xa+bestA,cx1=xa+bestB,w=cx1-cx0+1;if(w<4)V6_FAIL();
+      |     ^~
+fishfight_work/v6/src/vision_v6.c:297:26: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  297 |     if(bestA<0)V6_FAIL();int cx0=xa+bestA,cx1=xa+bestB,w=cx1-cx0+1;if(w<4)V6_FAIL();
+      |                          ^~~
+fishfight_work/v6/src/vision_v6.c:301:5: warning: this 'for' clause does not guard... [-Wmisleading-indentation]
+  301 |     for(int y=fmax(0,y0-5);y<=fmin(H-1,y1+5);y++)for(int x=fmax(0,x0-5);x<=fmin(W-1,x1+5);x++)nbv[nbn++]=v6_max3(v6pix(im,x,y,0),v6pix(im,x,y,1),v6pix(im,x,y,2));float blk=v6_pct(nbv,nbn,2);free(nbv);blk=fminf(blk,0.5f*vin0);
+      |     ^~~
+fishfight_work/v6/src/vision_v6.c:301:163: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'for'
+  301 |     for(int y=fmax(0,y0-5);y<=fmin(H-1,y1+5);y++)for(int x=fmax(0,x0-5);x<=fmin(W-1,x1+5);x++)nbv[nbn++]=v6_max3(v6pix(im,x,y,0),v6pix(im,x,y,1),v6pix(im,x,y,2));float blk=v6_pct(nbv,nbn,2);free(nbv);blk=fminf(blk,0.5f*vin0);
+      |                                                                                                                                                                   ^~~~~

@@ -1,0 +1,7 @@
+post0 n 183 z med 3.31 z p90 5.04 z p99 6.48 abs_res_med_ms 29.04 z>3 0.601 z>4 0.317
+post1 n 185 z med 3.08 z p90 5.03 z p99 8.89 abs_res_med_ms 26.46 z>3 0.519 z>4 0.276
+post2 n 189 z med 3.22 z p90 5.33 z p99 8.14 abs_res_med_ms 25.2 z>3 0.55 z>4 0.333
+post3 n 190 z med 3.49 z p90 6.21 z p99 9.18 abs_res_med_ms 24.8 z>3 0.574 z>4 0.405
+post4 n 194 z med 3.32 z p90 6.01 z p99 9.28 abs_res_med_ms 24.7 z>3 0.546 z>4 0.381
+post5 n 2552 z med 1.63 z p90 4.32 z p99 7.18 abs_res_med_ms 11.16 z>3 0.228 z>4 0.127
+pre n 3426 z med 0.72 z p90 1.7 z p99 3.56 abs_res_med_ms 8.13 z>3 0.026 z>4 0.006

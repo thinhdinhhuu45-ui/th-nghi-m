@@ -1,0 +1,19 @@
+fishfight_work/v6/src/fishfight_v6.c:93:5: warning: label followed by a declaration is a C23 extension [-Wc23-extensions]
+   93 |     HMODULE d=LoadLibraryA("dwmapi.dll");if(d){pDwmFlush=(PDwmFlush)GetProcAddress(d,"DwmFlush");pDwmGCTI=(PDwmGCTI)GetProcAddress(d,"DwmGetCompositionTimingInfo");}
+      |     ^
+1 warning generated.
+fishfight_work/v6/src/vision_v6.c:154:56: warning: using floating point absolute value function 'fabs' when argument is of integer type [-Wabsolute-value]
+  154 |             for(int i=0;i<na;i++)if(x-active[i].x1<=2&&fabs(a-active[i].sref)<=tol&&fabs(e-active[i].eref)<=tol){hit=i;break;}
+      |                                                        ^
+fishfight_work/v6/src/vision_v6.c:154:56: note: use function 'abs' instead
+  154 |             for(int i=0;i<na;i++)if(x-active[i].x1<=2&&fabs(a-active[i].sref)<=tol&&fabs(e-active[i].eref)<=tol){hit=i;break;}
+      |                                                        ^~~~
+      |                                                        abs
+fishfight_work/v6/src/vision_v6.c:154:85: warning: using floating point absolute value function 'fabs' when argument is of integer type [-Wabsolute-value]
+  154 |             for(int i=0;i<na;i++)if(x-active[i].x1<=2&&fabs(a-active[i].sref)<=tol&&fabs(e-active[i].eref)<=tol){hit=i;break;}
+      |                                                                                     ^
+fishfight_work/v6/src/vision_v6.c:154:85: note: use function 'abs' instead
+  154 |             for(int i=0;i<na;i++)if(x-active[i].x1<=2&&fabs(a-active[i].sref)<=tol&&fabs(e-active[i].eref)<=tol){hit=i;break;}
+      |                                                                                     ^~~~
+      |                                                                                     abs
+2 warnings generated.

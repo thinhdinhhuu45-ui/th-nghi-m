@@ -1,0 +1,5 @@
+Collecting ziglang
+  Downloading ziglang-0.17.1-py3-none-manylinux_2_12_x86_64.manylinux2010_x86_64.musllinux_1_1_x86_64.whl (101.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 101.1/101.1 MB 28.1 MB/s eta 0:00:00
+Installing collected packages: ziglang
+Successfully installed ziglang-0.17.1

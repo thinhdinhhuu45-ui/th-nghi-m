@@ -1,0 +1,1 @@
+{"binary": "fishfight_work/v6/build/fftest_locked_port", "v0": [1.0, 1.5], "totals": {"rounds": 2400, "hits": 2375, "no_press": 0, "oracle": 2400, "presses": 2400}, "wall_seconds": 45.3205451965332, "bench_unchanged": true}

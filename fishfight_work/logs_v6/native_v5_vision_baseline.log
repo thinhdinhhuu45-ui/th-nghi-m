@@ -1,0 +1,181 @@
+00000__ORIG__deltias_slapping.jpg.raw VERT box=1516,1567,264,923 needle=0.5238 zlo=0.4702 zhi=-1.0000 top=264 bot=873 L=609 cols=12,62 gain=1.00/1.00 find_ms=2.6 meas_ms=0.97
+00001__ORIG__fandom_FishFightBar.png.raw VERT box=10,59,18,567 needle=0.6879 zlo=0.5128 zhi=0.6491 top=18 bot=566 L=548 cols=9,59 gain=1.00/1.00 find_ms=0.1 meas_ms=0.21
+00002__ORIG__gamersberg_bar.webp.raw VERT box=4,19,6,177 needle=0.6870 zlo=0.5145 zhi=0.6490 top=6 bot=177 L=171 cols=3,18 gain=1.00/1.00 find_ms=0.0 meas_ms=0.02
+00003__ORIG__itemlevel_slap.png.raw VERT box=1052,1089,136,567 needle=0.5947 zlo=0.5552 zhi=-1.0000 top=134 bot=566 L=432 cols=12,48 gain=1.00/1.00 find_ms=0.7 meas_ms=0.18
+00004__ORIG__spot_ui.jpg.raw VERT box=948,979,180,549 needle=0.7967 zlo=0.3774 zhi=0.5839 top=179 bot=549 L=370 cols=11,43 gain=1.00/1.00 find_ms=0.6 meas_ms=0.16
+00005__ORIG__yt_1sVTcXHxxqU.jpg.raw VERT box=1124,1171,160,697 needle=0.4382 zlo=0.3967 zhi=0.6725 top=152 bot=697 L=545 cols=11,59 gain=1.00/1.00 find_ms=0.9 meas_ms=0.23
+00006__ORIG__yt_EbJdNBxwwec.jpg.raw VERT box=1058,1097,130,599 needle=0.3229 zlo=0.2521 zhi=0.5910 top=130 bot=598 L=468 cols=12,50 gain=1.00/1.00 find_ms=0.9 meas_ms=0.35
+00007__ORIG__yt_VfvcXpnss4k.jpg.raw VERT box=1156,1211,74,663 needle=0.5439 zlo=0.5057 zhi=0.5842 top=72 bot=663 L=591 cols=12,66 gain=1.00/1.00 find_ms=0.8 meas_ms=0.29
+00008__NEG__deltias_header.png.raw NOTFOUND gain=1.00 find_ms=7.7
+00009__NEG__fandom_FishFightArena.png.raw NOTFOUND gain=0.73 find_ms=0.9
+00010__NEG__gamersberg_fishfights.webp.raw NOTFOUND gain=0.75 find_ms=1.0
+00011__NEG__is_-fish-fight-s-5.webp.raw NOTFOUND gain=0.97 find_ms=1.1
+00012__NEG__is_p-minigame-met-4.jpg.raw NOTFOUND gain=1.00 find_ms=1.7
+00013__NEG__is_r-fish-fight-s-1.jpg.raw NOTFOUND gain=1.00 find_ms=5.1
+00014__NEG__is_r-fish-fight-s-4.png.raw NOTFOUND gain=1.00 find_ms=1.8
+00015__NEG__itemlevel_cover.png.raw NOTFOUND gain=1.00 find_ms=1.7
+00016__NEG__itemlevel_rework.png.raw NOTFOUND gain=1.00 find_ms=2.1
+00017__NEG__spot_arena.jpg.raw NOTFOUND gain=0.75 find_ms=1.8
+00018__NEG__spot_minigame.jpg.raw NOTFOUND gain=1.00 find_ms=3.9
+00019__NEG__yt_-gDyGRw0Rqk.jpg.raw NOTFOUND gain=1.00 find_ms=3.5
+00020__NEG__yt_294HssSPVgg.jpg.raw NOTFOUND gain=1.00 find_ms=3.4
+00021__NEG__yt_3pbsIbl2MWc.jpg.raw NOTFOUND gain=1.00 find_ms=2.3
+00022__NEG__yt_42Jg97jYW1I.jpg.raw NOTFOUND gain=1.00 find_ms=2.0
+00023__NEG__yt_4_jYsVqmFzI.jpg.raw NOTFOUND gain=1.00 find_ms=3.1
+00024__NEG__yt_50Ynkwi74Dw.jpg.raw NOTFOUND gain=1.00 find_ms=2.1
+00025__NEG__yt_8WVPvPnwPUo.jpg.raw NOTFOUND gain=1.00 find_ms=2.9
+00026__NEG__yt_8zzC6y3saUw.jpg.raw NOTFOUND gain=1.00 find_ms=2.6
+00027__NEG__yt_B040kFcftLQ.jpg.raw NOTFOUND gain=1.00 find_ms=2.9
+00028__NEG__yt_BYE4qTNUpxI.jpg.raw NOTFOUND gain=1.00 find_ms=1.5
+00029__NEG__yt_BsyPlVQ_7nc.jpg.raw NOTFOUND gain=1.00 find_ms=2.0
+00030__NEG__yt_DfrWkANg_E4.jpg.raw NOTFOUND gain=1.00 find_ms=2.6
+00031__NEG__yt_DsVxvCOoJr0.jpg.raw NOTFOUND gain=1.00 find_ms=2.2
+00032__NEG__yt_E1pNIBOUy9E.jpg.raw NOTFOUND gain=1.00 find_ms=2.2
+00033__NEG__yt_FfovW-stmHA.jpg.raw NOTFOUND gain=1.00 find_ms=4.6
+00034__NEG__yt_G9uQjeN6SVg.jpg.raw NOTFOUND gain=1.00 find_ms=3.4
+00035__NEG__yt_GNibCtQSkMo.jpg.raw NOTFOUND gain=1.00 find_ms=0.5
+00036__NEG__yt_GaJZ7BvIJH8.jpg.raw NOTFOUND gain=1.00 find_ms=3.0
+00037__NEG__yt_GbLsadM7ksg.jpg.raw NOTFOUND gain=1.00 find_ms=3.0
+00038__NEG__yt_HNcgYD3chY0.jpg.raw NOTFOUND gain=1.00 find_ms=2.1
+00039__NEG__yt_HxvjXm2YBZA.jpg.raw NOTFOUND gain=1.00 find_ms=2.2
+00040__NEG__yt_JR7cUIaDSQ4.jpg.raw NOTFOUND gain=1.00 find_ms=2.9
+00041__NEG__yt_KL8XKWy8Fq4.jpg.raw NOTFOUND gain=1.00 find_ms=2.6
+00042__NEG__yt_KnCRhRG4dBU.jpg.raw NOTFOUND gain=1.00 find_ms=2.6
+00043__NEG__yt_LyRfyG2hQao.jpg.raw NOTFOUND gain=1.00 find_ms=1.9
+00044__NEG__yt_MOEEgvUnnUQ.jpg.raw NOTFOUND gain=1.00 find_ms=2.0
+00045__NEG__yt_MZvPAZ4g3AI.jpg.raw NOTFOUND gain=1.00 find_ms=2.1
+00046__NEG__yt_Mx8VJQLlyn0.jpg.raw NOTFOUND gain=1.00 find_ms=1.8
+00047__NEG__yt_OpntMV9hlGY.jpg.raw NOTFOUND gain=1.00 find_ms=3.4
+00048__NEG__yt_P35Ge0VJ4ws.jpg.raw NOTFOUND gain=1.00 find_ms=2.3
+00049__NEG__yt_Q4LqW28Ry-8.jpg.raw NOTFOUND gain=1.00 find_ms=3.0
+00050__NEG__yt_Rs-d-2FITWo.jpg.raw NOTFOUND gain=1.00 find_ms=2.3
+00051__NEG__yt_V-RqfuAr0Y4.jpg.raw NOTFOUND gain=1.00 find_ms=2.3
+00052__NEG__yt_VFgomDk10EU.jpg.raw NOTFOUND gain=1.00 find_ms=2.0
+00053__NEG__yt_VcnqKzZjZ3I.jpg.raw NOTFOUND gain=1.00 find_ms=0.4
+00054__NEG__yt_VzjxV81sanM.jpg.raw NOTFOUND gain=1.00 find_ms=1.7
+00055__NEG__yt_Wg5Dyb-eW7U.jpg.raw NOTFOUND gain=1.00 find_ms=2.5
+00056__NEG__yt_WqfNGCZU2Yk.jpg.raw NOTFOUND gain=1.00 find_ms=0.4
+00057__NEG__yt_XSjERND1MIM.jpg.raw NOTFOUND gain=1.00 find_ms=2.9
+00058__NEG__yt_XfceckQtIrA.jpg.raw NOTFOUND gain=1.00 find_ms=2.4
+00059__NEG__yt_YxHe3KdGY4I.jpg.raw NOTFOUND gain=1.00 find_ms=2.7
+00060__NEG__yt_af5hopsVveA.jpg.raw NOTFOUND gain=1.00 find_ms=2.0
+00061__NEG__yt_bG8YkYApaV0.jpg.raw NOTFOUND gain=1.00 find_ms=2.2
+00062__NEG__yt_blDUu1rLCwE.jpg.raw NOTFOUND gain=1.00 find_ms=1.6
+00063__NEG__yt_cjGamsYMbcI.jpg.raw NOTFOUND gain=1.00 find_ms=1.9
+00064__NEG__yt_d10bFknf6_k.jpg.raw NOTFOUND gain=1.00 find_ms=2.8
+00065__NEG__yt_eqfoy20-ztM.jpg.raw NOTFOUND gain=1.00 find_ms=1.6
+00066__NEG__yt_fHc6BVpn9uI.jpg.raw NOTFOUND gain=1.00 find_ms=1.9
+00067__NEG__yt_fiRv8gxljyY.jpg.raw NOTFOUND gain=1.00 find_ms=1.9
+00068__NEG__yt_gVLtRfd6Vcg.jpg.raw NOTFOUND gain=1.00 find_ms=2.3
+00069__NEG__yt_hLPioYLs3fQ.jpg.raw NOTFOUND gain=1.00 find_ms=2.1
+00070__NEG__yt_hWQoMP264hU.jpg.raw NOTFOUND gain=1.00 find_ms=2.4
+00071__NEG__yt_k3UerifdsCU.jpg.raw NOTFOUND gain=1.00 find_ms=2.1
+00072__NEG__yt_k7fReX5NoI0.jpg.raw NOTFOUND gain=1.00 find_ms=2.3
+00073__NEG__yt_mGktSMxfiGk.jpg.raw NOTFOUND gain=1.00 find_ms=1.8
+00074__NEG__yt_o2oXFTDVRvM.jpg.raw NOTFOUND gain=1.00 find_ms=0.4
+00075__NEG__yt_owv1913EZoo.jpg.raw NOTFOUND gain=1.00 find_ms=2.2
+00076__NEG__yt_ox70snhet1Y.jpg.raw NOTFOUND gain=1.00 find_ms=2.3
+00077__NEG__yt_qr-7TyOe-DU.jpg.raw NOTFOUND gain=1.00 find_ms=2.3
+00078__NEG__yt_tI4rrSr6sTo.jpg.raw NOTFOUND gain=1.00 find_ms=2.5
+00079__NEG__yt_tSipV0A1lCQ.jpg.raw NOTFOUND gain=1.00 find_ms=0.4
+00080__NEG__yt_tZooQqYN4Zk.jpg.raw NOTFOUND gain=1.00 find_ms=1.7
+00081__NEG__yt_vP1l-DjDuug.jpg.raw NOTFOUND gain=1.00 find_ms=3.6
+00082__NEG__yt_vnVMMhkvMkM.jpg.raw NOTFOUND gain=1.00 find_ms=2.5
+00083__NEG__yt_xyXsE0-Z8lM.jpg.raw NOTFOUND gain=1.00 find_ms=2.5
+00084__NEG__yt_zwmrmOKC6_o.jpg.raw NOTFOUND gain=1.00 find_ms=2.4
+00085__G2__fandom_FishFightBar.png.raw VERT box=16,109,34,1037 needle=0.6876 zlo=0.5174 zhi=0.6434 top=33 bot=1037 L=1004 cols=12,105 gain=1.00/1.00 find_ms=0.2 meas_ms=0.69
+00086__G2__fandom_FishFightBar.png.raw VERT box=16,109,34,1039 needle=0.6876 zlo=0.5430 zhi=0.6191 top=33 bot=1038 L=1005 cols=12,105 gain=1.00/1.00 find_ms=0.2 meas_ms=0.69
+00087__G2__fandom_FishFightBar.png.raw VERT box=4,27,8,257 needle=0.6878 zlo=0.5466 zhi=0.6171 top=8 bot=257 L=249 cols=4,27 gain=1.00/1.00 find_ms=0.0 meas_ms=0.05
+00088__G2__fandom_FishFightBar.png.raw VERT box=16,111,34,1043 needle=0.6878 zlo=0.5211 zhi=0.6408 top=32 bot=1042 L=1010 cols=12,107 gain=1.00/1.00 find_ms=0.2 meas_ms=0.66
+00089__G2__fandom_FishFightBar.png.raw VERT box=12,83,28,773 needle=0.6887 zlo=0.4930 zhi=-1.0000 top=26 bot=773 L=747 cols=12,82 gain=1.00/1.00 find_ms=0.1 meas_ms=0.40
+00090__G2__fandom_FishFightBar.png.raw VERT box=8,61,20,567 needle=0.6876 zlo=0.5145 zhi=0.6457 top=18 bot=567 L=549 cols=8,60 gain=1.00/1.00 find_ms=0.1 meas_ms=0.37
+00091__G2__fandom_FishFightBar.png.raw VERT box=18,109,38,1027 needle=0.6891 zlo=0.5051 zhi=0.6567 top=37 bot=1026 L=989 cols=11,102 gain=0.69/0.69 find_ms=0.3 meas_ms=0.59
+00092__G2__fandom_FishFightBar.png.raw VERT box=18,125,38,1163 needle=0.6880 zlo=0.5105 zhi=0.6502 top=37 bot=1164 L=1127 cols=11,118 gain=1.00/1.00 find_ms=0.2 meas_ms=0.90
+00093__G2__fandom_FishFightBar.png.raw VERT box=12,79,26,739 needle=0.6879 zlo=0.5130 zhi=0.6487 top=25 bot=740 L=715 cols=12,78 gain=0.99/0.99 find_ms=0.1 meas_ms=0.43
+00094__G2__fandom_FishFightBar.png.raw VERT box=10,59,8,557 needle=0.6880 zlo=0.5468 zhi=0.6150 top=8 bot=556 L=548 cols=9,59 gain=1.00/1.00 find_ms=0.0 meas_ms=0.19
+00095__G2__fandom_FishFightBar.png.raw VERT box=4,27,10,251 needle=0.6920 zlo=0.5133 zhi=-1.0000 top=9 bot=251 L=242 cols=4,26 gain=0.71/0.70 find_ms=0.0 meas_ms=0.04
+00096__G2__fandom_FishFightBar.png.raw VERT box=18,119,30,1127 needle=0.6878 zlo=0.5066 zhi=0.6556 top=30 bot=1126 L=1096 cols=12,113 gain=1.00/1.00 find_ms=0.2 meas_ms=0.63
+00097__G2__gamersberg_bar.webp.raw VERT box=2,7,4,73 needle=0.6939 zlo=0.5088 zhi=-1.0000 top=3 bot=72 L=69 cols=1,7 gain=0.88/0.89 find_ms=0.0 meas_ms=0.01
+00098__G2__gamersberg_bar.webp.raw VERT box=2,15,6,145 needle=0.6895 zlo=0.5154 zhi=0.6531 top=5 bot=145 L=140 cols=2,15 gain=1.00/1.00 find_ms=0.0 meas_ms=0.02
+00099__G2__gamersberg_bar.webp.raw VERT box=6,37,14,359 needle=0.6883 zlo=0.5131 zhi=0.6464 top=13 bot=358 L=345 cols=6,37 gain=0.93/0.93 find_ms=0.0 meas_ms=0.08
+00100__G2__gamersberg_bar.webp.raw NOTFOUND gain=1.00 find_ms=0.0
+00101__G2__gamersberg_bar.webp.raw VERT box=4,19,8,175 needle=0.6870 zlo=0.5101 zhi=0.6534 top=6 bot=177 L=171 cols=3,18 gain=1.00/1.00 find_ms=0.0 meas_ms=0.02
+00102__G2__gamersberg_bar.webp.raw NOTFOUND gain=0.65 find_ms=0.0
+00103__G2__gamersberg_bar.webp.raw NOTFOUND gain=1.00 find_ms=0.0
+00104__G2__gamersberg_bar.webp.raw VERT box=4,25,8,235 needle=0.6872 zlo=0.5214 zhi=0.6435 top=8 bot=235 L=227 cols=4,25 gain=1.00/1.00 find_ms=0.0 meas_ms=0.04
+00105__G2__gamersberg_bar.webp.raw VERT box=6,25,10,241 needle=0.6874 zlo=0.5419 zhi=0.6248 top=9 bot=241 L=232 cols=5,25 gain=1.00/1.00 find_ms=0.0 meas_ms=0.04
+00106__G2__gamersberg_bar.webp.raw NOTFOUND gain=1.00 find_ms=0.0
+00107__G2__gamersberg_bar.webp.raw NOTFOUND gain=1.00 find_ms=0.0
+00108__G2__gamersberg_bar.webp.raw VERT box=6,27,10,255 needle=0.6872 zlo=0.5022 zhi=-1.0000 top=10 bot=254 L=244 cols=5,27 gain=1.00/1.00 find_ms=0.0 meas_ms=0.04
+00109__G2__spot_ui.jpg.raw VERT box=42,65,16,295 needle=0.8019 zlo=0.3581 zhi=0.6057 top=16 bot=295 L=279 cols=12,35 gain=0.99/1.00 find_ms=0.0 meas_ms=0.06
+00110__G2__spot_ui.jpg.raw NOTFOUND gain=1.00 find_ms=0.2
+00111__G2__spot_ui.jpg.raw VERT box=546,563,104,315 needle=0.7968 zlo=0.3716 zhi=0.5864 top=104 bot=315 L=211 cols=11,28 gain=1.00/1.00 find_ms=0.2 meas_ms=0.05
+00112__G2__spot_ui.jpg.raw VERT box=26,69,34,521 needle=0.7966 zlo=0.3695 zhi=0.5906 top=33 bot=520 L=487 cols=12,55 gain=1.00/1.00 find_ms=0.1 meas_ms=0.19
+00113__G2__spot_ui.jpg.raw VERT box=948,979,182,547 needle=0.7977 zlo=0.3591 zhi=0.5934 top=181 bot=548 L=367 cols=12,43 gain=1.00/1.00 find_ms=0.7 meas_ms=0.14
+00114__G2__spot_ui.jpg.raw VERT box=514,531,98,297 needle=0.7990 zlo=0.3766 zhi=0.5832 top=97 bot=296 L=199 cols=11,28 gain=1.00/0.99 find_ms=0.2 meas_ms=0.06
+00115__G2__spot_ui.jpg.raw VERT box=6,19,8,153 needle=0.7980 zlo=0.3825 zhi=0.5792 top=7 bot=152 L=145 cols=6,19 gain=0.94/0.94 find_ms=0.0 meas_ms=0.05
+00116__G2__spot_ui.jpg.raw NOTFOUND gain=0.44 find_ms=0.0
+00117__G2__spot_ui.jpg.raw VERT box=948,979,180,549 needle=0.7963 zlo=0.3731 zhi=0.5845 top=180 bot=549 L=369 cols=11,43 gain=1.00/1.00 find_ms=0.7 meas_ms=0.13
+00118__G2__spot_ui.jpg.raw NOTFOUND gain=0.70 find_ms=0.2
+00119__G2__spot_ui.jpg.raw VERT box=10,41,22,389 needle=0.7984 zlo=0.3680 zhi=0.5941 top=20 bot=388 L=368 cols=9,41 gain=1.00/1.00 find_ms=0.0 meas_ms=0.11
+00120__G2__spot_ui.jpg.raw VERT box=8,37,58,383 needle=0.7952 zlo=0.3954 zhi=0.5649 top=56 bot=383 L=327 cols=9,37 gain=0.63/0.63 find_ms=0.0 meas_ms=0.10
+00121__G2__deltias_slapping.jpg.raw VERT box=1516,1567,266,921 needle=0.5238 zlo=0.4718 zhi=-1.0000 top=264 bot=873 L=609 cols=12,63 gain=1.00/1.00 find_ms=2.3 meas_ms=0.35
+00122__G2__deltias_slapping.jpg.raw VERT box=694,717,122,421 needle=0.5225 zlo=0.4740 zhi=-1.0000 top=121 bot=399 L=278 cols=11,34 gain=1.00/1.00 find_ms=0.5 meas_ms=0.13
+00123__G2__deltias_slapping.jpg.raw VERT box=14,39,14,329 needle=0.5239 zlo=0.4705 zhi=-1.0000 top=13 bot=307 L=294 cols=12,36 gain=1.00/1.00 find_ms=0.0 meas_ms=0.13
+00124__G2__deltias_slapping.jpg.raw VERT box=1516,1567,266,873 needle=0.5239 zlo=0.4686 zhi=-1.0000 top=265 bot=872 L=607 cols=12,62 gain=0.65/0.65 find_ms=2.4 meas_ms=0.34
+00125__G2__deltias_slapping.jpg.raw NOTFOUND gain=0.84 find_ms=0.1
+00126__G2__deltias_slapping.jpg.raw VERT box=36,71,186,645 needle=0.5234 zlo=0.4665 zhi=-1.0000 top=186 bot=610 L=424 cols=12,47 gain=0.97/0.97 find_ms=0.2 meas_ms=0.26
+00127__G2__deltias_slapping.jpg.raw VERT box=124,173,268,869 needle=0.5239 zlo=0.4702 zhi=-1.0000 top=265 bot=872 L=607 cols=11,61 gain=1.00/0.69 find_ms=0.6 meas_ms=0.58
+00128__G2__deltias_slapping.jpg.raw VERT box=178,229,266,927 needle=0.5238 zlo=0.4802 zhi=-1.0000 top=266 bot=878 L=612 cols=11,61 gain=1.00/1.00 find_ms=0.7 meas_ms=0.54
+00129__G2__deltias_slapping.jpg.raw VERT box=1220,1259,214,701 needle=0.5247 zlo=0.4684 zhi=-1.0000 top=213 bot=701 L=488 cols=11,51 gain=1.00/1.00 find_ms=1.9 meas_ms=0.34
+00130__G2__deltias_slapping.jpg.raw VERT box=196,237,206,715 needle=0.5237 zlo=0.4762 zhi=-1.0000 top=205 bot=678 L=473 cols=12,51 gain=1.00/1.00 find_ms=0.5 meas_ms=0.35
+00131__G2__deltias_slapping.jpg.raw NOTFOUND gain=1.00 find_ms=3.6
+00132__G2__deltias_slapping.jpg.raw NOTFOUND gain=0.84 find_ms=0.3
+00133__G2__itemlevel_slap.png.raw VERT box=38,49,26,177 needle=0.5947 zlo=0.5558 zhi=-1.0000 top=25 bot=177 L=152 cols=11,23 gain=1.00/1.00 find_ms=0.0 meas_ms=0.06
+00134__G2__itemlevel_slap.png.raw NOTFOUND gain=1.00 find_ms=0.0
+00135__G2__itemlevel_slap.png.raw VERT box=814,841,104,439 needle=0.5944 zlo=0.5543 zhi=-1.0000 top=103 bot=438 L=335 cols=11,39 gain=1.00/1.00 find_ms=0.7 meas_ms=0.18
+00136__G2__itemlevel_slap.png.raw VERT box=18,57,28,481 needle=0.5974 zlo=0.5567 zhi=-1.0000 top=29 bot=479 L=450 cols=13,49 gain=0.69/1.00 find_ms=0.1 meas_ms=0.27
+00137__G2__itemlevel_slap.png.raw VERT box=86,123,138,553 needle=0.6108 zlo=0.5618 zhi=-1.0000 top=137 bot=553 L=416 cols=14,47 gain=0.82/0.86 find_ms=0.4 meas_ms=0.29
+00138__G2__itemlevel_slap.png.raw VERT box=54,91,132,563 needle=0.5935 zlo=0.5534 zhi=-1.0000 top=131 bot=564 L=433 cols=12,48 gain=1.00/1.00 find_ms=0.2 meas_ms=0.30
+00139__G2__itemlevel_slap.png.raw VERT box=502,519,64,269 needle=0.5934 zlo=0.5496 zhi=-1.0000 top=64 bot=269 L=205 cols=11,28 gain=0.80/0.82 find_ms=0.3 meas_ms=0.09
+00140__G2__itemlevel_slap.png.raw VERT box=164,199,134,567 needle=0.5953 zlo=0.5525 zhi=-1.0000 top=134 bot=566 L=432 cols=12,47 gain=1.00/1.00 find_ms=0.4 meas_ms=0.31
+00141__G2__itemlevel_slap.png.raw VERT box=210,259,184,771 needle=0.5937 zlo=0.5528 zhi=-1.0000 top=183 bot=770 L=587 cols=13,60 gain=0.91/0.94 find_ms=0.8 meas_ms=0.55
+00142__G2__itemlevel_slap.png.raw VERT box=200,235,136,563 needle=0.5938 zlo=-1.0000 zhi=-1.0000 top=135 bot=565 L=430 cols=11,46 gain=0.80/0.81 find_ms=0.3 meas_ms=0.30
+00143__G2__itemlevel_slap.png.raw VERT box=648,667,86,333 needle=0.5954 zlo=0.5532 zhi=-1.0000 top=84 bot=346 L=262 cols=11,32 gain=0.91/0.67 find_ms=0.5 meas_ms=0.12
+00144__G2__itemlevel_slap.png.raw VERT box=272,307,148,539 needle=0.6247 zlo=0.5793 zhi=-1.0000 top=146 bot=539 L=393 cols=13,46 gain=0.92/0.97 find_ms=0.5 meas_ms=0.28
+00145__G2__yt_EbJdNBxwwec.jpg.raw NOTFOUND gain=1.00 find_ms=2.6
+00146__G2__yt_EbJdNBxwwec.jpg.raw NOTFOUND gain=0.69 find_ms=0.7
+00147__G2__yt_EbJdNBxwwec.jpg.raw VERT box=20,57,38,505 needle=0.3231 zlo=0.2510 zhi=0.5921 top=37 bot=505 L=468 cols=11,49 gain=1.00/1.00 find_ms=0.1 meas_ms=0.22
+00148__G2__yt_EbJdNBxwwec.jpg.raw VERT box=22,55,26,427 needle=0.3229 zlo=0.2527 zhi=0.5904 top=26 bot=428 L=402 cols=12,45 gain=1.00/1.00 find_ms=0.0 meas_ms=0.13
+00149__G2__yt_EbJdNBxwwec.jpg.raw VERT box=28,81,46,679 needle=0.3239 zlo=0.2541 zhi=0.5877 top=45 bot=680 L=635 cols=14,63 gain=1.00/1.00 find_ms=0.1 meas_ms=0.34
+00150__G2__yt_EbJdNBxwwec.jpg.raw VERT box=242,269,92,423 needle=0.3238 zlo=0.2822 zhi=0.5636 top=92 bot=422 L=330 cols=11,38 gain=1.00/1.00 find_ms=0.2 meas_ms=0.11
+00151__G2__yt_EbJdNBxwwec.jpg.raw VERT box=70,121,16,629 needle=0.3228 zlo=0.2562 zhi=0.5859 top=16 bot=628 L=612 cols=11,62 gain=1.00/1.00 find_ms=0.2 meas_ms=0.24
+00152__G2__yt_EbJdNBxwwec.jpg.raw VERT box=48,73,50,379 needle=0.3240 zlo=0.2529 zhi=0.5965 top=49 bot=379 L=330 cols=11,37 gain=0.76/0.77 find_ms=0.1 meas_ms=0.10
+00153__G2__yt_EbJdNBxwwec.jpg.raw VERT box=56,123,46,841 needle=0.3239 zlo=0.2473 zhi=0.5974 top=44 bot=841 L=797 cols=12,78 gain=1.00/1.00 find_ms=0.2 meas_ms=0.37
+00154__G2__yt_EbJdNBxwwec.jpg.raw VERT box=46,79,80,485 needle=0.3223 zlo=0.2553 zhi=0.5869 top=79 bot=484 L=405 cols=12,45 gain=0.82/0.82 find_ms=0.1 meas_ms=0.14
+00155__G2__yt_EbJdNBxwwec.jpg.raw VERT box=10,23,6,177 needle=0.3194 zlo=0.2481 zhi=0.5929 top=5 bot=177 L=172 cols=10,22 gain=0.75/0.74 find_ms=0.0 meas_ms=0.04
+00156__G2__yt_EbJdNBxwwec.jpg.raw NOTFOUND gain=0.89 find_ms=0.3
+00157__G2__yt_VfvcXpnss4k.jpg.raw VERT box=176,271,124,1117 needle=0.5428 zlo=0.5053 zhi=0.5818 top=122 bot=1118 L=996 cols=12,105 gain=1.00/1.00 find_ms=0.5 meas_ms=0.67
+00158__G2__yt_VfvcXpnss4k.jpg.raw VERT box=742,777,48,425 needle=0.5432 zlo=0.5101 zhi=0.5784 top=47 bot=425 L=378 cols=12,47 gain=1.00/0.78 find_ms=0.4 meas_ms=0.14
+00159__G2__yt_VfvcXpnss4k.jpg.raw VERT box=60,113,76,661 needle=0.5424 zlo=0.4990 zhi=0.5867 top=74 bot=663 L=589 cols=11,65 gain=0.57/0.58 find_ms=0.1 meas_ms=0.28
+00160__G2__yt_VfvcXpnss4k.jpg.raw VERT box=10,99,78,1023 needle=0.5425 zlo=0.4996 zhi=0.5859 top=77 bot=1025 L=948 cols=10,99 gain=1.00/1.00 find_ms=0.1 meas_ms=0.52
+00161__G2__yt_VfvcXpnss4k.jpg.raw VERT box=774,811,50,443 needle=0.5439 zlo=0.5051 zhi=0.5843 top=48 bot=444 L=396 cols=12,48 gain=1.00/1.00 find_ms=0.4 meas_ms=0.17
+00162__G2__yt_VfvcXpnss4k.jpg.raw VERT box=56,91,48,431 needle=0.5417 zlo=0.5030 zhi=0.5839 top=48 bot=431 L=383 cols=12,47 gain=0.51/0.51 find_ms=0.1 meas_ms=0.18
+00163__G2__yt_VfvcXpnss4k.jpg.raw NOTFOUND gain=1.00 find_ms=0.3
+00164__G2__yt_VfvcXpnss4k.jpg.raw VERT box=1156,1211,74,663 needle=0.5429 zlo=0.5073 zhi=0.5805 top=72 bot=664 L=592 cols=11,67 gain=1.00/1.00 find_ms=0.9 meas_ms=0.28
+00165__G2__yt_VfvcXpnss4k.jpg.raw NOTFOUND gain=1.00 find_ms=0.5
+00166__G2__yt_VfvcXpnss4k.jpg.raw VERT box=728,815,116,1043 needle=0.5424 zlo=0.5032 zhi=0.5824 top=115 bot=1044 L=929 cols=12,98 gain=1.00/1.00 find_ms=1.0 meas_ms=0.58
+00167__G2__yt_VfvcXpnss4k.jpg.raw VERT box=490,571,110,989 needle=0.5434 zlo=0.5034 zhi=0.5842 top=108 bot=991 L=883 cols=12,93 gain=1.00/1.00 find_ms=0.7 meas_ms=0.53
+00168__G2__yt_VfvcXpnss4k.jpg.raw VERT box=836,913,104,931 needle=0.5428 zlo=0.4999 zhi=0.5865 top=103 bot=932 L=829 cols=11,89 gain=1.00/1.00 find_ms=0.8 meas_ms=0.52
+00169__G2__yt_1sVTcXHxxqU.jpg.raw VERT box=142,179,124,531 needle=0.4384 zlo=0.3516 zhi=0.7168 top=117 bot=533 L=416 cols=12,48 gain=0.57/0.57 find_ms=0.2 meas_ms=0.21
+00170__G2__yt_1sVTcXHxxqU.jpg.raw NOTFOUND gain=1.00 find_ms=8.9
+00171__G2__yt_1sVTcXHxxqU.jpg.raw NOTFOUND gain=0.90 find_ms=5.3
+00172__G2__yt_1sVTcXHxxqU.jpg.raw VERT box=1614,1687,230,1005 needle=0.4387 zlo=0.4223 zhi=0.6474 top=218 bot=1005 L=787 cols=14,85 gain=1.00/1.00 find_ms=1.9 meas_ms=0.44
+00173__G2__yt_1sVTcXHxxqU.jpg.raw NOTFOUND gain=0.89 find_ms=0.3
+00174__G2__yt_1sVTcXHxxqU.jpg.raw VERT box=976,1019,140,605 needle=0.4382 zlo=0.3934 zhi=0.6758 top=132 bot=606 L=474 cols=12,54 gain=1.00/1.00 find_ms=0.7 meas_ms=0.20
+00175__G2__yt_1sVTcXHxxqU.jpg.raw VERT box=1128,1205,268,965 needle=0.3742 zlo=0.3421 zhi=0.6189 top=164 bot=968 L=804 cols=11,90 gain=1.00/0.63 find_ms=1.1 meas_ms=0.42
+00176__G2__yt_1sVTcXHxxqU.jpg.raw VERT box=1322,1379,310,821 needle=0.3858 zlo=0.3585 zhi=0.6131 top=234 bot=821 L=587 cols=11,69 gain=0.86/0.71 find_ms=1.2 meas_ms=0.31
+00177__G2__yt_1sVTcXHxxqU.jpg.raw VERT box=34,67,50,423 needle=0.4388 zlo=-1.0000 zhi=0.6489 top=43 bot=422 L=379 cols=11,44 gain=1.00/1.00 find_ms=0.1 meas_ms=0.15
+00178__G2__yt_1sVTcXHxxqU.jpg.raw NOTFOUND gain=1.00 find_ms=1.8
+00179__G2__yt_1sVTcXHxxqU.jpg.raw VERT box=1882,1961,270,1167 needle=0.3602 zlo=0.2564 zhi=0.6755 top=367 bot=1166 L=799 cols=11,91 gain=1.00/1.00 find_ms=2.7 meas_ms=0.49
+00180__G2__yt_1sVTcXHxxqU.jpg.raw VERT box=30,47,52,215 needle=0.3867 zlo=0.3415 zhi=0.6476 top=28 bot=215 L=187 cols=12,29 gain=0.95/0.94 find_ms=0.0 meas_ms=0.04

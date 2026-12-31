@@ -1,0 +1,5425 @@
+{
+  "binary": "/home/user/th-nghi-m/fishfight_work/v6/build/fftest_v5_baseline",
+  "binary_sha256": "4a97214a7843bd885aeea6401ac132b907adde8338a051bfd5cc95de1c39b136",
+  "mode": "both",
+  "seed": 20261229,
+  "per_image": 12,
+  "returncode": 0,
+  "stderr": "",
+  "bench_lock_before": [
+    true,
+    "350d30c5435b3c5f81b1735af8cccba8196a68ba7dbfbe14598ffaa7796a59e3"
+  ],
+  "g1": {
+    "ok": 6,
+    "total": 8,
+    "false_positives": 0,
+    "negative_total": 77
+  },
+  "g2": {
+    "ok": 36,
+    "total": 96,
+    "rate": 0.375
+  },
+  "results": [
+    {
+      "file": "00000__ORIG__deltias_slapping.jpg.raw",
+      "native": "00000__ORIG__deltias_slapping.jpg.raw VERT box=1516,1567,264,923 needle=0.5238 zlo=0.4702 zhi=-1.0000 top=264 bot=873 L=609 cols=12,62 gain=1.00/1.00 find_ms=2.6 meas_ms=0.97",
+      "result": {
+        "found": true,
+        "bar_x0": 1516.0,
+        "bar_x1": 1567.0,
+        "bar_y0": 264.0,
+        "bar_y1": 873.0,
+        "needle_pos": 0.5238,
+        "zone_lo": 0.4702,
+        "zone_hi": -1.0,
+        "_native": "00000__ORIG__deltias_slapping.jpg.raw VERT box=1516,1567,264,923 needle=0.5238 zlo=0.4702 zhi=-1.0000 top=264 bot=873 L=609 cols=12,62 gain=1.00/1.00 find_ms=2.6 meas_ms=0.97"
+      },
+      "src": "deltias_slapping.jpg",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.0,
+        "e_zlo_px": 0.37,
+        "e_zhi_px": 937.01,
+        "e_top": 0.0,
+        "e_bot": 0.0,
+        "e_xc": 0.5,
+        "e_w": 0.02,
+        "tol_needle_px": 3.65,
+        "tol_zone_px": 7.31,
+        "fail": "zone_hi"
+      },
+      "description": null
+    },
+    {
+      "file": "00001__ORIG__fandom_FishFightBar.png.raw",
+      "native": "00001__ORIG__fandom_FishFightBar.png.raw VERT box=10,59,18,567 needle=0.6879 zlo=0.5128 zhi=0.6491 top=18 bot=566 L=548 cols=9,59 gain=1.00/1.00 find_ms=0.1 meas_ms=0.21",
+      "result": {
+        "found": true,
+        "bar_x0": 10.0,
+        "bar_x1": 59.0,
+        "bar_y0": 18.0,
+        "bar_y1": 566.0,
+        "needle_pos": 0.6879,
+        "zone_lo": 0.5128,
+        "zone_hi": 0.6491,
+        "_native": "00001__ORIG__fandom_FishFightBar.png.raw VERT box=10,59,18,567 needle=0.6879 zlo=0.5128 zhi=0.6491 top=18 bot=566 L=548 cols=9,59 gain=1.00/1.00 find_ms=0.1 meas_ms=0.21"
+      },
+      "src": "fandom_FishFightBar.png",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.0,
+        "e_zlo_px": 1.04,
+        "e_zhi_px": 1.32,
+        "e_top": 0.0,
+        "e_bot": 0.0,
+        "e_xc": 0.5,
+        "e_w": 0.02,
+        "tol_needle_px": 3.29,
+        "tol_zone_px": 6.58
+      },
+      "description": null
+    },
+    {
+      "file": "00002__ORIG__gamersberg_bar.webp.raw",
+      "native": "00002__ORIG__gamersberg_bar.webp.raw VERT box=4,19,6,177 needle=0.6870 zlo=0.5145 zhi=0.6490 top=6 bot=177 L=171 cols=3,18 gain=1.00/1.00 find_ms=0.0 meas_ms=0.02",
+      "result": {
+        "found": true,
+        "bar_x0": 4.0,
+        "bar_x1": 19.0,
+        "bar_y0": 6.0,
+        "bar_y1": 177.0,
+        "needle_pos": 0.687,
+        "zone_lo": 0.5145,
+        "zone_hi": 0.649,
+        "_native": "00002__ORIG__gamersberg_bar.webp.raw VERT box=4,19,6,177 needle=0.6870 zlo=0.5145 zhi=0.6490 top=6 bot=177 L=171 cols=3,18 gain=1.00/1.00 find_ms=0.0 meas_ms=0.02"
+      },
+      "src": "gamersberg_bar.webp",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.0,
+        "e_zlo_px": 0.02,
+        "e_zhi_px": 0.02,
+        "e_top": 0.0,
+        "e_bot": 0.0,
+        "e_xc": 1.0,
+        "e_w": 0.0,
+        "tol_needle_px": 1.5,
+        "tol_zone_px": 2.5
+      },
+      "description": null
+    },
+    {
+      "file": "00003__ORIG__itemlevel_slap.png.raw",
+      "native": "00003__ORIG__itemlevel_slap.png.raw VERT box=1052,1089,136,567 needle=0.5947 zlo=0.5552 zhi=-1.0000 top=134 bot=566 L=432 cols=12,48 gain=1.00/1.00 find_ms=0.7 meas_ms=0.18",
+      "result": {
+        "found": true,
+        "bar_x0": 1052.0,
+        "bar_x1": 1089.0,
+        "bar_y0": 134.0,
+        "bar_y1": 566.0,
+        "needle_pos": 0.5947,
+        "zone_lo": 0.5552,
+        "zone_hi": -1.0,
+        "_native": "00003__ORIG__itemlevel_slap.png.raw VERT box=1052,1089,136,567 needle=0.5947 zlo=0.5552 zhi=-1.0000 top=134 bot=566 L=432 cols=12,48 gain=1.00/1.00 find_ms=0.7 meas_ms=0.18"
+      },
+      "src": "itemlevel_slap.png",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.35,
+        "e_zlo_px": 2.38,
+        "e_zhi_px": 690.98,
+        "e_top": 0.0,
+        "e_bot": 1.0,
+        "e_xc": 0.5,
+        "e_w": 0.027,
+        "tol_needle_px": 2.6,
+        "tol_zone_px": 5.2,
+        "fail": "zone_hi"
+      },
+      "description": null
+    },
+    {
+      "file": "00004__ORIG__spot_ui.jpg.raw",
+      "native": "00004__ORIG__spot_ui.jpg.raw VERT box=948,979,180,549 needle=0.7967 zlo=0.3774 zhi=0.5839 top=179 bot=549 L=370 cols=11,43 gain=1.00/1.00 find_ms=0.6 meas_ms=0.16",
+      "result": {
+        "found": true,
+        "bar_x0": 948.0,
+        "bar_x1": 979.0,
+        "bar_y0": 179.0,
+        "bar_y1": 549.0,
+        "needle_pos": 0.7967,
+        "zone_lo": 0.3774,
+        "zone_hi": 0.5839,
+        "_native": "00004__ORIG__spot_ui.jpg.raw VERT box=948,979,180,549 needle=0.7967 zlo=0.3774 zhi=0.5839 top=179 bot=549 L=370 cols=11,43 gain=1.00/1.00 find_ms=0.6 meas_ms=0.16"
+      },
+      "src": "spot_ui.jpg",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.0,
+        "e_zlo_px": 1.63,
+        "e_zhi_px": 0.96,
+        "e_top": 0.0,
+        "e_bot": 0.0,
+        "e_xc": 0.5,
+        "e_w": 0.03,
+        "tol_needle_px": 2.22,
+        "tol_zone_px": 4.44
+      },
+      "description": null
+    },
+    {
+      "file": "00005__ORIG__yt_1sVTcXHxxqU.jpg.raw",
+      "native": "00005__ORIG__yt_1sVTcXHxxqU.jpg.raw VERT box=1124,1171,160,697 needle=0.4382 zlo=0.3967 zhi=0.6725 top=152 bot=697 L=545 cols=11,59 gain=1.00/1.00 find_ms=0.9 meas_ms=0.23",
+      "result": {
+        "found": true,
+        "bar_x0": 1124.0,
+        "bar_x1": 1171.0,
+        "bar_y0": 152.0,
+        "bar_y1": 697.0,
+        "needle_pos": 0.4382,
+        "zone_lo": 0.3967,
+        "zone_hi": 0.6725,
+        "_native": "00005__ORIG__yt_1sVTcXHxxqU.jpg.raw VERT box=1124,1171,160,697 needle=0.4382 zlo=0.3967 zhi=0.6725 top=152 bot=697 L=545 cols=11,59 gain=1.00/1.00 find_ms=0.9 meas_ms=0.23"
+      },
+      "src": "yt_1sVTcXHxxqU.jpg",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 1.09,
+        "e_zlo_px": 2.39,
+        "e_zhi_px": 0.81,
+        "e_top": 2.0,
+        "e_bot": 0.0,
+        "e_xc": 0.5,
+        "e_w": 0.02,
+        "tol_needle_px": 3.26,
+        "tol_zone_px": 6.52
+      },
+      "description": null
+    },
+    {
+      "file": "00006__ORIG__yt_EbJdNBxwwec.jpg.raw",
+      "native": "00006__ORIG__yt_EbJdNBxwwec.jpg.raw VERT box=1058,1097,130,599 needle=0.3229 zlo=0.2521 zhi=0.5910 top=130 bot=598 L=468 cols=12,50 gain=1.00/1.00 find_ms=0.9 meas_ms=0.35",
+      "result": {
+        "found": true,
+        "bar_x0": 1058.0,
+        "bar_x1": 1097.0,
+        "bar_y0": 130.0,
+        "bar_y1": 598.0,
+        "needle_pos": 0.3229,
+        "zone_lo": 0.2521,
+        "zone_hi": 0.591,
+        "_native": "00006__ORIG__yt_EbJdNBxwwec.jpg.raw VERT box=1058,1097,130,599 needle=0.3229 zlo=0.2521 zhi=0.5910 top=130 bot=598 L=468 cols=12,50 gain=1.00/1.00 find_ms=0.9 meas_ms=0.35"
+      },
+      "src": "yt_EbJdNBxwwec.jpg",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.0,
+        "e_zlo_px": 0.0,
+        "e_zhi_px": 0.42,
+        "e_top": 0.0,
+        "e_bot": 0.0,
+        "e_xc": 1.0,
+        "e_w": 0.0,
+        "tol_needle_px": 2.81,
+        "tol_zone_px": 5.62
+      },
+      "description": null
+    },
+    {
+      "file": "00007__ORIG__yt_VfvcXpnss4k.jpg.raw",
+      "native": "00007__ORIG__yt_VfvcXpnss4k.jpg.raw VERT box=1156,1211,74,663 needle=0.5439 zlo=0.5057 zhi=0.5842 top=72 bot=663 L=591 cols=12,66 gain=1.00/1.00 find_ms=0.8 meas_ms=0.29",
+      "result": {
+        "found": true,
+        "bar_x0": 1156.0,
+        "bar_x1": 1211.0,
+        "bar_y0": 72.0,
+        "bar_y1": 663.0,
+        "needle_pos": 0.5439,
+        "zone_lo": 0.5057,
+        "zone_hi": 0.5842,
+        "_native": "00007__ORIG__yt_VfvcXpnss4k.jpg.raw VERT box=1156,1211,74,663 needle=0.5439 zlo=0.5057 zhi=0.5842 top=72 bot=663 L=591 cols=12,66 gain=1.00/1.00 find_ms=0.8 meas_ms=0.29"
+      },
+      "src": "yt_VfvcXpnss4k.jpg",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.47,
+        "e_zlo_px": 0.35,
+        "e_zhi_px": 0.29,
+        "e_top": 1.0,
+        "e_bot": 0.0,
+        "e_xc": 0.5,
+        "e_w": 0.018,
+        "tol_needle_px": 3.54,
+        "tol_zone_px": 7.08
+      },
+      "description": null
+    },
+    {
+      "file": "00008__NEG__deltias_header.png.raw",
+      "native": "00008__NEG__deltias_header.png.raw NOTFOUND gain=1.00 find_ms=7.7",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00009__NEG__fandom_FishFightArena.png.raw",
+      "native": "00009__NEG__fandom_FishFightArena.png.raw NOTFOUND gain=0.73 find_ms=0.9",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00010__NEG__gamersberg_fishfights.webp.raw",
+      "native": "00010__NEG__gamersberg_fishfights.webp.raw NOTFOUND gain=0.75 find_ms=1.0",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00011__NEG__is_-fish-fight-s-5.webp.raw",
+      "native": "00011__NEG__is_-fish-fight-s-5.webp.raw NOTFOUND gain=0.97 find_ms=1.1",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00012__NEG__is_p-minigame-met-4.jpg.raw",
+      "native": "00012__NEG__is_p-minigame-met-4.jpg.raw NOTFOUND gain=1.00 find_ms=1.7",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00013__NEG__is_r-fish-fight-s-1.jpg.raw",
+      "native": "00013__NEG__is_r-fish-fight-s-1.jpg.raw NOTFOUND gain=1.00 find_ms=5.1",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00014__NEG__is_r-fish-fight-s-4.png.raw",
+      "native": "00014__NEG__is_r-fish-fight-s-4.png.raw NOTFOUND gain=1.00 find_ms=1.8",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00015__NEG__itemlevel_cover.png.raw",
+      "native": "00015__NEG__itemlevel_cover.png.raw NOTFOUND gain=1.00 find_ms=1.7",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00016__NEG__itemlevel_rework.png.raw",
+      "native": "00016__NEG__itemlevel_rework.png.raw NOTFOUND gain=1.00 find_ms=2.1",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00017__NEG__spot_arena.jpg.raw",
+      "native": "00017__NEG__spot_arena.jpg.raw NOTFOUND gain=0.75 find_ms=1.8",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00018__NEG__spot_minigame.jpg.raw",
+      "native": "00018__NEG__spot_minigame.jpg.raw NOTFOUND gain=1.00 find_ms=3.9",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00019__NEG__yt_-gDyGRw0Rqk.jpg.raw",
+      "native": "00019__NEG__yt_-gDyGRw0Rqk.jpg.raw NOTFOUND gain=1.00 find_ms=3.5",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00020__NEG__yt_294HssSPVgg.jpg.raw",
+      "native": "00020__NEG__yt_294HssSPVgg.jpg.raw NOTFOUND gain=1.00 find_ms=3.4",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00021__NEG__yt_3pbsIbl2MWc.jpg.raw",
+      "native": "00021__NEG__yt_3pbsIbl2MWc.jpg.raw NOTFOUND gain=1.00 find_ms=2.3",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00022__NEG__yt_42Jg97jYW1I.jpg.raw",
+      "native": "00022__NEG__yt_42Jg97jYW1I.jpg.raw NOTFOUND gain=1.00 find_ms=2.0",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00023__NEG__yt_4_jYsVqmFzI.jpg.raw",
+      "native": "00023__NEG__yt_4_jYsVqmFzI.jpg.raw NOTFOUND gain=1.00 find_ms=3.1",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00024__NEG__yt_50Ynkwi74Dw.jpg.raw",
+      "native": "00024__NEG__yt_50Ynkwi74Dw.jpg.raw NOTFOUND gain=1.00 find_ms=2.1",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00025__NEG__yt_8WVPvPnwPUo.jpg.raw",
+      "native": "00025__NEG__yt_8WVPvPnwPUo.jpg.raw NOTFOUND gain=1.00 find_ms=2.9",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00026__NEG__yt_8zzC6y3saUw.jpg.raw",
+      "native": "00026__NEG__yt_8zzC6y3saUw.jpg.raw NOTFOUND gain=1.00 find_ms=2.6",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00027__NEG__yt_B040kFcftLQ.jpg.raw",
+      "native": "00027__NEG__yt_B040kFcftLQ.jpg.raw NOTFOUND gain=1.00 find_ms=2.9",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00028__NEG__yt_BYE4qTNUpxI.jpg.raw",
+      "native": "00028__NEG__yt_BYE4qTNUpxI.jpg.raw NOTFOUND gain=1.00 find_ms=1.5",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00029__NEG__yt_BsyPlVQ_7nc.jpg.raw",
+      "native": "00029__NEG__yt_BsyPlVQ_7nc.jpg.raw NOTFOUND gain=1.00 find_ms=2.0",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00030__NEG__yt_DfrWkANg_E4.jpg.raw",
+      "native": "00030__NEG__yt_DfrWkANg_E4.jpg.raw NOTFOUND gain=1.00 find_ms=2.6",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00031__NEG__yt_DsVxvCOoJr0.jpg.raw",
+      "native": "00031__NEG__yt_DsVxvCOoJr0.jpg.raw NOTFOUND gain=1.00 find_ms=2.2",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00032__NEG__yt_E1pNIBOUy9E.jpg.raw",
+      "native": "00032__NEG__yt_E1pNIBOUy9E.jpg.raw NOTFOUND gain=1.00 find_ms=2.2",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00033__NEG__yt_FfovW-stmHA.jpg.raw",
+      "native": "00033__NEG__yt_FfovW-stmHA.jpg.raw NOTFOUND gain=1.00 find_ms=4.6",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00034__NEG__yt_G9uQjeN6SVg.jpg.raw",
+      "native": "00034__NEG__yt_G9uQjeN6SVg.jpg.raw NOTFOUND gain=1.00 find_ms=3.4",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00035__NEG__yt_GNibCtQSkMo.jpg.raw",
+      "native": "00035__NEG__yt_GNibCtQSkMo.jpg.raw NOTFOUND gain=1.00 find_ms=0.5",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00036__NEG__yt_GaJZ7BvIJH8.jpg.raw",
+      "native": "00036__NEG__yt_GaJZ7BvIJH8.jpg.raw NOTFOUND gain=1.00 find_ms=3.0",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00037__NEG__yt_GbLsadM7ksg.jpg.raw",
+      "native": "00037__NEG__yt_GbLsadM7ksg.jpg.raw NOTFOUND gain=1.00 find_ms=3.0",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00038__NEG__yt_HNcgYD3chY0.jpg.raw",
+      "native": "00038__NEG__yt_HNcgYD3chY0.jpg.raw NOTFOUND gain=1.00 find_ms=2.1",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00039__NEG__yt_HxvjXm2YBZA.jpg.raw",
+      "native": "00039__NEG__yt_HxvjXm2YBZA.jpg.raw NOTFOUND gain=1.00 find_ms=2.2",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00040__NEG__yt_JR7cUIaDSQ4.jpg.raw",
+      "native": "00040__NEG__yt_JR7cUIaDSQ4.jpg.raw NOTFOUND gain=1.00 find_ms=2.9",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00041__NEG__yt_KL8XKWy8Fq4.jpg.raw",
+      "native": "00041__NEG__yt_KL8XKWy8Fq4.jpg.raw NOTFOUND gain=1.00 find_ms=2.6",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00042__NEG__yt_KnCRhRG4dBU.jpg.raw",
+      "native": "00042__NEG__yt_KnCRhRG4dBU.jpg.raw NOTFOUND gain=1.00 find_ms=2.6",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00043__NEG__yt_LyRfyG2hQao.jpg.raw",
+      "native": "00043__NEG__yt_LyRfyG2hQao.jpg.raw NOTFOUND gain=1.00 find_ms=1.9",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00044__NEG__yt_MOEEgvUnnUQ.jpg.raw",
+      "native": "00044__NEG__yt_MOEEgvUnnUQ.jpg.raw NOTFOUND gain=1.00 find_ms=2.0",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00045__NEG__yt_MZvPAZ4g3AI.jpg.raw",
+      "native": "00045__NEG__yt_MZvPAZ4g3AI.jpg.raw NOTFOUND gain=1.00 find_ms=2.1",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00046__NEG__yt_Mx8VJQLlyn0.jpg.raw",
+      "native": "00046__NEG__yt_Mx8VJQLlyn0.jpg.raw NOTFOUND gain=1.00 find_ms=1.8",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00047__NEG__yt_OpntMV9hlGY.jpg.raw",
+      "native": "00047__NEG__yt_OpntMV9hlGY.jpg.raw NOTFOUND gain=1.00 find_ms=3.4",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00048__NEG__yt_P35Ge0VJ4ws.jpg.raw",
+      "native": "00048__NEG__yt_P35Ge0VJ4ws.jpg.raw NOTFOUND gain=1.00 find_ms=2.3",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00049__NEG__yt_Q4LqW28Ry-8.jpg.raw",
+      "native": "00049__NEG__yt_Q4LqW28Ry-8.jpg.raw NOTFOUND gain=1.00 find_ms=3.0",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00050__NEG__yt_Rs-d-2FITWo.jpg.raw",
+      "native": "00050__NEG__yt_Rs-d-2FITWo.jpg.raw NOTFOUND gain=1.00 find_ms=2.3",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00051__NEG__yt_V-RqfuAr0Y4.jpg.raw",
+      "native": "00051__NEG__yt_V-RqfuAr0Y4.jpg.raw NOTFOUND gain=1.00 find_ms=2.3",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00052__NEG__yt_VFgomDk10EU.jpg.raw",
+      "native": "00052__NEG__yt_VFgomDk10EU.jpg.raw NOTFOUND gain=1.00 find_ms=2.0",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00053__NEG__yt_VcnqKzZjZ3I.jpg.raw",
+      "native": "00053__NEG__yt_VcnqKzZjZ3I.jpg.raw NOTFOUND gain=1.00 find_ms=0.4",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00054__NEG__yt_VzjxV81sanM.jpg.raw",
+      "native": "00054__NEG__yt_VzjxV81sanM.jpg.raw NOTFOUND gain=1.00 find_ms=1.7",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00055__NEG__yt_Wg5Dyb-eW7U.jpg.raw",
+      "native": "00055__NEG__yt_Wg5Dyb-eW7U.jpg.raw NOTFOUND gain=1.00 find_ms=2.5",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00056__NEG__yt_WqfNGCZU2Yk.jpg.raw",
+      "native": "00056__NEG__yt_WqfNGCZU2Yk.jpg.raw NOTFOUND gain=1.00 find_ms=0.4",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00057__NEG__yt_XSjERND1MIM.jpg.raw",
+      "native": "00057__NEG__yt_XSjERND1MIM.jpg.raw NOTFOUND gain=1.00 find_ms=2.9",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00058__NEG__yt_XfceckQtIrA.jpg.raw",
+      "native": "00058__NEG__yt_XfceckQtIrA.jpg.raw NOTFOUND gain=1.00 find_ms=2.4",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00059__NEG__yt_YxHe3KdGY4I.jpg.raw",
+      "native": "00059__NEG__yt_YxHe3KdGY4I.jpg.raw NOTFOUND gain=1.00 find_ms=2.7",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00060__NEG__yt_af5hopsVveA.jpg.raw",
+      "native": "00060__NEG__yt_af5hopsVveA.jpg.raw NOTFOUND gain=1.00 find_ms=2.0",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00061__NEG__yt_bG8YkYApaV0.jpg.raw",
+      "native": "00061__NEG__yt_bG8YkYApaV0.jpg.raw NOTFOUND gain=1.00 find_ms=2.2",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00062__NEG__yt_blDUu1rLCwE.jpg.raw",
+      "native": "00062__NEG__yt_blDUu1rLCwE.jpg.raw NOTFOUND gain=1.00 find_ms=1.6",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00063__NEG__yt_cjGamsYMbcI.jpg.raw",
+      "native": "00063__NEG__yt_cjGamsYMbcI.jpg.raw NOTFOUND gain=1.00 find_ms=1.9",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00064__NEG__yt_d10bFknf6_k.jpg.raw",
+      "native": "00064__NEG__yt_d10bFknf6_k.jpg.raw NOTFOUND gain=1.00 find_ms=2.8",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00065__NEG__yt_eqfoy20-ztM.jpg.raw",
+      "native": "00065__NEG__yt_eqfoy20-ztM.jpg.raw NOTFOUND gain=1.00 find_ms=1.6",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00066__NEG__yt_fHc6BVpn9uI.jpg.raw",
+      "native": "00066__NEG__yt_fHc6BVpn9uI.jpg.raw NOTFOUND gain=1.00 find_ms=1.9",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00067__NEG__yt_fiRv8gxljyY.jpg.raw",
+      "native": "00067__NEG__yt_fiRv8gxljyY.jpg.raw NOTFOUND gain=1.00 find_ms=1.9",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00068__NEG__yt_gVLtRfd6Vcg.jpg.raw",
+      "native": "00068__NEG__yt_gVLtRfd6Vcg.jpg.raw NOTFOUND gain=1.00 find_ms=2.3",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00069__NEG__yt_hLPioYLs3fQ.jpg.raw",
+      "native": "00069__NEG__yt_hLPioYLs3fQ.jpg.raw NOTFOUND gain=1.00 find_ms=2.1",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00070__NEG__yt_hWQoMP264hU.jpg.raw",
+      "native": "00070__NEG__yt_hWQoMP264hU.jpg.raw NOTFOUND gain=1.00 find_ms=2.4",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00071__NEG__yt_k3UerifdsCU.jpg.raw",
+      "native": "00071__NEG__yt_k3UerifdsCU.jpg.raw NOTFOUND gain=1.00 find_ms=2.1",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00072__NEG__yt_k7fReX5NoI0.jpg.raw",
+      "native": "00072__NEG__yt_k7fReX5NoI0.jpg.raw NOTFOUND gain=1.00 find_ms=2.3",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00073__NEG__yt_mGktSMxfiGk.jpg.raw",
+      "native": "00073__NEG__yt_mGktSMxfiGk.jpg.raw NOTFOUND gain=1.00 find_ms=1.8",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00074__NEG__yt_o2oXFTDVRvM.jpg.raw",
+      "native": "00074__NEG__yt_o2oXFTDVRvM.jpg.raw NOTFOUND gain=1.00 find_ms=0.4",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00075__NEG__yt_owv1913EZoo.jpg.raw",
+      "native": "00075__NEG__yt_owv1913EZoo.jpg.raw NOTFOUND gain=1.00 find_ms=2.2",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00076__NEG__yt_ox70snhet1Y.jpg.raw",
+      "native": "00076__NEG__yt_ox70snhet1Y.jpg.raw NOTFOUND gain=1.00 find_ms=2.3",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00077__NEG__yt_qr-7TyOe-DU.jpg.raw",
+      "native": "00077__NEG__yt_qr-7TyOe-DU.jpg.raw NOTFOUND gain=1.00 find_ms=2.3",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00078__NEG__yt_tI4rrSr6sTo.jpg.raw",
+      "native": "00078__NEG__yt_tI4rrSr6sTo.jpg.raw NOTFOUND gain=1.00 find_ms=2.5",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00079__NEG__yt_tSipV0A1lCQ.jpg.raw",
+      "native": "00079__NEG__yt_tSipV0A1lCQ.jpg.raw NOTFOUND gain=1.00 find_ms=0.4",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00080__NEG__yt_tZooQqYN4Zk.jpg.raw",
+      "native": "00080__NEG__yt_tZooQqYN4Zk.jpg.raw NOTFOUND gain=1.00 find_ms=1.7",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00081__NEG__yt_vP1l-DjDuug.jpg.raw",
+      "native": "00081__NEG__yt_vP1l-DjDuug.jpg.raw NOTFOUND gain=1.00 find_ms=3.6",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00082__NEG__yt_vnVMMhkvMkM.jpg.raw",
+      "native": "00082__NEG__yt_vnVMMhkvMkM.jpg.raw NOTFOUND gain=1.00 find_ms=2.5",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00083__NEG__yt_xyXsE0-Z8lM.jpg.raw",
+      "native": "00083__NEG__yt_xyXsE0-Z8lM.jpg.raw NOTFOUND gain=1.00 find_ms=2.5",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00084__NEG__yt_zwmrmOKC6_o.jpg.raw",
+      "native": "00084__NEG__yt_zwmrmOKC6_o.jpg.raw NOTFOUND gain=1.00 find_ms=2.4",
+      "result": {
+        "found": false
+      },
+      "ok": true,
+      "detail": {
+        "false_positive": false
+      }
+    },
+    {
+      "file": "00085__G2__fandom_FishFightBar.png.raw",
+      "native": "00085__G2__fandom_FishFightBar.png.raw VERT box=16,109,34,1037 needle=0.6876 zlo=0.5174 zhi=0.6434 top=33 bot=1037 L=1004 cols=12,105 gain=1.00/1.00 find_ms=0.2 meas_ms=0.69",
+      "result": {
+        "found": true,
+        "bar_x0": 16.0,
+        "bar_x1": 109.0,
+        "bar_y0": 33.0,
+        "bar_y1": 1037.0,
+        "needle_pos": 0.6876,
+        "zone_lo": 0.5174,
+        "zone_hi": 0.6434,
+        "_native": "00085__G2__fandom_FishFightBar.png.raw VERT box=16,109,34,1037 needle=0.6876 zlo=0.5174 zhi=0.6434 top=33 bot=1037 L=1004 cols=12,105 gain=1.00/1.00 find_ms=0.2 meas_ms=0.69"
+      },
+      "src": "fandom_FishFightBar.png",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.13,
+        "e_zlo_px": 6.9,
+        "e_zhi_px": 7.55,
+        "e_top": 0.06,
+        "e_bot": 0.3,
+        "e_xc": 0.09,
+        "e_w": 0.008,
+        "tol_needle_px": 6.02,
+        "tol_zone_px": 12.05
+      },
+      "description": {
+        "scale": 1.829,
+        "crop": [
+          0,
+          0,
+          128,
+          1056
+        ],
+        "gain": 1.11,
+        "offset": 0.0,
+        "gamma": 1.0,
+        "contrast": 1.21,
+        "noise_sigma": 9.3,
+        "jpeg_q": 68
+      }
+    },
+    {
+      "file": "00086__G2__fandom_FishFightBar.png.raw",
+      "native": "00086__G2__fandom_FishFightBar.png.raw VERT box=16,109,34,1039 needle=0.6876 zlo=0.5430 zhi=0.6191 top=33 bot=1038 L=1005 cols=12,105 gain=1.00/1.00 find_ms=0.2 meas_ms=0.69",
+      "result": {
+        "found": true,
+        "bar_x0": 16.0,
+        "bar_x1": 109.0,
+        "bar_y0": 33.0,
+        "bar_y1": 1038.0,
+        "needle_pos": 0.6876,
+        "zone_lo": 0.543,
+        "zone_hi": 0.6191,
+        "_native": "00086__G2__fandom_FishFightBar.png.raw VERT box=16,109,34,1039 needle=0.6876 zlo=0.5430 zhi=0.6191 top=33 bot=1038 L=1005 cols=12,105 gain=1.00/1.00 find_ms=0.2 meas_ms=0.69"
+      },
+      "src": "fandom_FishFightBar.png",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.13,
+        "e_zlo_px": 32.63,
+        "e_zhi_px": 31.97,
+        "e_top": 0.03,
+        "e_bot": 0.32,
+        "e_xc": 0.09,
+        "e_w": 0.008,
+        "tol_needle_px": 6.03,
+        "tol_zone_px": 12.06,
+        "fail": "zone_lo+zone_hi"
+      },
+      "description": {
+        "scale": 1.83,
+        "crop": [
+          0,
+          0,
+          128,
+          1057
+        ],
+        "hue_shift": -5,
+        "gain": 1.13,
+        "offset": 0.0,
+        "gamma": 0.84,
+        "contrast": 1.0,
+        "noise_sigma": 2.6,
+        "jpeg_q": 66
+      }
+    },
+    {
+      "file": "00087__G2__fandom_FishFightBar.png.raw",
+      "native": "00087__G2__fandom_FishFightBar.png.raw VERT box=4,27,8,257 needle=0.6878 zlo=0.5466 zhi=0.6171 top=8 bot=257 L=249 cols=4,27 gain=1.00/1.00 find_ms=0.0 meas_ms=0.05",
+      "result": {
+        "found": true,
+        "bar_x0": 4.0,
+        "bar_x1": 27.0,
+        "bar_y0": 8.0,
+        "bar_y1": 257.0,
+        "needle_pos": 0.6878,
+        "zone_lo": 0.5466,
+        "zone_hi": 0.6171,
+        "_native": "00087__G2__fandom_FishFightBar.png.raw VERT box=4,27,8,257 needle=0.6878 zlo=0.5466 zhi=0.6171 top=8 bot=257 L=249 cols=4,27 gain=1.00/1.00 find_ms=0.0 meas_ms=0.05"
+      },
+      "src": "fandom_FishFightBar.png",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.12,
+        "e_zlo_px": 8.57,
+        "e_zhi_px": 8.89,
+        "e_top": 0.17,
+        "e_bot": 0.54,
+        "e_xc": 0.23,
+        "e_w": 0.029,
+        "tol_needle_px": 1.5,
+        "tol_zone_px": 2.98,
+        "fail": "zone_lo+zone_hi"
+      },
+      "description": {
+        "scale": 0.456,
+        "crop": [
+          0,
+          0,
+          32,
+          262
+        ],
+        "chan_gain": [
+          0.88,
+          1.05,
+          1.11
+        ],
+        "hue_shift": -5,
+        "gain": 1.17,
+        "offset": 19.8,
+        "gamma": 1.0,
+        "contrast": 1.15,
+        "noise_sigma": 7.5,
+        "jpeg_q": 70
+      }
+    },
+    {
+      "file": "00088__G2__fandom_FishFightBar.png.raw",
+      "native": "00088__G2__fandom_FishFightBar.png.raw VERT box=16,111,34,1043 needle=0.6878 zlo=0.5211 zhi=0.6408 top=32 bot=1042 L=1010 cols=12,107 gain=1.00/1.00 find_ms=0.2 meas_ms=0.66",
+      "result": {
+        "found": true,
+        "bar_x0": 16.0,
+        "bar_x1": 111.0,
+        "bar_y0": 32.0,
+        "bar_y1": 1042.0,
+        "needle_pos": 0.6878,
+        "zone_lo": 0.5211,
+        "zone_hi": 0.6408,
+        "_native": "00088__G2__fandom_FishFightBar.png.raw VERT box=16,111,34,1043 needle=0.6878 zlo=0.5211 zhi=0.6408 top=32 bot=1042 L=1010 cols=12,107 gain=1.00/1.00 find_ms=0.2 meas_ms=0.66"
+      },
+      "src": "fandom_FishFightBar.png",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.07,
+        "e_zlo_px": 10.67,
+        "e_zhi_px": 10.2,
+        "e_top": 1.1,
+        "e_bot": 0.39,
+        "e_xc": 0.42,
+        "e_w": 0.021,
+        "tol_needle_px": 6.05,
+        "tol_zone_px": 12.1
+      },
+      "description": {
+        "scale": 1.841,
+        "crop": [
+          0,
+          0,
+          129,
+          1061
+        ],
+        "gain": 1.38,
+        "offset": 42.8,
+        "gamma": 1.47,
+        "contrast": 1.0,
+        "blur_sigma": 1.82,
+        "noise_sigma": 11.2,
+        "jpeg_q": 88
+      }
+    },
+    {
+      "file": "00089__G2__fandom_FishFightBar.png.raw",
+      "native": "00089__G2__fandom_FishFightBar.png.raw VERT box=12,83,28,773 needle=0.6887 zlo=0.4930 zhi=-1.0000 top=26 bot=773 L=747 cols=12,82 gain=1.00/1.00 find_ms=0.1 meas_ms=0.40",
+      "result": {
+        "found": true,
+        "bar_x0": 12.0,
+        "bar_x1": 83.0,
+        "bar_y0": 26.0,
+        "bar_y1": 773.0,
+        "needle_pos": 0.6887,
+        "zone_lo": 0.493,
+        "zone_hi": -1.0,
+        "_native": "00089__G2__fandom_FishFightBar.png.raw VERT box=12,83,28,773 needle=0.6887 zlo=0.4930 zhi=-1.0000 top=26 bot=773 L=747 cols=12,82 gain=1.00/1.00 find_ms=0.1 meas_ms=0.40"
+      },
+      "src": "fandom_FishFightBar.png",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.68,
+        "e_zlo_px": 13.27,
+        "e_zhi_px": 1237.88,
+        "e_top": 1.39,
+        "e_bot": 1.33,
+        "e_xc": 0.69,
+        "e_w": 0.029,
+        "tol_needle_px": 4.5,
+        "tol_zone_px": 9.0,
+        "fail": "zone_lo+zone_hi"
+      },
+      "description": {
+        "scale": 1.369,
+        "crop": [
+          0,
+          0,
+          96,
+          789
+        ],
+        "chan_gain": [
+          1.11,
+          1.19,
+          0.83
+        ],
+        "gain": 0.84,
+        "offset": 22.4,
+        "gamma": 1.0,
+        "contrast": 1.0,
+        "blur_sigma": 2.92,
+        "motion_blur": 3,
+        "noise_sigma": 1.0,
+        "jpeg_q": 69
+      }
+    },
+    {
+      "file": "00090__G2__fandom_FishFightBar.png.raw",
+      "native": "00090__G2__fandom_FishFightBar.png.raw VERT box=8,61,20,567 needle=0.6876 zlo=0.5145 zhi=0.6457 top=18 bot=567 L=549 cols=8,60 gain=1.00/1.00 find_ms=0.1 meas_ms=0.37",
+      "result": {
+        "found": true,
+        "bar_x0": 8.0,
+        "bar_x1": 61.0,
+        "bar_y0": 18.0,
+        "bar_y1": 567.0,
+        "needle_pos": 0.6876,
+        "zone_lo": 0.5145,
+        "zone_hi": 0.6457,
+        "_native": "00090__G2__fandom_FishFightBar.png.raw VERT box=8,61,20,567 needle=0.6876 zlo=0.5145 zhi=0.6457 top=18 bot=567 L=549 cols=8,60 gain=1.00/1.00 find_ms=0.1 meas_ms=0.37"
+      },
+      "src": "fandom_FishFightBar.png",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.16,
+        "e_zlo_px": 1.95,
+        "e_zhi_px": 3.16,
+        "e_top": 0.0,
+        "e_bot": 1.0,
+        "e_xc": 0.5,
+        "e_w": 0.059,
+        "tol_needle_px": 3.29,
+        "tol_zone_px": 6.58
+      },
+      "description": {
+        "scale": 1.0,
+        "crop": [
+          0,
+          0,
+          70,
+          577
+        ],
+        "chan_gain": [
+          1.12,
+          1.07,
+          0.82
+        ],
+        "hue_shift": 4,
+        "gain": 1.53,
+        "offset": 0.0,
+        "gamma": 0.94,
+        "contrast": 1.3,
+        "blur_sigma": 1.6,
+        "motion_blur": 2,
+        "noise_sigma": 12.1,
+        "impulse": 213
+      }
+    },
+    {
+      "file": "00091__G2__fandom_FishFightBar.png.raw",
+      "native": "00091__G2__fandom_FishFightBar.png.raw VERT box=18,109,38,1027 needle=0.6891 zlo=0.5051 zhi=0.6567 top=37 bot=1026 L=989 cols=11,102 gain=0.69/0.69 find_ms=0.3 meas_ms=0.59",
+      "result": {
+        "found": true,
+        "bar_x0": 18.0,
+        "bar_x1": 109.0,
+        "bar_y0": 37.0,
+        "bar_y1": 1026.0,
+        "needle_pos": 0.6891,
+        "zone_lo": 0.5051,
+        "zone_hi": 0.6567,
+        "_native": "00091__G2__fandom_FishFightBar.png.raw VERT box=18,109,38,1027 needle=0.6891 zlo=0.5051 zhi=0.6567 top=37 bot=1026 L=989 cols=11,102 gain=0.69/0.69 find_ms=0.3 meas_ms=0.59"
+      },
+      "src": "fandom_FishFightBar.png",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 1.37,
+        "e_zlo_px": 5.41,
+        "e_zhi_px": 5.75,
+        "e_top": 4.31,
+        "e_bot": 2.84,
+        "e_xc": 1.41,
+        "e_w": 0.006,
+        "tol_needle_px": 5.98,
+        "tol_zone_px": 11.95
+      },
+      "description": {
+        "scale": 1.815,
+        "crop": [
+          0,
+          0,
+          127,
+          1048
+        ],
+        "chan_gain": [
+          1.0,
+          1.05,
+          0.87
+        ],
+        "hue_shift": -5,
+        "gain": 0.45,
+        "offset": 38.1,
+        "gamma": 1.37,
+        "contrast": 1.0,
+        "jpeg_q": 60
+      }
+    },
+    {
+      "file": "00092__G2__fandom_FishFightBar.png.raw",
+      "native": "00092__G2__fandom_FishFightBar.png.raw VERT box=18,125,38,1163 needle=0.6880 zlo=0.5105 zhi=0.6502 top=37 bot=1164 L=1127 cols=11,118 gain=1.00/1.00 find_ms=0.2 meas_ms=0.90",
+      "result": {
+        "found": true,
+        "bar_x0": 18.0,
+        "bar_x1": 125.0,
+        "bar_y0": 37.0,
+        "bar_y1": 1164.0,
+        "needle_pos": 0.688,
+        "zone_lo": 0.5105,
+        "zone_hi": 0.6502,
+        "_native": "00092__G2__fandom_FishFightBar.png.raw VERT box=18,125,38,1163 needle=0.6880 zlo=0.5105 zhi=0.6502 top=37 bot=1164 L=1127 cols=11,118 gain=1.00/1.00 find_ms=0.2 meas_ms=0.90"
+      },
+      "src": "fandom_FishFightBar.png",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.33,
+        "e_zlo_px": 0.03,
+        "e_zhi_px": 0.73,
+        "e_top": 0.0,
+        "e_bot": 0.45,
+        "e_xc": 1.03,
+        "e_w": 0.029,
+        "tol_needle_px": 6.76,
+        "tol_zone_px": 13.53
+      },
+      "description": {
+        "scale": 2.056,
+        "crop": [
+          0,
+          0,
+          144,
+          1186
+        ],
+        "gain": 1.15,
+        "offset": -10.7,
+        "gamma": 1.12,
+        "contrast": 1.0,
+        "blur_sigma": 4.17,
+        "noise_sigma": 10.3,
+        "jpeg_q": 89
+      }
+    },
+    {
+      "file": "00093__G2__fandom_FishFightBar.png.raw",
+      "native": "00093__G2__fandom_FishFightBar.png.raw VERT box=12,79,26,739 needle=0.6879 zlo=0.5130 zhi=0.6487 top=25 bot=740 L=715 cols=12,78 gain=0.99/0.99 find_ms=0.1 meas_ms=0.43",
+      "result": {
+        "found": true,
+        "bar_x0": 12.0,
+        "bar_x1": 79.0,
+        "bar_y0": 25.0,
+        "bar_y1": 740.0,
+        "needle_pos": 0.6879,
+        "zone_lo": 0.513,
+        "zone_hi": 0.6487,
+        "_native": "00093__G2__fandom_FishFightBar.png.raw VERT box=12,79,26,739 needle=0.6879 zlo=0.5130 zhi=0.6487 top=25 bot=740 L=715 cols=12,78 gain=0.99/0.99 find_ms=0.1 meas_ms=0.43"
+      },
+      "src": "fandom_FishFightBar.png",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.07,
+        "e_zlo_px": 1.63,
+        "e_zhi_px": 1.78,
+        "e_top": 1.45,
+        "e_bot": 0.92,
+        "e_xc": 0.66,
+        "e_w": 0.014,
+        "tol_needle_px": 4.3,
+        "tol_zone_px": 8.61
+      },
+      "description": {
+        "scale": 1.311,
+        "crop": [
+          0,
+          0,
+          88,
+          755
+        ],
+        "hue_shift": -6,
+        "gain": 1.18,
+        "offset": -21.8,
+        "gamma": 1.77,
+        "contrast": 0.65,
+        "noise_sigma": 10.1,
+        "jpeg_q": 63
+      }
+    },
+    {
+      "file": "00094__G2__fandom_FishFightBar.png.raw",
+      "native": "00094__G2__fandom_FishFightBar.png.raw VERT box=10,59,8,557 needle=0.6880 zlo=0.5468 zhi=0.6150 top=8 bot=556 L=548 cols=9,59 gain=1.00/1.00 find_ms=0.0 meas_ms=0.19",
+      "result": {
+        "found": true,
+        "bar_x0": 10.0,
+        "bar_x1": 59.0,
+        "bar_y0": 8.0,
+        "bar_y1": 556.0,
+        "needle_pos": 0.688,
+        "zone_lo": 0.5468,
+        "zone_hi": 0.615,
+        "_native": "00094__G2__fandom_FishFightBar.png.raw VERT box=10,59,8,557 needle=0.6880 zlo=0.5468 zhi=0.6150 top=8 bot=556 L=548 cols=9,59 gain=1.00/1.00 find_ms=0.0 meas_ms=0.19"
+      },
+      "src": "fandom_FishFightBar.png",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.06,
+        "e_zlo_px": 19.65,
+        "e_zhi_px": 19.98,
+        "e_top": 0.0,
+        "e_bot": 0.0,
+        "e_xc": 0.5,
+        "e_w": 0.02,
+        "tol_needle_px": 3.29,
+        "tol_zone_px": 6.58,
+        "fail": "zone_lo+zone_hi"
+      },
+      "description": {
+        "scale": 1.0,
+        "crop": [
+          0,
+          10,
+          70,
+          577
+        ],
+        "hue_shift": -6,
+        "gain": 0.76,
+        "offset": 0.0,
+        "gamma": 0.65,
+        "contrast": 1.37,
+        "noise_sigma": 10.2,
+        "jpeg_q": 80
+      }
+    },
+    {
+      "file": "00095__G2__fandom_FishFightBar.png.raw",
+      "native": "00095__G2__fandom_FishFightBar.png.raw VERT box=4,27,10,251 needle=0.6920 zlo=0.5133 zhi=-1.0000 top=9 bot=251 L=242 cols=4,26 gain=0.71/0.70 find_ms=0.0 meas_ms=0.04",
+      "result": {
+        "found": true,
+        "bar_x0": 4.0,
+        "bar_x1": 27.0,
+        "bar_y0": 9.0,
+        "bar_y1": 251.0,
+        "needle_pos": 0.692,
+        "zone_lo": 0.5133,
+        "zone_hi": -1.0,
+        "_native": "00095__G2__fandom_FishFightBar.png.raw VERT box=4,27,10,251 needle=0.6920 zlo=0.5133 zhi=-1.0000 top=9 bot=251 L=242 cols=4,26 gain=0.71/0.70 find_ms=0.0 meas_ms=0.04"
+      },
+      "src": "fandom_FishFightBar.png",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.9,
+        "e_zlo_px": 0.29,
+        "e_zhi_px": 404.11,
+        "e_top": 0.95,
+        "e_bot": 1.53,
+        "e_xc": 0.72,
+        "e_w": 0.063,
+        "tol_needle_px": 1.5,
+        "tol_zone_px": 2.93,
+        "fail": "zone_hi"
+      },
+      "description": {
+        "scale": 0.445,
+        "crop": [
+          0,
+          0,
+          31,
+          258
+        ],
+        "chan_gain": [
+          0.83,
+          0.91,
+          0.81
+        ],
+        "hue_shift": -3,
+        "gain": 0.83,
+        "offset": -40.4,
+        "gamma": 1.0,
+        "contrast": 1.0,
+        "blur_sigma": 0.52,
+        "noise_sigma": 12.1,
+        "jpeg_q": 61
+      }
+    },
+    {
+      "file": "00096__G2__fandom_FishFightBar.png.raw",
+      "native": "00096__G2__fandom_FishFightBar.png.raw VERT box=18,119,30,1127 needle=0.6878 zlo=0.5066 zhi=0.6556 top=30 bot=1126 L=1096 cols=12,113 gain=1.00/1.00 find_ms=0.2 meas_ms=0.63",
+      "result": {
+        "found": true,
+        "bar_x0": 18.0,
+        "bar_x1": 119.0,
+        "bar_y0": 30.0,
+        "bar_y1": 1126.0,
+        "needle_pos": 0.6878,
+        "zone_lo": 0.5066,
+        "zone_hi": 0.6556,
+        "_native": "00096__G2__fandom_FishFightBar.png.raw VERT box=18,119,30,1127 needle=0.6878 zlo=0.5066 zhi=0.6556 top=30 bot=1126 L=1096 cols=12,113 gain=1.00/1.00 find_ms=0.2 meas_ms=0.63"
+      },
+      "src": "fandom_FishFightBar.png",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.1,
+        "e_zlo_px": 4.26,
+        "e_zhi_px": 5.19,
+        "e_top": 0.03,
+        "e_bot": 0.02,
+        "e_xc": 0.0,
+        "e_w": 0.0,
+        "tol_needle_px": 6.58,
+        "tol_zone_px": 13.15
+      },
+      "description": {
+        "scale": 1.999,
+        "crop": [
+          0,
+          6,
+          140,
+          1153
+        ],
+        "chan_gain": [
+          0.97,
+          0.84,
+          1.09
+        ],
+        "hue_shift": 4,
+        "gain": 1.0,
+        "offset": 0.0,
+        "gamma": 1.22,
+        "contrast": 1.0,
+        "noise_sigma": 1.4
+      }
+    },
+    {
+      "file": "00097__G2__gamersberg_bar.webp.raw",
+      "native": "00097__G2__gamersberg_bar.webp.raw VERT box=2,7,4,73 needle=0.6939 zlo=0.5088 zhi=-1.0000 top=3 bot=72 L=69 cols=1,7 gain=0.88/0.89 find_ms=0.0 meas_ms=0.01",
+      "result": {
+        "found": true,
+        "bar_x0": 2.0,
+        "bar_x1": 7.0,
+        "bar_y0": 3.0,
+        "bar_y1": 72.0,
+        "needle_pos": 0.6939,
+        "zone_lo": 0.5088,
+        "zone_hi": -1.0,
+        "_native": "00097__G2__gamersberg_bar.webp.raw VERT box=2,7,4,73 needle=0.6939 zlo=0.5088 zhi=-1.0000 top=3 bot=72 L=69 cols=1,7 gain=0.88/0.89 find_ms=0.0 meas_ms=0.01"
+      },
+      "src": "gamersberg_bar.webp",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.37,
+        "e_zlo_px": 0.71,
+        "e_zhi_px": 114.7,
+        "e_top": 0.55,
+        "e_bot": 0.23,
+        "e_xc": 0.5,
+        "e_w": 0.083,
+        "tol_needle_px": 1.5,
+        "tol_zone_px": 2.5,
+        "fail": "zone_hi"
+      },
+      "description": {
+        "scale": 0.409,
+        "crop": [
+          0,
+          0,
+          9,
+          74
+        ],
+        "chan_gain": [
+          0.85,
+          0.96,
+          1.0
+        ],
+        "hue_shift": 2,
+        "gain": 1.0,
+        "offset": -44.8,
+        "gamma": 1.0,
+        "contrast": 1.0,
+        "blur_sigma": 0.2,
+        "motion_blur": 2
+      }
+    },
+    {
+      "file": "00098__G2__gamersberg_bar.webp.raw",
+      "native": "00098__G2__gamersberg_bar.webp.raw VERT box=2,15,6,145 needle=0.6895 zlo=0.5154 zhi=0.6531 top=5 bot=145 L=140 cols=2,15 gain=1.00/1.00 find_ms=0.0 meas_ms=0.02",
+      "result": {
+        "found": true,
+        "bar_x0": 2.0,
+        "bar_x1": 15.0,
+        "bar_y0": 5.0,
+        "bar_y1": 145.0,
+        "needle_pos": 0.6895,
+        "zone_lo": 0.5154,
+        "zone_hi": 0.6531,
+        "_native": "00098__G2__gamersberg_bar.webp.raw VERT box=2,15,6,145 needle=0.6895 zlo=0.5154 zhi=0.6531 top=5 bot=145 L=140 cols=2,15 gain=1.00/1.00 find_ms=0.0 meas_ms=0.02"
+      },
+      "src": "gamersberg_bar.webp",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.32,
+        "e_zlo_px": 0.02,
+        "e_zhi_px": 0.44,
+        "e_top": 0.06,
+        "e_bot": 0.53,
+        "e_xc": 0.0,
+        "e_w": 0.069,
+        "tol_needle_px": 1.5,
+        "tol_zone_px": 2.5
+      },
+      "description": {
+        "scale": 0.821,
+        "crop": [
+          0,
+          0,
+          18,
+          149
+        ],
+        "chan_gain": [
+          0.88,
+          0.94,
+          0.96
+        ],
+        "gain": 1.0,
+        "offset": -18.0,
+        "gamma": 1.0,
+        "contrast": 1.08,
+        "impulse": 24,
+        "jpeg_q": 39
+      }
+    },
+    {
+      "file": "00099__G2__gamersberg_bar.webp.raw",
+      "native": "00099__G2__gamersberg_bar.webp.raw VERT box=6,37,14,359 needle=0.6883 zlo=0.5131 zhi=0.6464 top=13 bot=358 L=345 cols=6,37 gain=0.93/0.93 find_ms=0.0 meas_ms=0.08",
+      "result": {
+        "found": true,
+        "bar_x0": 6.0,
+        "bar_x1": 37.0,
+        "bar_y0": 13.0,
+        "bar_y1": 358.0,
+        "needle_pos": 0.6883,
+        "zone_lo": 0.5131,
+        "zone_hi": 0.6464,
+        "_native": "00099__G2__gamersberg_bar.webp.raw VERT box=6,37,14,359 needle=0.6883 zlo=0.5131 zhi=0.6464 top=13 bot=358 L=345 cols=6,37 gain=0.93/0.93 find_ms=0.0 meas_ms=0.08"
+      },
+      "src": "gamersberg_bar.webp",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.65,
+        "e_zlo_px": 0.0,
+        "e_zhi_px": 0.28,
+        "e_top": 0.9,
+        "e_bot": 0.05,
+        "e_xc": 0.0,
+        "e_w": 0.0,
+        "tol_needle_px": 2.08,
+        "tol_zone_px": 4.15
+      },
+      "description": {
+        "scale": 2.008,
+        "crop": [
+          0,
+          0,
+          44,
+          365
+        ],
+        "hue_shift": 0,
+        "gain": 0.8,
+        "offset": 22.6,
+        "gamma": 1.0,
+        "contrast": 0.92
+      }
+    },
+    {
+      "file": "00100__G2__gamersberg_bar.webp.raw",
+      "native": "00100__G2__gamersberg_bar.webp.raw NOTFOUND gain=1.00 find_ms=0.0",
+      "result": {
+        "found": false
+      },
+      "src": "gamersberg_bar.webp",
+      "ok": false,
+      "detail": {
+        "fail": "not_found"
+      },
+      "description": {
+        "scale": 0.686,
+        "crop": [
+          0,
+          0,
+          15,
+          125
+        ],
+        "gain": 1.0,
+        "offset": 0.0,
+        "gamma": 1.0,
+        "contrast": 1.0,
+        "blur_sigma": 0.28,
+        "noise_sigma": 12.4
+      }
+    },
+    {
+      "file": "00101__G2__gamersberg_bar.webp.raw",
+      "native": "00101__G2__gamersberg_bar.webp.raw VERT box=4,19,8,175 needle=0.6870 zlo=0.5101 zhi=0.6534 top=6 bot=177 L=171 cols=3,18 gain=1.00/1.00 find_ms=0.0 meas_ms=0.02",
+      "result": {
+        "found": true,
+        "bar_x0": 4.0,
+        "bar_x1": 19.0,
+        "bar_y0": 6.0,
+        "bar_y1": 177.0,
+        "needle_pos": 0.687,
+        "zone_lo": 0.5101,
+        "zone_hi": 0.6534,
+        "_native": "00101__G2__gamersberg_bar.webp.raw VERT box=4,19,8,175 needle=0.6870 zlo=0.5101 zhi=0.6534 top=6 bot=177 L=171 cols=3,18 gain=1.00/1.00 find_ms=0.0 meas_ms=0.02"
+      },
+      "src": "gamersberg_bar.webp",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.01,
+        "e_zlo_px": 0.77,
+        "e_zhi_px": 0.73,
+        "e_top": 0.0,
+        "e_bot": 0.0,
+        "e_xc": 1.0,
+        "e_w": 0.0,
+        "tol_needle_px": 1.5,
+        "tol_zone_px": 2.5
+      },
+      "description": {
+        "scale": 1.0,
+        "crop": [
+          0,
+          0,
+          22,
+          181
+        ],
+        "chan_gain": [
+          1.07,
+          0.86,
+          0.88
+        ],
+        "hue_shift": -1,
+        "gain": 1.0,
+        "offset": 0.0,
+        "gamma": 1.23,
+        "contrast": 1.0,
+        "blur_sigma": 0.19,
+        "noise_sigma": 12.4,
+        "jpeg_q": 63
+      }
+    },
+    {
+      "file": "00102__G2__gamersberg_bar.webp.raw",
+      "native": "00102__G2__gamersberg_bar.webp.raw NOTFOUND gain=0.65 find_ms=0.0",
+      "result": {
+        "found": false
+      },
+      "src": "gamersberg_bar.webp",
+      "ok": false,
+      "detail": {
+        "fail": "not_found"
+      },
+      "description": {
+        "scale": 0.863,
+        "crop": [
+          0,
+          1,
+          19,
+          156
+        ],
+        "gain": 0.49,
+        "offset": 15.6,
+        "gamma": 0.74,
+        "contrast": 1.2
+      }
+    },
+    {
+      "file": "00103__G2__gamersberg_bar.webp.raw",
+      "native": "00103__G2__gamersberg_bar.webp.raw NOTFOUND gain=1.00 find_ms=0.0",
+      "result": {
+        "found": false
+      },
+      "src": "gamersberg_bar.webp",
+      "ok": false,
+      "detail": {
+        "fail": "not_found"
+      },
+      "description": {
+        "scale": 0.72,
+        "crop": [
+          0,
+          0,
+          16,
+          129
+        ],
+        "hue_shift": -4,
+        "gain": 1.29,
+        "offset": 0.0,
+        "gamma": 0.89,
+        "contrast": 1.36,
+        "blur_sigma": 0.22,
+        "noise_sigma": 5.2,
+        "jpeg_q": 57
+      }
+    },
+    {
+      "file": "00104__G2__gamersberg_bar.webp.raw",
+      "native": "00104__G2__gamersberg_bar.webp.raw VERT box=4,25,8,235 needle=0.6872 zlo=0.5214 zhi=0.6435 top=8 bot=235 L=227 cols=4,25 gain=1.00/1.00 find_ms=0.0 meas_ms=0.04",
+      "result": {
+        "found": true,
+        "bar_x0": 4.0,
+        "bar_x1": 25.0,
+        "bar_y0": 8.0,
+        "bar_y1": 235.0,
+        "needle_pos": 0.6872,
+        "zone_lo": 0.5214,
+        "zone_hi": 0.6435,
+        "_native": "00104__G2__gamersberg_bar.webp.raw VERT box=4,25,8,235 needle=0.6872 zlo=0.5214 zhi=0.6435 top=8 bot=235 L=227 cols=4,25 gain=1.00/1.00 find_ms=0.0 meas_ms=0.04"
+      },
+      "src": "gamersberg_bar.webp",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.11,
+        "e_zlo_px": 1.7,
+        "e_zhi_px": 1.06,
+        "e_top": 0.08,
+        "e_bot": 0.96,
+        "e_xc": 0.5,
+        "e_w": 0.043,
+        "tol_needle_px": 1.5,
+        "tol_zone_px": 2.71
+      },
+      "description": {
+        "scale": 1.319,
+        "crop": [
+          0,
+          0,
+          29,
+          239
+        ],
+        "chan_gain": [
+          1.1,
+          1.0,
+          0.99
+        ],
+        "hue_shift": 0,
+        "gain": 1.28,
+        "offset": -18.7,
+        "gamma": 1.0,
+        "contrast": 1.0,
+        "blur_sigma": 0.25
+      }
+    },
+    {
+      "file": "00105__G2__gamersberg_bar.webp.raw",
+      "native": "00105__G2__gamersberg_bar.webp.raw VERT box=6,25,10,241 needle=0.6874 zlo=0.5419 zhi=0.6248 top=9 bot=241 L=232 cols=5,25 gain=1.00/1.00 find_ms=0.0 meas_ms=0.04",
+      "result": {
+        "found": true,
+        "bar_x0": 6.0,
+        "bar_x1": 25.0,
+        "bar_y0": 9.0,
+        "bar_y1": 241.0,
+        "needle_pos": 0.6874,
+        "zone_lo": 0.5419,
+        "zone_hi": 0.6248,
+        "_native": "00105__G2__gamersberg_bar.webp.raw VERT box=6,25,10,241 needle=0.6874 zlo=0.5419 zhi=0.6248 top=9 bot=241 L=232 cols=5,25 gain=1.00/1.00 find_ms=0.0 meas_ms=0.04"
+      },
+      "src": "gamersberg_bar.webp",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.17,
+        "e_zlo_px": 6.53,
+        "e_zhi_px": 5.43,
+        "e_top": 0.85,
+        "e_bot": 0.08,
+        "e_xc": 1.0,
+        "e_w": 0.083,
+        "tol_needle_px": 1.5,
+        "tol_zone_px": 2.79,
+        "fail": "zone_lo+zone_hi"
+      },
+      "description": {
+        "scale": 1.361,
+        "crop": [
+          0,
+          0,
+          30,
+          246
+        ],
+        "hue_shift": -4,
+        "gain": 1.0,
+        "offset": -25.1,
+        "gamma": 0.67,
+        "contrast": 1.0,
+        "noise_sigma": 5.3
+      }
+    },
+    {
+      "file": "00106__G2__gamersberg_bar.webp.raw",
+      "native": "00106__G2__gamersberg_bar.webp.raw NOTFOUND gain=1.00 find_ms=0.0",
+      "result": {
+        "found": false
+      },
+      "src": "gamersberg_bar.webp",
+      "ok": false,
+      "detail": {
+        "fail": "not_found"
+      },
+      "description": {
+        "scale": 0.815,
+        "crop": [
+          0,
+          0,
+          18,
+          147
+        ],
+        "gain": 1.0,
+        "offset": 0.0,
+        "gamma": 1.0,
+        "contrast": 0.86,
+        "noise_sigma": 1.0,
+        "jpeg_q": 66
+      }
+    },
+    {
+      "file": "00107__G2__gamersberg_bar.webp.raw",
+      "native": "00107__G2__gamersberg_bar.webp.raw NOTFOUND gain=1.00 find_ms=0.0",
+      "result": {
+        "found": false
+      },
+      "src": "gamersberg_bar.webp",
+      "ok": false,
+      "detail": {
+        "fail": "not_found"
+      },
+      "description": {
+        "scale": 0.63,
+        "crop": [
+          0,
+          0,
+          14,
+          113
+        ],
+        "gain": 1.59,
+        "offset": 0.0,
+        "gamma": 1.28,
+        "contrast": 1.0,
+        "blur_sigma": 0.33
+      }
+    },
+    {
+      "file": "00108__G2__gamersberg_bar.webp.raw",
+      "native": "00108__G2__gamersberg_bar.webp.raw VERT box=6,27,10,255 needle=0.6872 zlo=0.5022 zhi=-1.0000 top=10 bot=254 L=244 cols=5,27 gain=1.00/1.00 find_ms=0.0 meas_ms=0.04",
+      "result": {
+        "found": true,
+        "bar_x0": 6.0,
+        "bar_x1": 27.0,
+        "bar_y0": 10.0,
+        "bar_y1": 254.0,
+        "needle_pos": 0.6872,
+        "zone_lo": 0.5022,
+        "zone_hi": -1.0,
+        "_native": "00108__G2__gamersberg_bar.webp.raw VERT box=6,27,10,255 needle=0.6872 zlo=0.5022 zhi=-1.0000 top=10 bot=254 L=244 cols=5,27 gain=1.00/1.00 find_ms=0.0 meas_ms=0.04"
+      },
+      "src": "gamersberg_bar.webp",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.14,
+        "e_zlo_px": 2.83,
+        "e_zhi_px": 405.52,
+        "e_top": 1.38,
+        "e_bot": 0.69,
+        "e_xc": 1.0,
+        "e_w": 0.055,
+        "tol_needle_px": 1.5,
+        "tol_zone_px": 2.95,
+        "fail": "zone_hi"
+      },
+      "description": {
+        "scale": 1.446,
+        "crop": [
+          0,
+          0,
+          32,
+          260
+        ],
+        "chan_gain": [
+          0.98,
+          0.81,
+          1.02
+        ],
+        "gain": 1.0,
+        "offset": -2.8,
+        "gamma": 1.87,
+        "contrast": 1.0,
+        "noise_sigma": 1.2,
+        "impulse": 14,
+        "jpeg_q": 87
+      }
+    },
+    {
+      "file": "00109__G2__spot_ui.jpg.raw",
+      "native": "00109__G2__spot_ui.jpg.raw VERT box=42,65,16,295 needle=0.8019 zlo=0.3581 zhi=0.6057 top=16 bot=295 L=279 cols=12,35 gain=0.99/1.00 find_ms=0.0 meas_ms=0.06",
+      "result": {
+        "found": true,
+        "bar_x0": 42.0,
+        "bar_x1": 65.0,
+        "bar_y0": 16.0,
+        "bar_y1": 295.0,
+        "needle_pos": 0.8019,
+        "zone_lo": 0.3581,
+        "zone_hi": 0.6057,
+        "_native": "00109__G2__spot_ui.jpg.raw VERT box=42,65,16,295 needle=0.8019 zlo=0.3581 zhi=0.6057 top=16 bot=295 L=279 cols=12,35 gain=0.99/1.00 find_ms=0.0 meas_ms=0.06"
+      },
+      "src": "spot_ui.jpg",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 1.39,
+        "e_zlo_px": 4.3,
+        "e_zhi_px": 5.3,
+        "e_top": 1.9,
+        "e_bot": 2.26,
+        "e_xc": 0.12,
+        "e_w": 0.05,
+        "tol_needle_px": 1.7,
+        "tol_zone_px": 3.4,
+        "fail": "zone_lo+zone_hi"
+      },
+      "description": {
+        "scale": 0.766,
+        "crop": [
+          684,
+          123,
+          797,
+          431
+        ],
+        "chan_gain": [
+          1.08,
+          0.89,
+          1.11
+        ],
+        "gain": 1.0,
+        "offset": -42.7,
+        "gamma": 1.41,
+        "contrast": 1.0,
+        "blur_sigma": 0.63,
+        "noise_sigma": 8.7,
+        "jpeg_q": 58
+      }
+    },
+    {
+      "file": "00110__G2__spot_ui.jpg.raw",
+      "native": "00110__G2__spot_ui.jpg.raw NOTFOUND gain=1.00 find_ms=0.2",
+      "result": {
+        "found": false
+      },
+      "src": "spot_ui.jpg",
+      "ok": false,
+      "detail": {
+        "fail": "not_found"
+      },
+      "description": {
+        "scale": 1.216,
+        "crop": [
+          1104,
+          200,
+          1259,
+          726
+        ],
+        "chan_gain": [
+          0.99,
+          1.17,
+          1.1
+        ],
+        "hue_shift": -5,
+        "gain": 1.0,
+        "offset": 12.1,
+        "gamma": 1.0,
+        "contrast": 0.67
+      }
+    },
+    {
+      "file": "00111__G2__spot_ui.jpg.raw",
+      "native": "00111__G2__spot_ui.jpg.raw VERT box=546,563,104,315 needle=0.7968 zlo=0.3716 zhi=0.5864 top=104 bot=315 L=211 cols=11,28 gain=1.00/1.00 find_ms=0.2 meas_ms=0.05",
+      "result": {
+        "found": true,
+        "bar_x0": 546.0,
+        "bar_x1": 563.0,
+        "bar_y0": 104.0,
+        "bar_y1": 315.0,
+        "needle_pos": 0.7968,
+        "zone_lo": 0.3716,
+        "zone_hi": 0.5864,
+        "_native": "00111__G2__spot_ui.jpg.raw VERT box=546,563,104,315 needle=0.7968 zlo=0.3716 zhi=0.5864 top=104 bot=315 L=211 cols=11,28 gain=1.00/1.00 find_ms=0.2 meas_ms=0.05"
+      },
+      "src": "spot_ui.jpg",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.11,
+        "e_zlo_px": 0.45,
+        "e_zhi_px": 0.27,
+        "e_top": 1.11,
+        "e_bot": 0.15,
+        "e_xc": 0.99,
+        "e_w": 0.051,
+        "tol_needle_px": 1.5,
+        "tol_zone_px": 2.55
+      },
+      "description": {
+        "scale": 0.575,
+        "crop": [
+          0,
+          0,
+          690,
+          388
+        ],
+        "hue_shift": -4,
+        "gain": 1.0,
+        "offset": -5.4,
+        "gamma": 1.55,
+        "contrast": 1.0,
+        "blur_sigma": 0.5
+      }
+    },
+    {
+      "file": "00112__G2__spot_ui.jpg.raw",
+      "native": "00112__G2__spot_ui.jpg.raw VERT box=26,69,34,521 needle=0.7966 zlo=0.3695 zhi=0.5906 top=33 bot=520 L=487 cols=12,55 gain=1.00/1.00 find_ms=0.1 meas_ms=0.19",
+      "result": {
+        "found": true,
+        "bar_x0": 26.0,
+        "bar_x1": 69.0,
+        "bar_y0": 33.0,
+        "bar_y1": 520.0,
+        "needle_pos": 0.7966,
+        "zone_lo": 0.3695,
+        "zone_hi": 0.5906,
+        "_native": "00112__G2__spot_ui.jpg.raw VERT box=26,69,34,521 needle=0.7966 zlo=0.3695 zhi=0.5906 top=33 bot=520 L=487 cols=12,55 gain=1.00/1.00 find_ms=0.1 meas_ms=0.19"
+      },
+      "src": "spot_ui.jpg",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.03,
+        "e_zlo_px": 1.57,
+        "e_zhi_px": 2.19,
+        "e_top": 0.52,
+        "e_bot": 0.44,
+        "e_xc": 0.0,
+        "e_w": 0.014,
+        "tol_needle_px": 2.92,
+        "tol_zone_px": 5.84
+      },
+      "description": {
+        "scale": 1.315,
+        "crop": [
+          1219,
+          203,
+          1307,
+          764
+        ],
+        "hue_shift": 2,
+        "gain": 1.31,
+        "offset": 0.0,
+        "gamma": 1.24,
+        "contrast": 0.85,
+        "motion_blur": 2,
+        "impulse": 197,
+        "jpeg_q": 60
+      }
+    },
+    {
+      "file": "00113__G2__spot_ui.jpg.raw",
+      "native": "00113__G2__spot_ui.jpg.raw VERT box=948,979,182,547 needle=0.7977 zlo=0.3591 zhi=0.5934 top=181 bot=548 L=367 cols=12,43 gain=1.00/1.00 find_ms=0.7 meas_ms=0.14",
+      "result": {
+        "found": true,
+        "bar_x0": 948.0,
+        "bar_x1": 979.0,
+        "bar_y0": 181.0,
+        "bar_y1": 548.0,
+        "needle_pos": 0.7977,
+        "zone_lo": 0.3591,
+        "zone_hi": 0.5934,
+        "_native": "00113__G2__spot_ui.jpg.raw VERT box=948,979,182,547 needle=0.7977 zlo=0.3591 zhi=0.5934 top=181 bot=548 L=367 cols=12,43 gain=1.00/1.00 find_ms=0.7 meas_ms=0.14"
+      },
+      "src": "spot_ui.jpg",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.36,
+        "e_zlo_px": 5.13,
+        "e_zhi_px": 2.56,
+        "e_top": 2.0,
+        "e_bot": 1.0,
+        "e_xc": 0.5,
+        "e_w": 0.03,
+        "tol_needle_px": 2.22,
+        "tol_zone_px": 4.44,
+        "fail": "zone_lo"
+      },
+      "description": {
+        "scale": 1.0,
+        "crop": [
+          0,
+          0,
+          1200,
+          675
+        ],
+        "hue_shift": 2,
+        "gain": 1.17,
+        "offset": 0.0,
+        "gamma": 1.01,
+        "contrast": 0.5,
+        "noise_sigma": 3.1,
+        "impulse": 5706,
+        "occluders": [
+          [
+            284,
+            142,
+            204,
+            74
+          ],
+          [
+            825,
+            289,
+            104,
+            197
+          ]
+        ],
+        "jpeg_q": 60
+      }
+    },
+    {
+      "file": "00114__G2__spot_ui.jpg.raw",
+      "native": "00114__G2__spot_ui.jpg.raw VERT box=514,531,98,297 needle=0.7990 zlo=0.3766 zhi=0.5832 top=97 bot=296 L=199 cols=11,28 gain=1.00/0.99 find_ms=0.2 meas_ms=0.06",
+      "result": {
+        "found": true,
+        "bar_x0": 514.0,
+        "bar_x1": 531.0,
+        "bar_y0": 97.0,
+        "bar_y1": 296.0,
+        "needle_pos": 0.799,
+        "zone_lo": 0.3766,
+        "zone_hi": 0.5832,
+        "_native": "00114__G2__spot_ui.jpg.raw VERT box=514,531,98,297 needle=0.7990 zlo=0.3766 zhi=0.5832 top=97 bot=296 L=199 cols=11,28 gain=1.00/0.99 find_ms=0.2 meas_ms=0.06"
+      },
+      "src": "spot_ui.jpg",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.32,
+        "e_zlo_px": 0.55,
+        "e_zhi_px": 0.93,
+        "e_top": 0.21,
+        "e_bot": 0.41,
+        "e_xc": 1.1,
+        "e_w": 0.007,
+        "tol_needle_px": 1.5,
+        "tol_zone_px": 2.5
+      },
+      "description": {
+        "scale": 0.541,
+        "crop": [
+          0,
+          0,
+          650,
+          365
+        ],
+        "gain": 0.9,
+        "offset": 0.0,
+        "gamma": 1.0,
+        "contrast": 1.0,
+        "blur_sigma": 0.33,
+        "jpeg_q": 66
+      }
+    },
+    {
+      "file": "00115__G2__spot_ui.jpg.raw",
+      "native": "00115__G2__spot_ui.jpg.raw VERT box=6,19,8,153 needle=0.7980 zlo=0.3825 zhi=0.5792 top=7 bot=152 L=145 cols=6,19 gain=0.94/0.94 find_ms=0.0 meas_ms=0.05",
+      "result": {
+        "found": true,
+        "bar_x0": 6.0,
+        "bar_x1": 19.0,
+        "bar_y0": 7.0,
+        "bar_y1": 152.0,
+        "needle_pos": 0.798,
+        "zone_lo": 0.3825,
+        "zone_hi": 0.5792,
+        "_native": "00115__G2__spot_ui.jpg.raw VERT box=6,19,8,153 needle=0.7980 zlo=0.3825 zhi=0.5792 top=7 bot=152 L=145 cols=6,19 gain=0.94/0.94 find_ms=0.0 meas_ms=0.05"
+      },
+      "src": "spot_ui.jpg",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.01,
+        "e_zlo_px": 1.17,
+        "e_zhi_px": 1.42,
+        "e_top": 0.93,
+        "e_bot": 0.37,
+        "e_xc": 0.01,
+        "e_w": 0.067,
+        "tol_needle_px": 1.5,
+        "tol_zone_px": 2.5
+      },
+      "description": {
+        "scale": 0.397,
+        "crop": [
+          370,
+          65,
+          407,
+          226
+        ],
+        "gain": 0.85,
+        "offset": 0.0,
+        "gamma": 0.93,
+        "contrast": 0.99,
+        "blur_sigma": 0.66,
+        "noise_sigma": 6.8,
+        "jpeg_q": 51
+      }
+    },
+    {
+      "file": "00116__G2__spot_ui.jpg.raw",
+      "native": "00116__G2__spot_ui.jpg.raw NOTFOUND gain=0.44 find_ms=0.0",
+      "result": {
+        "found": false
+      },
+      "src": "spot_ui.jpg",
+      "ok": false,
+      "detail": {
+        "fail": "not_found"
+      },
+      "description": {
+        "scale": 0.441,
+        "crop": [
+          387,
+          69,
+          454,
+          253
+        ],
+        "chan_gain": [
+          1.0,
+          1.03,
+          0.98
+        ],
+        "hue_shift": 5,
+        "gain": 0.45,
+        "offset": 0.0,
+        "gamma": 1.0,
+        "contrast": 0.76,
+        "blur_sigma": 0.31
+      }
+    },
+    {
+      "file": "00117__G2__spot_ui.jpg.raw",
+      "native": "00117__G2__spot_ui.jpg.raw VERT box=948,979,180,549 needle=0.7963 zlo=0.3731 zhi=0.5845 top=180 bot=549 L=369 cols=11,43 gain=1.00/1.00 find_ms=0.7 meas_ms=0.13",
+      "result": {
+        "found": true,
+        "bar_x0": 948.0,
+        "bar_x1": 979.0,
+        "bar_y0": 180.0,
+        "bar_y1": 549.0,
+        "needle_pos": 0.7963,
+        "zone_lo": 0.3731,
+        "zone_hi": 0.5845,
+        "_native": "00117__G2__spot_ui.jpg.raw VERT box=948,979,180,549 needle=0.7963 zlo=0.3731 zhi=0.5845 top=180 bot=549 L=369 cols=11,43 gain=1.00/1.00 find_ms=0.7 meas_ms=0.13"
+      },
+      "src": "spot_ui.jpg",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.16,
+        "e_zlo_px": 0.05,
+        "e_zhi_px": 0.73,
+        "e_top": 1.0,
+        "e_bot": 0.0,
+        "e_xc": 0.5,
+        "e_w": 0.03,
+        "tol_needle_px": 2.22,
+        "tol_zone_px": 4.44
+      },
+      "description": {
+        "scale": 1.0,
+        "crop": [
+          0,
+          0,
+          1200,
+          675
+        ],
+        "chan_gain": [
+          0.9,
+          0.93,
+          1.17
+        ],
+        "hue_shift": -2,
+        "gain": 1.11,
+        "offset": 0.0,
+        "gamma": 1.8,
+        "contrast": 0.79,
+        "noise_sigma": 8.0
+      }
+    },
+    {
+      "file": "00118__G2__spot_ui.jpg.raw",
+      "native": "00118__G2__spot_ui.jpg.raw NOTFOUND gain=0.70 find_ms=0.2",
+      "result": {
+        "found": false
+      },
+      "src": "spot_ui.jpg",
+      "ok": false,
+      "detail": {
+        "fail": "not_found"
+      },
+      "description": {
+        "scale": 0.415,
+        "crop": [
+          205,
+          9,
+          498,
+          280
+        ],
+        "hue_shift": 4,
+        "gain": 0.49,
+        "offset": 35.6,
+        "gamma": 1.0,
+        "contrast": 1.0,
+        "noise_sigma": 6.5,
+        "jpeg_q": 56
+      }
+    },
+    {
+      "file": "00119__G2__spot_ui.jpg.raw",
+      "native": "00119__G2__spot_ui.jpg.raw VERT box=10,41,22,389 needle=0.7984 zlo=0.3680 zhi=0.5941 top=20 bot=388 L=368 cols=9,41 gain=1.00/1.00 find_ms=0.0 meas_ms=0.11",
+      "result": {
+        "found": true,
+        "bar_x0": 10.0,
+        "bar_x1": 41.0,
+        "bar_y0": 20.0,
+        "bar_y1": 388.0,
+        "needle_pos": 0.7984,
+        "zone_lo": 0.368,
+        "zone_hi": 0.5941,
+        "_native": "00119__G2__spot_ui.jpg.raw VERT box=10,41,22,389 needle=0.7984 zlo=0.3680 zhi=0.5941 top=20 bot=388 L=368 cols=9,41 gain=1.00/1.00 find_ms=0.0 meas_ms=0.11"
+      },
+      "src": "spot_ui.jpg",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.62,
+        "e_zlo_px": 1.84,
+        "e_zhi_px": 2.82,
+        "e_top": 1.0,
+        "e_bot": 1.0,
+        "e_xc": 0.5,
+        "e_w": 0.03,
+        "tol_needle_px": 2.22,
+        "tol_zone_px": 4.44
+      },
+      "description": {
+        "scale": 1.0,
+        "crop": [
+          938,
+          160,
+          986,
+          617
+        ],
+        "chan_gain": [
+          1.03,
+          0.82,
+          1.06
+        ],
+        "hue_shift": -5,
+        "gain": 1.59,
+        "offset": -23.1,
+        "gamma": 1.8,
+        "contrast": 1.48,
+        "noise_sigma": 1.9,
+        "impulse": 90,
+        "jpeg_q": 65
+      }
+    },
+    {
+      "file": "00120__G2__spot_ui.jpg.raw",
+      "native": "00120__G2__spot_ui.jpg.raw VERT box=8,37,58,383 needle=0.7952 zlo=0.3954 zhi=0.5649 top=56 bot=383 L=327 cols=9,37 gain=0.63/0.63 find_ms=0.0 meas_ms=0.10",
+      "result": {
+        "found": true,
+        "bar_x0": 8.0,
+        "bar_x1": 37.0,
+        "bar_y0": 56.0,
+        "bar_y1": 383.0,
+        "needle_pos": 0.7952,
+        "zone_lo": 0.3954,
+        "zone_hi": 0.5649,
+        "_native": "00120__G2__spot_ui.jpg.raw VERT box=8,37,58,383 needle=0.7952 zlo=0.3954 zhi=0.5649 top=56 bot=383 L=327 cols=9,37 gain=0.63/0.63 find_ms=0.0 meas_ms=0.10"
+      },
+      "src": "spot_ui.jpg",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.53,
+        "e_zlo_px": 7.27,
+        "e_zhi_px": 7.11,
+        "e_top": 0.21,
+        "e_bot": 1.19,
+        "e_xc": 0.29,
+        "e_w": 0.03,
+        "tol_needle_px": 1.96,
+        "tol_zone_px": 3.91,
+        "fail": "zone_lo+zone_hi"
+      },
+      "description": {
+        "scale": 0.882,
+        "crop": [
+          827,
+          102,
+          875,
+          535
+        ],
+        "hue_shift": -3,
+        "gain": 0.46,
+        "offset": 27.9,
+        "gamma": 0.98,
+        "contrast": 1.0,
+        "blur_sigma": 0.94,
+        "motion_blur": 2,
+        "noise_sigma": 3.7,
+        "jpeg_q": 59
+      }
+    },
+    {
+      "file": "00121__G2__deltias_slapping.jpg.raw",
+      "native": "00121__G2__deltias_slapping.jpg.raw VERT box=1516,1567,266,921 needle=0.5238 zlo=0.4718 zhi=-1.0000 top=264 bot=873 L=609 cols=12,63 gain=1.00/1.00 find_ms=2.3 meas_ms=0.35",
+      "result": {
+        "found": true,
+        "bar_x0": 1516.0,
+        "bar_x1": 1567.0,
+        "bar_y0": 264.0,
+        "bar_y1": 873.0,
+        "needle_pos": 0.5238,
+        "zone_lo": 0.4718,
+        "zone_hi": -1.0,
+        "_native": "00121__G2__deltias_slapping.jpg.raw VERT box=1516,1567,266,921 needle=0.5238 zlo=0.4718 zhi=-1.0000 top=264 bot=873 L=609 cols=12,63 gain=1.00/1.00 find_ms=2.3 meas_ms=0.35"
+      },
+      "src": "deltias_slapping.jpg",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.02,
+        "e_zlo_px": 1.33,
+        "e_zhi_px": 937.0,
+        "e_top": 0.0,
+        "e_bot": 0.0,
+        "e_xc": 0.5,
+        "e_w": 0.02,
+        "tol_needle_px": 3.65,
+        "tol_zone_px": 7.31,
+        "fail": "zone_hi"
+      },
+      "description": {
+        "scale": 1.0,
+        "crop": [
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "gain": 1.0,
+        "offset": 0.0,
+        "gamma": 1.0,
+        "contrast": 1.43,
+        "blur_sigma": 2.07,
+        "noise_sigma": 3.0
+      }
+    },
+    {
+      "file": "00122__G2__deltias_slapping.jpg.raw",
+      "native": "00122__G2__deltias_slapping.jpg.raw VERT box=694,717,122,421 needle=0.5225 zlo=0.4740 zhi=-1.0000 top=121 bot=399 L=278 cols=11,34 gain=1.00/1.00 find_ms=0.5 meas_ms=0.13",
+      "result": {
+        "found": true,
+        "bar_x0": 694.0,
+        "bar_x1": 717.0,
+        "bar_y0": 121.0,
+        "bar_y1": 399.0,
+        "needle_pos": 0.5225,
+        "zone_lo": 0.474,
+        "zone_hi": -1.0,
+        "_native": "00122__G2__deltias_slapping.jpg.raw VERT box=694,717,122,421 needle=0.5225 zlo=0.4740 zhi=-1.0000 top=121 bot=399 L=278 cols=11,34 gain=1.00/1.00 find_ms=0.5 meas_ms=0.13"
+      },
+      "src": "deltias_slapping.jpg",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.38,
+        "e_zlo_px": 0.96,
+        "e_zhi_px": 428.05,
+        "e_top": 0.24,
+        "e_bot": 0.23,
+        "e_xc": 1.08,
+        "e_w": 0.029,
+        "tol_needle_px": 1.67,
+        "tol_zone_px": 3.34,
+        "fail": "zone_hi"
+      },
+      "description": {
+        "scale": 0.457,
+        "crop": [
+          0,
+          0,
+          878,
+          494
+        ],
+        "chan_gain": [
+          0.99,
+          1.12,
+          1.17
+        ],
+        "hue_shift": -3,
+        "gain": 1.18,
+        "offset": -40.0,
+        "gamma": 1.24,
+        "contrast": 0.55,
+        "noise_sigma": 10.9,
+        "impulse": 2065,
+        "jpeg_q": 69
+      }
+    },
+    {
+      "file": "00123__G2__deltias_slapping.jpg.raw",
+      "native": "00123__G2__deltias_slapping.jpg.raw VERT box=14,39,14,329 needle=0.5239 zlo=0.4705 zhi=-1.0000 top=13 bot=307 L=294 cols=12,36 gain=1.00/1.00 find_ms=0.0 meas_ms=0.13",
+      "result": {
+        "found": true,
+        "bar_x0": 14.0,
+        "bar_x1": 39.0,
+        "bar_y0": 13.0,
+        "bar_y1": 307.0,
+        "needle_pos": 0.5239,
+        "zone_lo": 0.4705,
+        "zone_hi": -1.0,
+        "_native": "00123__G2__deltias_slapping.jpg.raw VERT box=14,39,14,329 needle=0.5239 zlo=0.4705 zhi=-1.0000 top=13 bot=307 L=294 cols=12,36 gain=1.00/1.00 find_ms=0.0 meas_ms=0.13"
+      },
+      "src": "deltias_slapping.jpg",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.01,
+        "e_zlo_px": 0.02,
+        "e_zhi_px": 454.97,
+        "e_top": 0.67,
+        "e_bot": 0.86,
+        "e_xc": 0.12,
+        "e_w": 0.048,
+        "tol_needle_px": 1.77,
+        "tol_zone_px": 3.55,
+        "fail": "zone_hi"
+      },
+      "description": {
+        "scale": 0.486,
+        "crop": [
+          723,
+          116,
+          788,
+          447
+        ],
+        "chan_gain": [
+          1.04,
+          1.02,
+          0.98
+        ],
+        "gain": 1.23,
+        "offset": -12.5,
+        "gamma": 1.47,
+        "contrast": 1.0,
+        "noise_sigma": 9.3,
+        "jpeg_q": 45
+      }
+    },
+    {
+      "file": "00124__G2__deltias_slapping.jpg.raw",
+      "native": "00124__G2__deltias_slapping.jpg.raw VERT box=1516,1567,266,873 needle=0.5239 zlo=0.4686 zhi=-1.0000 top=265 bot=872 L=607 cols=12,62 gain=0.65/0.65 find_ms=2.4 meas_ms=0.34",
+      "result": {
+        "found": true,
+        "bar_x0": 1516.0,
+        "bar_x1": 1567.0,
+        "bar_y0": 265.0,
+        "bar_y1": 872.0,
+        "needle_pos": 0.5239,
+        "zone_lo": 0.4686,
+        "zone_hi": -1.0,
+        "_native": "00124__G2__deltias_slapping.jpg.raw VERT box=1516,1567,266,873 needle=0.5239 zlo=0.4686 zhi=-1.0000 top=265 bot=872 L=607 cols=12,62 gain=0.65/0.65 find_ms=2.4 meas_ms=0.34"
+      },
+      "src": "deltias_slapping.jpg",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.05,
+        "e_zlo_px": 0.62,
+        "e_zhi_px": 937.0,
+        "e_top": 1.0,
+        "e_bot": 1.0,
+        "e_xc": 0.5,
+        "e_w": 0.02,
+        "tol_needle_px": 3.65,
+        "tol_zone_px": 7.31,
+        "fail": "zone_hi"
+      },
+      "description": {
+        "scale": 1.0,
+        "crop": [
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "chan_gain": [
+          0.92,
+          0.82,
+          0.91
+        ],
+        "gain": 0.56,
+        "offset": -11.8,
+        "gamma": 1.0,
+        "contrast": 1.41,
+        "noise_sigma": 5.1
+      }
+    },
+    {
+      "file": "00125__G2__deltias_slapping.jpg.raw",
+      "native": "00125__G2__deltias_slapping.jpg.raw NOTFOUND gain=0.84 find_ms=0.1",
+      "result": {
+        "found": false
+      },
+      "src": "deltias_slapping.jpg",
+      "ok": false,
+      "detail": {
+        "fail": "not_found"
+      },
+      "description": {
+        "scale": 0.687,
+        "crop": [
+          1024,
+          122,
+          1091,
+          625
+        ],
+        "hue_shift": -6,
+        "gain": 0.59,
+        "offset": 32.0,
+        "gamma": 1.24,
+        "contrast": 1.0,
+        "blur_sigma": 1.36,
+        "noise_sigma": 12.8,
+        "impulse": 94,
+        "jpeg_q": 46
+      }
+    },
+    {
+      "file": "00126__G2__deltias_slapping.jpg.raw",
+      "native": "00126__G2__deltias_slapping.jpg.raw VERT box=36,71,186,645 needle=0.5234 zlo=0.4665 zhi=-1.0000 top=186 bot=610 L=424 cols=12,47 gain=0.97/0.97 find_ms=0.2 meas_ms=0.26",
+      "result": {
+        "found": true,
+        "bar_x0": 36.0,
+        "bar_x1": 71.0,
+        "bar_y0": 186.0,
+        "bar_y1": 610.0,
+        "needle_pos": 0.5234,
+        "zone_lo": 0.4665,
+        "zone_hi": -1.0,
+        "_native": "00126__G2__deltias_slapping.jpg.raw VERT box=36,71,186,645 needle=0.5234 zlo=0.4665 zhi=-1.0000 top=186 bot=610 L=424 cols=12,47 gain=0.97/0.97 find_ms=0.2 meas_ms=0.26"
+      },
+      "src": "deltias_slapping.jpg",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.19,
+        "e_zlo_px": 1.47,
+        "e_zhi_px": 654.73,
+        "e_top": 1.44,
+        "e_bot": 0.01,
+        "e_xc": 0.25,
+        "e_w": 0.009,
+        "tol_needle_px": 2.55,
+        "tol_zone_px": 5.11,
+        "fail": "zone_hi"
+      },
+      "description": {
+        "scale": 0.699,
+        "crop": [
+          1024,
+          0,
+          1155,
+          755
+        ],
+        "chan_gain": [
+          1.05,
+          1.19,
+          1.02
+        ],
+        "gain": 0.75,
+        "offset": 0.0,
+        "gamma": 1.0,
+        "contrast": 1.0,
+        "blur_sigma": 0.52,
+        "motion_blur": 2,
+        "jpeg_q": 55
+      }
+    },
+    {
+      "file": "00127__G2__deltias_slapping.jpg.raw",
+      "native": "00127__G2__deltias_slapping.jpg.raw VERT box=124,173,268,869 needle=0.5239 zlo=0.4702 zhi=-1.0000 top=265 bot=872 L=607 cols=11,61 gain=1.00/0.69 find_ms=0.6 meas_ms=0.58",
+      "result": {
+        "found": true,
+        "bar_x0": 124.0,
+        "bar_x1": 173.0,
+        "bar_y0": 265.0,
+        "bar_y1": 872.0,
+        "needle_pos": 0.5239,
+        "zone_lo": 0.4702,
+        "zone_hi": -1.0,
+        "_native": "00127__G2__deltias_slapping.jpg.raw VERT box=124,173,268,869 needle=0.5239 zlo=0.4702 zhi=-1.0000 top=265 bot=872 L=607 cols=11,61 gain=1.00/0.69 find_ms=0.6 meas_ms=0.58"
+      },
+      "src": "deltias_slapping.jpg",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.05,
+        "e_zlo_px": 0.35,
+        "e_zhi_px": 937.0,
+        "e_top": 1.0,
+        "e_bot": 1.0,
+        "e_xc": 0.5,
+        "e_w": 0.02,
+        "tol_needle_px": 3.65,
+        "tol_zone_px": 7.31,
+        "fail": "zone_hi"
+      },
+      "description": {
+        "scale": 1.0,
+        "crop": [
+          1393,
+          0,
+          1773,
+          1080
+        ],
+        "chan_gain": [
+          0.98,
+          0.94,
+          0.9
+        ],
+        "hue_shift": -1,
+        "gain": 0.74,
+        "offset": -15.9,
+        "gamma": 1.0,
+        "contrast": 1.0,
+        "blur_sigma": 0.49,
+        "noise_sigma": 1.3,
+        "occluders": [
+          [
+            260,
+            177,
+            111,
+            78
+          ]
+        ],
+        "jpeg_q": 46
+      }
+    },
+    {
+      "file": "00128__G2__deltias_slapping.jpg.raw",
+      "native": "00128__G2__deltias_slapping.jpg.raw VERT box=178,229,266,927 needle=0.5238 zlo=0.4802 zhi=-1.0000 top=266 bot=878 L=612 cols=11,61 gain=1.00/1.00 find_ms=0.7 meas_ms=0.54",
+      "result": {
+        "found": true,
+        "bar_x0": 178.0,
+        "bar_x1": 229.0,
+        "bar_y0": 266.0,
+        "bar_y1": 878.0,
+        "needle_pos": 0.5238,
+        "zone_lo": 0.4802,
+        "zone_hi": -1.0,
+        "_native": "00128__G2__deltias_slapping.jpg.raw VERT box=178,229,266,927 needle=0.5238 zlo=0.4802 zhi=-1.0000 top=266 bot=878 L=612 cols=11,61 gain=1.00/1.00 find_ms=0.7 meas_ms=0.54"
+      },
+      "src": "deltias_slapping.jpg",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.02,
+        "e_zlo_px": 6.48,
+        "e_zhi_px": 942.21,
+        "e_top": 0.53,
+        "e_bot": 0.14,
+        "e_xc": 1.67,
+        "e_w": 0.014,
+        "tol_needle_px": 3.67,
+        "tol_zone_px": 7.35,
+        "fail": "zone_hi"
+      },
+      "description": {
+        "scale": 1.006,
+        "crop": [
+          1348,
+          0,
+          1727,
+          1086
+        ],
+        "chan_gain": [
+          0.95,
+          0.84,
+          1.16
+        ],
+        "gain": 0.76,
+        "offset": 18.7,
+        "gamma": 1.0,
+        "contrast": 1.0,
+        "blur_sigma": 1.4,
+        "noise_sigma": 6.7
+      }
+    },
+    {
+      "file": "00129__G2__deltias_slapping.jpg.raw",
+      "native": "00129__G2__deltias_slapping.jpg.raw VERT box=1220,1259,214,701 needle=0.5247 zlo=0.4684 zhi=-1.0000 top=213 bot=701 L=488 cols=11,51 gain=1.00/1.00 find_ms=1.9 meas_ms=0.34",
+      "result": {
+        "found": true,
+        "bar_x0": 1220.0,
+        "bar_x1": 1259.0,
+        "bar_y0": 213.0,
+        "bar_y1": 701.0,
+        "needle_pos": 0.5247,
+        "zone_lo": 0.4684,
+        "zone_hi": -1.0,
+        "_native": "00129__G2__deltias_slapping.jpg.raw VERT box=1220,1259,214,701 needle=0.5247 zlo=0.4684 zhi=-1.0000 top=213 bot=701 L=488 cols=11,51 gain=1.00/1.00 find_ms=1.9 meas_ms=0.34"
+      },
+      "src": "deltias_slapping.jpg",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.42,
+        "e_zlo_px": 0.69,
+        "e_zhi_px": 753.74,
+        "e_top": 0.58,
+        "e_bot": 1.25,
+        "e_xc": 0.38,
+        "e_w": 0.025,
+        "tol_needle_px": 2.94,
+        "tol_zone_px": 5.88,
+        "fail": "zone_hi"
+      },
+      "description": {
+        "scale": 0.804,
+        "crop": [
+          0,
+          0,
+          1544,
+          869
+        ],
+        "gain": 1.35,
+        "offset": -11.9,
+        "gamma": 1.65,
+        "contrast": 1.15,
+        "blur_sigma": 0.88
+      }
+    },
+    {
+      "file": "00130__G2__deltias_slapping.jpg.raw",
+      "native": "00130__G2__deltias_slapping.jpg.raw VERT box=196,237,206,715 needle=0.5237 zlo=0.4762 zhi=-1.0000 top=205 bot=678 L=473 cols=12,51 gain=1.00/1.00 find_ms=0.5 meas_ms=0.35",
+      "result": {
+        "found": true,
+        "bar_x0": 196.0,
+        "bar_x1": 237.0,
+        "bar_y0": 205.0,
+        "bar_y1": 678.0,
+        "needle_pos": 0.5237,
+        "zone_lo": 0.4762,
+        "zone_hi": -1.0,
+        "_native": "00130__G2__deltias_slapping.jpg.raw VERT box=196,237,206,715 needle=0.5237 zlo=0.4762 zhi=-1.0000 top=205 bot=678 L=473 cols=12,51 gain=1.00/1.00 find_ms=0.5 meas_ms=0.35"
+      },
+      "src": "deltias_slapping.jpg",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.06,
+        "e_zlo_px": 3.01,
+        "e_zhi_px": 727.69,
+        "e_top": 0.09,
+        "e_bot": 0.03,
+        "e_xc": 0.93,
+        "e_w": 0.06,
+        "tol_needle_px": 2.84,
+        "tol_zone_px": 5.67,
+        "fail": "zone_hi"
+      },
+      "description": {
+        "scale": 0.777,
+        "crop": [
+          981,
+          0,
+          1316,
+          839
+        ],
+        "chan_gain": [
+          0.97,
+          0.86,
+          1.08
+        ],
+        "gain": 0.89,
+        "offset": 9.4,
+        "gamma": 1.0,
+        "contrast": 1.0,
+        "blur_sigma": 0.78,
+        "jpeg_q": 77
+      }
+    },
+    {
+      "file": "00131__G2__deltias_slapping.jpg.raw",
+      "native": "00131__G2__deltias_slapping.jpg.raw NOTFOUND gain=1.00 find_ms=3.6",
+      "result": {
+        "found": false
+      },
+      "src": "deltias_slapping.jpg",
+      "ok": false,
+      "detail": {
+        "fail": "not_found"
+      },
+      "description": {
+        "scale": 0.674,
+        "crop": [
+          0,
+          0,
+          1295,
+          728
+        ],
+        "chan_gain": [
+          0.97,
+          0.88,
+          1.02
+        ],
+        "hue_shift": 5,
+        "gain": 1.41,
+        "offset": 20.7,
+        "gamma": 0.56,
+        "contrast": 0.87,
+        "blur_sigma": 0.75,
+        "noise_sigma": 10.4,
+        "jpeg_q": 75
+      }
+    },
+    {
+      "file": "00132__G2__deltias_slapping.jpg.raw",
+      "native": "00132__G2__deltias_slapping.jpg.raw NOTFOUND gain=0.84 find_ms=0.3",
+      "result": {
+        "found": false
+      },
+      "src": "deltias_slapping.jpg",
+      "ok": false,
+      "detail": {
+        "fail": "not_found"
+      },
+      "description": {
+        "scale": 0.975,
+        "crop": [
+          1459,
+          232,
+          1566,
+          919
+        ],
+        "hue_shift": 4,
+        "gain": 1.0,
+        "offset": 0.0,
+        "gamma": 1.78,
+        "contrast": 0.55,
+        "blur_sigma": 1.99,
+        "noise_sigma": 1.7
+      }
+    },
+    {
+      "file": "00133__G2__itemlevel_slap.png.raw",
+      "native": "00133__G2__itemlevel_slap.png.raw VERT box=38,49,26,177 needle=0.5947 zlo=0.5558 zhi=-1.0000 top=25 bot=177 L=152 cols=11,23 gain=1.00/1.00 find_ms=0.0 meas_ms=0.06",
+      "result": {
+        "found": true,
+        "bar_x0": 38.0,
+        "bar_x1": 49.0,
+        "bar_y0": 25.0,
+        "bar_y1": 177.0,
+        "needle_pos": 0.5947,
+        "zone_lo": 0.5558,
+        "zone_hi": -1.0,
+        "_native": "00133__G2__itemlevel_slap.png.raw VERT box=38,49,26,177 needle=0.5947 zlo=0.5558 zhi=-1.0000 top=25 bot=177 L=152 cols=11,23 gain=1.00/1.00 find_ms=0.0 meas_ms=0.06"
+      },
+      "src": "itemlevel_slap.png",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.05,
+        "e_zlo_px": 0.58,
+        "e_zhi_px": 243.73,
+        "e_top": 0.61,
+        "e_bot": 0.12,
+        "e_xc": 0.6,
+        "e_w": 0.085,
+        "tol_needle_px": 1.5,
+        "tol_zone_px": 2.5,
+        "fail": "zone_hi"
+      },
+      "description": {
+        "scale": 0.354,
+        "crop": [
+          336,
+          23,
+          454,
+          208
+        ],
+        "gain": 1.0,
+        "offset": -40.5,
+        "gamma": 0.71,
+        "contrast": 1.28,
+        "motion_blur": 2,
+        "noise_sigma": 7.5,
+        "jpeg_q": 53
+      }
+    },
+    {
+      "file": "00134__G2__itemlevel_slap.png.raw",
+      "native": "00134__G2__itemlevel_slap.png.raw NOTFOUND gain=1.00 find_ms=0.0",
+      "result": {
+        "found": false
+      },
+      "src": "itemlevel_slap.png",
+      "ok": false,
+      "detail": {
+        "fail": "not_found"
+      },
+      "description": {
+        "scale": 0.371,
+        "crop": [
+          380,
+          40,
+          433,
+          228
+        ],
+        "chan_gain": [
+          0.81,
+          1.08,
+          0.92
+        ],
+        "gain": 1.57,
+        "offset": -3.5,
+        "gamma": 0.85,
+        "contrast": 0.9,
+        "blur_sigma": 0.48,
+        "impulse": 70,
+        "jpeg_q": 65
+      }
+    },
+    {
+      "file": "00135__G2__itemlevel_slap.png.raw",
+      "native": "00135__G2__itemlevel_slap.png.raw VERT box=814,841,104,439 needle=0.5944 zlo=0.5543 zhi=-1.0000 top=103 bot=438 L=335 cols=11,39 gain=1.00/1.00 find_ms=0.7 meas_ms=0.18",
+      "result": {
+        "found": true,
+        "bar_x0": 814.0,
+        "bar_x1": 841.0,
+        "bar_y0": 103.0,
+        "bar_y1": 438.0,
+        "needle_pos": 0.5944,
+        "zone_lo": 0.5543,
+        "zone_hi": -1.0,
+        "_native": "00135__G2__itemlevel_slap.png.raw VERT box=814,841,104,439 needle=0.5944 zlo=0.5543 zhi=-1.0000 top=103 bot=438 L=335 cols=11,39 gain=1.00/1.00 find_ms=0.7 meas_ms=0.18"
+      },
+      "src": "itemlevel_slap.png",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.13,
+        "e_zlo_px": 1.43,
+        "e_zhi_px": 533.82,
+        "e_top": 0.56,
+        "e_bot": 0.01,
+        "e_xc": 0.68,
+        "e_w": 0.021,
+        "tol_needle_px": 2.01,
+        "tol_zone_px": 4.01,
+        "fail": "zone_hi"
+      },
+      "description": {
+        "scale": 0.773,
+        "crop": [
+          0,
+          0,
+          990,
+          507
+        ],
+        "gain": 1.43,
+        "offset": 0.0,
+        "gamma": 1.0,
+        "contrast": 1.0,
+        "noise_sigma": 5.1,
+        "jpeg_q": 50
+      }
+    },
+    {
+      "file": "00136__G2__itemlevel_slap.png.raw",
+      "native": "00136__G2__itemlevel_slap.png.raw VERT box=18,57,28,481 needle=0.5974 zlo=0.5567 zhi=-1.0000 top=29 bot=479 L=450 cols=13,49 gain=0.69/1.00 find_ms=0.1 meas_ms=0.27",
+      "result": {
+        "found": true,
+        "bar_x0": 18.0,
+        "bar_x1": 57.0,
+        "bar_y0": 29.0,
+        "bar_y1": 479.0,
+        "needle_pos": 0.5974,
+        "zone_lo": 0.5567,
+        "zone_hi": -1.0,
+        "_native": "00136__G2__itemlevel_slap.png.raw VERT box=18,57,28,481 needle=0.5974 zlo=0.5567 zhi=-1.0000 top=29 bot=479 L=450 cols=13,49 gain=0.69/1.00 find_ms=0.1 meas_ms=0.27"
+      },
+      "src": "itemlevel_slap.png",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 1.57,
+        "e_zlo_px": 3.23,
+        "e_zhi_px": 725.81,
+        "e_top": 1.26,
+        "e_bot": 3.57,
+        "e_xc": 1.02,
+        "e_w": 0.03,
+        "tol_needle_px": 2.73,
+        "tol_zone_px": 5.46,
+        "fail": "zone_hi"
+      },
+      "description": {
+        "scale": 1.05,
+        "crop": [
+          1087,
+          113,
+          1182,
+          658
+        ],
+        "chan_gain": [
+          1.18,
+          0.94,
+          1.01
+        ],
+        "gain": 0.63,
+        "offset": 1.9,
+        "gamma": 1.0,
+        "contrast": 1.0,
+        "blur_sigma": 1.45,
+        "impulse": 467
+      }
+    },
+    {
+      "file": "00137__G2__itemlevel_slap.png.raw",
+      "native": "00137__G2__itemlevel_slap.png.raw VERT box=86,123,138,553 needle=0.6108 zlo=0.5618 zhi=-1.0000 top=137 bot=553 L=416 cols=14,47 gain=0.82/0.86 find_ms=0.4 meas_ms=0.29",
+      "result": {
+        "found": true,
+        "bar_x0": 86.0,
+        "bar_x1": 123.0,
+        "bar_y0": 137.0,
+        "bar_y1": 553.0,
+        "needle_pos": 0.6108,
+        "zone_lo": 0.5618,
+        "zone_hi": -1.0,
+        "_native": "00137__G2__itemlevel_slap.png.raw VERT box=86,123,138,553 needle=0.6108 zlo=0.5618 zhi=-1.0000 top=137 bot=553 L=416 cols=14,47 gain=0.82/0.86 find_ms=0.4 meas_ms=0.29"
+      },
+      "src": "itemlevel_slap.png",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 7.3,
+        "e_zlo_px": 5.26,
+        "e_zhi_px": 691.0,
+        "e_top": 3.0,
+        "e_bot": 14.0,
+        "e_xc": 0.5,
+        "e_w": 0.027,
+        "tol_needle_px": 2.6,
+        "tol_zone_px": 5.2,
+        "fail": "needle+zone_lo+zone_hi+bar_y"
+      },
+      "description": {
+        "scale": 1.0,
+        "crop": [
+          966,
+          0,
+          1263,
+          656
+        ],
+        "chan_gain": [
+          0.98,
+          1.2,
+          0.84
+        ],
+        "gain": 0.78,
+        "offset": 0.0,
+        "gamma": 1.0,
+        "contrast": 0.62,
+        "blur_sigma": 1.41,
+        "noise_sigma": 12.9,
+        "jpeg_q": 71
+      }
+    },
+    {
+      "file": "00138__G2__itemlevel_slap.png.raw",
+      "native": "00138__G2__itemlevel_slap.png.raw VERT box=54,91,132,563 needle=0.5935 zlo=0.5534 zhi=-1.0000 top=131 bot=564 L=433 cols=12,48 gain=1.00/1.00 find_ms=0.2 meas_ms=0.30",
+      "result": {
+        "found": true,
+        "bar_x0": 54.0,
+        "bar_x1": 91.0,
+        "bar_y0": 131.0,
+        "bar_y1": 564.0,
+        "needle_pos": 0.5935,
+        "zone_lo": 0.5534,
+        "zone_hi": -1.0,
+        "_native": "00138__G2__itemlevel_slap.png.raw VERT box=54,91,132,563 needle=0.5935 zlo=0.5534 zhi=-1.0000 top=131 bot=564 L=433 cols=12,48 gain=1.00/1.00 find_ms=0.2 meas_ms=0.30"
+      },
+      "src": "itemlevel_slap.png",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.19,
+        "e_zlo_px": 1.62,
+        "e_zhi_px": 691.0,
+        "e_top": 0.0,
+        "e_bot": 0.0,
+        "e_xc": 0.5,
+        "e_w": 0.027,
+        "tol_needle_px": 2.6,
+        "tol_zone_px": 5.2,
+        "fail": "zone_hi"
+      },
+      "description": {
+        "scale": 1.0,
+        "crop": [
+          998,
+          3,
+          1138,
+          656
+        ],
+        "gain": 1.0,
+        "offset": 0.0,
+        "gamma": 1.0,
+        "contrast": 0.91,
+        "blur_sigma": 0.44,
+        "impulse": 412,
+        "jpeg_q": 93
+      }
+    },
+    {
+      "file": "00139__G2__itemlevel_slap.png.raw",
+      "native": "00139__G2__itemlevel_slap.png.raw VERT box=502,519,64,269 needle=0.5934 zlo=0.5496 zhi=-1.0000 top=64 bot=269 L=205 cols=11,28 gain=0.80/0.82 find_ms=0.3 meas_ms=0.09",
+      "result": {
+        "found": true,
+        "bar_x0": 502.0,
+        "bar_x1": 519.0,
+        "bar_y0": 64.0,
+        "bar_y1": 269.0,
+        "needle_pos": 0.5934,
+        "zone_lo": 0.5496,
+        "zone_hi": -1.0,
+        "_native": "00139__G2__itemlevel_slap.png.raw VERT box=502,519,64,269 needle=0.5934 zlo=0.5496 zhi=-1.0000 top=64 bot=269 L=205 cols=11,28 gain=0.80/0.82 find_ms=0.3 meas_ms=0.09"
+      },
+      "src": "itemlevel_slap.png",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.16,
+        "e_zlo_px": 0.3,
+        "e_zhi_px": 328.12,
+        "e_top": 0.27,
+        "e_bot": 0.15,
+        "e_xc": 1.24,
+        "e_w": 0.022,
+        "tol_needle_px": 1.5,
+        "tol_zone_px": 2.5,
+        "fail": "zone_hi"
+      },
+      "description": {
+        "scale": 0.476,
+        "crop": [
+          0,
+          0,
+          610,
+          312
+        ],
+        "hue_shift": 6,
+        "gain": 0.8,
+        "offset": 0.0,
+        "gamma": 1.0,
+        "contrast": 0.88,
+        "blur_sigma": 0.33,
+        "occluders": [
+          [
+            302,
+            77,
+            137,
+            55
+          ],
+          [
+            297,
+            38,
+            160,
+            89
+          ],
+          [
+            285,
+            223,
+            70,
+            41
+          ]
+        ],
+        "jpeg_q": 65
+      }
+    },
+    {
+      "file": "00140__G2__itemlevel_slap.png.raw",
+      "native": "00140__G2__itemlevel_slap.png.raw VERT box=164,199,134,567 needle=0.5953 zlo=0.5525 zhi=-1.0000 top=134 bot=566 L=432 cols=12,47 gain=1.00/1.00 find_ms=0.4 meas_ms=0.31",
+      "result": {
+        "found": true,
+        "bar_x0": 164.0,
+        "bar_x1": 199.0,
+        "bar_y0": 134.0,
+        "bar_y1": 566.0,
+        "needle_pos": 0.5953,
+        "zone_lo": 0.5525,
+        "zone_hi": -1.0,
+        "_native": "00140__G2__itemlevel_slap.png.raw VERT box=164,199,134,567 needle=0.5953 zlo=0.5525 zhi=-1.0000 top=134 bot=566 L=432 cols=12,47 gain=1.00/1.00 find_ms=0.4 meas_ms=0.31"
+      },
+      "src": "itemlevel_slap.png",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.58,
+        "e_zlo_px": 1.23,
+        "e_zhi_px": 691.0,
+        "e_top": 0.0,
+        "e_bot": 1.0,
+        "e_xc": 0.5,
+        "e_w": 0.027,
+        "tol_needle_px": 2.6,
+        "tol_zone_px": 5.2,
+        "fail": "zone_hi"
+      },
+      "description": {
+        "scale": 1.0,
+        "crop": [
+          889,
+          0,
+          1243,
+          656
+        ],
+        "chan_gain": [
+          0.93,
+          1.18,
+          0.91
+        ],
+        "hue_shift": 0,
+        "gain": 1.0,
+        "offset": 16.8,
+        "gamma": 1.0,
+        "contrast": 1.46,
+        "noise_sigma": 12.1,
+        "impulse": 1632,
+        "jpeg_q": 91
+      }
+    },
+    {
+      "file": "00141__G2__itemlevel_slap.png.raw",
+      "native": "00141__G2__itemlevel_slap.png.raw VERT box=210,259,184,771 needle=0.5937 zlo=0.5528 zhi=-1.0000 top=183 bot=770 L=587 cols=13,60 gain=0.91/0.94 find_ms=0.8 meas_ms=0.55",
+      "result": {
+        "found": true,
+        "bar_x0": 210.0,
+        "bar_x1": 259.0,
+        "bar_y0": 183.0,
+        "bar_y1": 770.0,
+        "needle_pos": 0.5937,
+        "zone_lo": 0.5528,
+        "zone_hi": -1.0,
+        "_native": "00141__G2__itemlevel_slap.png.raw VERT box=210,259,184,771 needle=0.5937 zlo=0.5528 zhi=-1.0000 top=183 bot=770 L=587 cols=13,60 gain=0.91/0.94 find_ms=0.8 meas_ms=0.55"
+      },
+      "src": "itemlevel_slap.png",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.11,
+        "e_zlo_px": 2.05,
+        "e_zhi_px": 938.9,
+        "e_top": 1.0,
+        "e_bot": 0.48,
+        "e_xc": 0.93,
+        "e_w": 0.005,
+        "tol_needle_px": 3.53,
+        "tol_zone_px": 7.06,
+        "fail": "zone_hi"
+      },
+      "description": {
+        "scale": 1.358,
+        "crop": [
+          1220,
+          0,
+          1731,
+          891
+        ],
+        "gain": 1.04,
+        "offset": -2.4,
+        "gamma": 1.0,
+        "contrast": 0.61,
+        "noise_sigma": 13.9,
+        "jpeg_q": 40
+      }
+    },
+    {
+      "file": "00142__G2__itemlevel_slap.png.raw",
+      "native": "00142__G2__itemlevel_slap.png.raw VERT box=200,235,136,563 needle=0.5938 zlo=-1.0000 zhi=-1.0000 top=135 bot=565 L=430 cols=11,46 gain=0.80/0.81 find_ms=0.3 meas_ms=0.30",
+      "result": {
+        "found": true,
+        "bar_x0": 200.0,
+        "bar_x1": 235.0,
+        "bar_y0": 135.0,
+        "bar_y1": 565.0,
+        "needle_pos": 0.5938,
+        "zone_lo": -1.0,
+        "zone_hi": -1.0,
+        "_native": "00142__G2__itemlevel_slap.png.raw VERT box=200,235,136,563 needle=0.5938 zlo=-1.0000 zhi=-1.0000 top=135 bot=565 L=430 cols=11,46 gain=0.80/0.81 find_ms=0.3 meas_ms=0.30"
+      },
+      "src": "itemlevel_slap.png",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.06,
+        "e_zlo_px": 671.0,
+        "e_zhi_px": 691.0,
+        "e_top": 1.0,
+        "e_bot": 2.0,
+        "e_xc": 1.5,
+        "e_w": 0.027,
+        "tol_needle_px": 2.6,
+        "tol_zone_px": 5.2,
+        "fail": "zone_lo+zone_hi"
+      },
+      "description": {
+        "scale": 1.0,
+        "crop": [
+          854,
+          0,
+          1198,
+          656
+        ],
+        "chan_gain": [
+          1.2,
+          0.84,
+          1.13
+        ],
+        "hue_shift": -6,
+        "gain": 0.56,
+        "offset": 0.0,
+        "gamma": 1.19,
+        "contrast": 1.37,
+        "noise_sigma": 1.1,
+        "jpeg_q": 61
+      }
+    },
+    {
+      "file": "00143__G2__itemlevel_slap.png.raw",
+      "native": "00143__G2__itemlevel_slap.png.raw VERT box=648,667,86,333 needle=0.5954 zlo=0.5532 zhi=-1.0000 top=84 bot=346 L=262 cols=11,32 gain=0.91/0.67 find_ms=0.5 meas_ms=0.12",
+      "result": {
+        "found": true,
+        "bar_x0": 648.0,
+        "bar_x1": 667.0,
+        "bar_y0": 84.0,
+        "bar_y1": 346.0,
+        "needle_pos": 0.5954,
+        "zone_lo": 0.5532,
+        "zone_hi": -1.0,
+        "_native": "00143__G2__itemlevel_slap.png.raw VERT box=648,667,86,333 needle=0.5954 zlo=0.5532 zhi=-1.0000 top=84 bot=346 L=262 cols=11,32 gain=0.91/0.67 find_ms=0.5 meas_ms=0.12"
+      },
+      "src": "itemlevel_slap.png",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.35,
+        "e_zlo_px": 0.73,
+        "e_zhi_px": 424.12,
+        "e_top": 1.68,
+        "e_bot": 1.94,
+        "e_xc": 0.32,
+        "e_w": 0.12,
+        "tol_needle_px": 1.59,
+        "tol_zone_px": 3.19,
+        "fail": "zone_hi"
+      },
+      "description": {
+        "scale": 0.614,
+        "crop": [
+          0,
+          0,
+          787,
+          403
+        ],
+        "chan_gain": [
+          1.12,
+          1.11,
+          0.82
+        ],
+        "hue_shift": -3,
+        "gain": 0.67,
+        "offset": -10.7,
+        "gamma": 1.0,
+        "contrast": 0.81,
+        "blur_sigma": 0.76,
+        "occluders": [
+          [
+            375,
+            128,
+            102,
+            77
+          ]
+        ],
+        "jpeg_q": 64
+      }
+    },
+    {
+      "file": "00144__G2__itemlevel_slap.png.raw",
+      "native": "00144__G2__itemlevel_slap.png.raw VERT box=272,307,148,539 needle=0.6247 zlo=0.5793 zhi=-1.0000 top=146 bot=539 L=393 cols=13,46 gain=0.92/0.97 find_ms=0.5 meas_ms=0.28",
+      "result": {
+        "found": true,
+        "bar_x0": 272.0,
+        "bar_x1": 307.0,
+        "bar_y0": 146.0,
+        "bar_y1": 539.0,
+        "needle_pos": 0.6247,
+        "zone_lo": 0.5793,
+        "zone_hi": -1.0,
+        "_native": "00144__G2__itemlevel_slap.png.raw VERT box=272,307,148,539 needle=0.6247 zlo=0.5793 zhi=-1.0000 top=146 bot=539 L=393 cols=13,46 gain=0.92/0.97 find_ms=0.5 meas_ms=0.28"
+      },
+      "src": "itemlevel_slap.png",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 13.32,
+        "e_zlo_px": 12.84,
+        "e_zhi_px": 691.0,
+        "e_top": 12.0,
+        "e_bot": 28.0,
+        "e_xc": 0.5,
+        "e_w": 0.027,
+        "tol_needle_px": 2.6,
+        "tol_zone_px": 5.2,
+        "fail": "needle+zone_lo+zone_hi+bar_y"
+      },
+      "description": {
+        "scale": 1.0,
+        "crop": [
+          781,
+          0,
+          1244,
+          656
+        ],
+        "chan_gain": [
+          1.14,
+          1.1,
+          0.84
+        ],
+        "hue_shift": -6,
+        "gain": 0.85,
+        "offset": -36.9,
+        "gamma": 1.45,
+        "contrast": 1.18,
+        "blur_sigma": 0.95,
+        "motion_blur": 2,
+        "noise_sigma": 9.0,
+        "impulse": 1721,
+        "jpeg_q": 87
+      }
+    },
+    {
+      "file": "00145__G2__yt_EbJdNBxwwec.jpg.raw",
+      "native": "00145__G2__yt_EbJdNBxwwec.jpg.raw NOTFOUND gain=1.00 find_ms=2.6",
+      "result": {
+        "found": false
+      },
+      "src": "yt_EbJdNBxwwec.jpg",
+      "ok": false,
+      "detail": {
+        "fail": "not_found"
+      },
+      "description": {
+        "scale": 1.067,
+        "crop": [
+          0,
+          0,
+          1366,
+          768
+        ],
+        "hue_shift": -1,
+        "gain": 1.5,
+        "offset": -0.1,
+        "gamma": 1.0,
+        "contrast": 0.68,
+        "jpeg_q": 67
+      }
+    },
+    {
+      "file": "00146__G2__yt_EbJdNBxwwec.jpg.raw",
+      "native": "00146__G2__yt_EbJdNBxwwec.jpg.raw NOTFOUND gain=0.69 find_ms=0.7",
+      "result": {
+        "found": false
+      },
+      "src": "yt_EbJdNBxwwec.jpg",
+      "ok": false,
+      "detail": {
+        "fail": "not_found"
+      },
+      "description": {
+        "scale": 0.501,
+        "crop": [
+          0,
+          0,
+          642,
+          361
+        ],
+        "chan_gain": [
+          0.98,
+          0.9,
+          0.98
+        ],
+        "hue_shift": 2,
+        "gain": 0.75,
+        "offset": 13.0,
+        "gamma": 1.0,
+        "contrast": 0.51,
+        "blur_sigma": 0.24,
+        "noise_sigma": 5.1,
+        "jpeg_q": 43
+      }
+    },
+    {
+      "file": "00147__G2__yt_EbJdNBxwwec.jpg.raw",
+      "native": "00147__G2__yt_EbJdNBxwwec.jpg.raw VERT box=20,57,38,505 needle=0.3231 zlo=0.2510 zhi=0.5921 top=37 bot=505 L=468 cols=11,49 gain=1.00/1.00 find_ms=0.1 meas_ms=0.22",
+      "result": {
+        "found": true,
+        "bar_x0": 20.0,
+        "bar_x1": 57.0,
+        "bar_y0": 37.0,
+        "bar_y1": 505.0,
+        "needle_pos": 0.3231,
+        "zone_lo": 0.251,
+        "zone_hi": 0.5921,
+        "_native": "00147__G2__yt_EbJdNBxwwec.jpg.raw VERT box=20,57,38,505 needle=0.3231 zlo=0.2510 zhi=0.5921 top=37 bot=505 L=468 cols=11,49 gain=1.00/1.00 find_ms=0.1 meas_ms=0.22"
+      },
+      "src": "yt_EbJdNBxwwec.jpg",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.11,
+        "e_zlo_px": 0.53,
+        "e_zhi_px": 0.1,
+        "e_top": 0.0,
+        "e_bot": 0.0,
+        "e_xc": 1.0,
+        "e_w": 0.05,
+        "tol_needle_px": 2.81,
+        "tol_zone_px": 5.62
+      },
+      "description": {
+        "scale": 1.0,
+        "crop": [
+          1039,
+          93,
+          1129,
+          619
+        ],
+        "chan_gain": [
+          1.1,
+          0.85,
+          1.08
+        ],
+        "hue_shift": 0,
+        "gain": 1.0,
+        "offset": 0.0,
+        "gamma": 1.76,
+        "contrast": 1.38,
+        "noise_sigma": 6.5,
+        "jpeg_q": 81
+      }
+    },
+    {
+      "file": "00148__G2__yt_EbJdNBxwwec.jpg.raw",
+      "native": "00148__G2__yt_EbJdNBxwwec.jpg.raw VERT box=22,55,26,427 needle=0.3229 zlo=0.2527 zhi=0.5904 top=26 bot=428 L=402 cols=12,45 gain=1.00/1.00 find_ms=0.0 meas_ms=0.13",
+      "result": {
+        "found": true,
+        "bar_x0": 22.0,
+        "bar_x1": 55.0,
+        "bar_y0": 26.0,
+        "bar_y1": 428.0,
+        "needle_pos": 0.3229,
+        "zone_lo": 0.2527,
+        "zone_hi": 0.5904,
+        "_native": "00148__G2__yt_EbJdNBxwwec.jpg.raw VERT box=22,55,26,427 needle=0.3229 zlo=0.2527 zhi=0.5904 top=26 bot=428 L=402 cols=12,45 gain=1.00/1.00 find_ms=0.0 meas_ms=0.13"
+      },
+      "src": "yt_EbJdNBxwwec.jpg",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.04,
+        "e_zlo_px": 0.19,
+        "e_zhi_px": 0.68,
+        "e_top": 0.4,
+        "e_bot": 0.69,
+        "e_xc": 0.02,
+        "e_w": 0.008,
+        "tol_needle_px": 2.41,
+        "tol_zone_px": 4.81
+      },
+      "description": {
+        "scale": 0.857,
+        "crop": [
+          884,
+          85,
+          963,
+          536
+        ],
+        "chan_gain": [
+          0.96,
+          0.98,
+          0.98
+        ],
+        "gain": 1.01,
+        "offset": -0.9,
+        "gamma": 1.0,
+        "contrast": 1.0,
+        "impulse": 65
+      }
+    },
+    {
+      "file": "00149__G2__yt_EbJdNBxwwec.jpg.raw",
+      "native": "00149__G2__yt_EbJdNBxwwec.jpg.raw VERT box=28,81,46,679 needle=0.3239 zlo=0.2541 zhi=0.5877 top=45 bot=680 L=635 cols=14,63 gain=1.00/1.00 find_ms=0.1 meas_ms=0.34",
+      "result": {
+        "found": true,
+        "bar_x0": 28.0,
+        "bar_x1": 81.0,
+        "bar_y0": 45.0,
+        "bar_y1": 680.0,
+        "needle_pos": 0.3239,
+        "zone_lo": 0.2541,
+        "zone_hi": 0.5877,
+        "_native": "00149__G2__yt_EbJdNBxwwec.jpg.raw VERT box=28,81,46,679 needle=0.3239 zlo=0.2541 zhi=0.5877 top=45 bot=680 L=635 cols=14,63 gain=1.00/1.00 find_ms=0.1 meas_ms=0.34"
+      },
+      "src": "yt_EbJdNBxwwec.jpg",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.6,
+        "e_zlo_px": 1.34,
+        "e_zhi_px": 2.44,
+        "e_top": 0.4,
+        "e_bot": 0.81,
+        "e_xc": 0.48,
+        "e_w": 0.005,
+        "tol_needle_px": 3.81,
+        "tol_zone_px": 7.62
+      },
+      "description": {
+        "scale": 1.357,
+        "crop": [
+          1407,
+          131,
+          1521,
+          887
+        ],
+        "gain": 1.03,
+        "offset": 0.0,
+        "gamma": 0.72,
+        "contrast": 0.83,
+        "noise_sigma": 8.9,
+        "impulse": 827,
+        "occluders": [
+          [
+            107,
+            533,
+            7,
+            176
+          ]
+        ]
+      }
+    },
+    {
+      "file": "00150__G2__yt_EbJdNBxwwec.jpg.raw",
+      "native": "00150__G2__yt_EbJdNBxwwec.jpg.raw VERT box=242,269,92,423 needle=0.3238 zlo=0.2822 zhi=0.5636 top=92 bot=422 L=330 cols=11,38 gain=1.00/1.00 find_ms=0.2 meas_ms=0.11",
+      "result": {
+        "found": true,
+        "bar_x0": 242.0,
+        "bar_x1": 269.0,
+        "bar_y0": 92.0,
+        "bar_y1": 422.0,
+        "needle_pos": 0.3238,
+        "zone_lo": 0.2822,
+        "zone_hi": 0.5636,
+        "_native": "00150__G2__yt_EbJdNBxwwec.jpg.raw VERT box=242,269,92,423 needle=0.3238 zlo=0.2822 zhi=0.5636 top=92 bot=422 L=330 cols=11,38 gain=1.00/1.00 find_ms=0.2 meas_ms=0.11"
+      },
+      "src": "yt_EbJdNBxwwec.jpg",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.36,
+        "e_zlo_px": 9.84,
+        "e_zhi_px": 9.5,
+        "e_top": 0.28,
+        "e_bot": 0.37,
+        "e_xc": 1.21,
+        "e_w": 0.008,
+        "tol_needle_px": 1.98,
+        "tol_zone_px": 3.96,
+        "fail": "zone_lo+zone_hi"
+      },
+      "description": {
+        "scale": 0.706,
+        "crop": [
+          505,
+          0,
+          903,
+          508
+        ],
+        "hue_shift": -5,
+        "gain": 1.45,
+        "offset": -37.6,
+        "gamma": 1.23,
+        "contrast": 1.47,
+        "motion_blur": 2,
+        "noise_sigma": 3.2
+      }
+    },
+    {
+      "file": "00151__G2__yt_EbJdNBxwwec.jpg.raw",
+      "native": "00151__G2__yt_EbJdNBxwwec.jpg.raw VERT box=70,121,16,629 needle=0.3228 zlo=0.2562 zhi=0.5859 top=16 bot=628 L=612 cols=11,62 gain=1.00/1.00 find_ms=0.2 meas_ms=0.24",
+      "result": {
+        "found": true,
+        "bar_x0": 70.0,
+        "bar_x1": 121.0,
+        "bar_y0": 16.0,
+        "bar_y1": 628.0,
+        "needle_pos": 0.3228,
+        "zone_lo": 0.2562,
+        "zone_hi": 0.5859,
+        "_native": "00151__G2__yt_EbJdNBxwwec.jpg.raw VERT box=70,121,16,629 needle=0.3228 zlo=0.2562 zhi=0.5859 top=16 bot=628 L=612 cols=11,62 gain=1.00/1.00 find_ms=0.2 meas_ms=0.24"
+      },
+      "src": "yt_EbJdNBxwwec.jpg",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.09,
+        "e_zlo_px": 2.57,
+        "e_zhi_px": 3.48,
+        "e_top": 0.92,
+        "e_bot": 0.31,
+        "e_xc": 1.64,
+        "e_w": 0.007,
+        "tol_needle_px": 3.68,
+        "tol_zone_px": 7.35
+      },
+      "description": {
+        "scale": 1.308,
+        "crop": [
+          1315,
+          155,
+          1524,
+          811
+        ],
+        "gain": 1.54,
+        "offset": -14.1,
+        "gamma": 1.39,
+        "contrast": 0.78,
+        "blur_sigma": 0.94,
+        "noise_sigma": 3.9,
+        "jpeg_q": 90
+      }
+    },
+    {
+      "file": "00152__G2__yt_EbJdNBxwwec.jpg.raw",
+      "native": "00152__G2__yt_EbJdNBxwwec.jpg.raw VERT box=48,73,50,379 needle=0.3240 zlo=0.2529 zhi=0.5965 top=49 bot=379 L=330 cols=11,37 gain=0.76/0.77 find_ms=0.1 meas_ms=0.10",
+      "result": {
+        "found": true,
+        "bar_x0": 48.0,
+        "bar_x1": 73.0,
+        "bar_y0": 49.0,
+        "bar_y1": 379.0,
+        "needle_pos": 0.324,
+        "zone_lo": 0.2529,
+        "zone_hi": 0.5965,
+        "_native": "00152__G2__yt_EbJdNBxwwec.jpg.raw VERT box=48,73,50,379 needle=0.3240 zlo=0.2529 zhi=0.5965 top=49 bot=379 L=330 cols=11,37 gain=0.76/0.77 find_ms=0.1 meas_ms=0.10"
+      },
+      "src": "yt_EbJdNBxwwec.jpg",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.43,
+        "e_zlo_px": 0.18,
+        "e_zhi_px": 1.36,
+        "e_top": 0.08,
+        "e_bot": 1.29,
+        "e_xc": 0.69,
+        "e_w": 0.082,
+        "tol_needle_px": 1.99,
+        "tol_zone_px": 3.97
+      },
+      "description": {
+        "scale": 0.708,
+        "crop": [
+          702,
+          43,
+          792,
+          439
+        ],
+        "chan_gain": [
+          0.87,
+          0.84,
+          0.94
+        ],
+        "hue_shift": 0,
+        "gain": 0.74,
+        "offset": 0.0,
+        "gamma": 1.87,
+        "contrast": 0.95,
+        "blur_sigma": 0.91,
+        "noise_sigma": 6.4,
+        "jpeg_q": 56
+      }
+    },
+    {
+      "file": "00153__G2__yt_EbJdNBxwwec.jpg.raw",
+      "native": "00153__G2__yt_EbJdNBxwwec.jpg.raw VERT box=56,123,46,841 needle=0.3239 zlo=0.2473 zhi=0.5974 top=44 bot=841 L=797 cols=12,78 gain=1.00/1.00 find_ms=0.2 meas_ms=0.37",
+      "result": {
+        "found": true,
+        "bar_x0": 56.0,
+        "bar_x1": 123.0,
+        "bar_y0": 44.0,
+        "bar_y1": 841.0,
+        "needle_pos": 0.3239,
+        "zone_lo": 0.2473,
+        "zone_hi": 0.5974,
+        "_native": "00153__G2__yt_EbJdNBxwwec.jpg.raw VERT box=56,123,46,841 needle=0.3239 zlo=0.2473 zhi=0.5974 top=44 bot=841 L=797 cols=12,78 gain=1.00/1.00 find_ms=0.2 meas_ms=0.37"
+      },
+      "src": "yt_EbJdNBxwwec.jpg",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.7,
+        "e_zlo_px": 3.68,
+        "e_zhi_px": 4.82,
+        "e_top": 0.46,
+        "e_bot": 0.8,
+        "e_xc": 2.05,
+        "e_w": 0.003,
+        "tol_needle_px": 4.79,
+        "tol_zone_px": 9.58
+      },
+      "description": {
+        "scale": 1.704,
+        "crop": [
+          1748,
+          178,
+          1919,
+          1116
+        ],
+        "hue_shift": 1,
+        "gain": 0.91,
+        "offset": 1.2,
+        "gamma": 1.79,
+        "contrast": 1.12,
+        "noise_sigma": 3.6,
+        "jpeg_q": 59
+      }
+    },
+    {
+      "file": "00154__G2__yt_EbJdNBxwwec.jpg.raw",
+      "native": "00154__G2__yt_EbJdNBxwwec.jpg.raw VERT box=46,79,80,485 needle=0.3223 zlo=0.2553 zhi=0.5869 top=79 bot=484 L=405 cols=12,45 gain=0.82/0.82 find_ms=0.1 meas_ms=0.14",
+      "result": {
+        "found": true,
+        "bar_x0": 46.0,
+        "bar_x1": 79.0,
+        "bar_y0": 79.0,
+        "bar_y1": 484.0,
+        "needle_pos": 0.3223,
+        "zone_lo": 0.2553,
+        "zone_hi": 0.5869,
+        "_native": "00154__G2__yt_EbJdNBxwwec.jpg.raw VERT box=46,79,80,485 needle=0.3223 zlo=0.2553 zhi=0.5869 top=79 bot=484 L=405 cols=12,45 gain=0.82/0.82 find_ms=0.1 meas_ms=0.14"
+      },
+      "src": "yt_EbJdNBxwwec.jpg",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.2,
+        "e_zlo_px": 1.25,
+        "e_zhi_px": 2.1,
+        "e_top": 0.33,
+        "e_bot": 0.13,
+        "e_xc": 0.04,
+        "e_w": 0.02,
+        "tol_needle_px": 2.43,
+        "tol_zone_px": 4.87
+      },
+      "description": {
+        "scale": 0.867,
+        "crop": [
+          871,
+          34,
+          975,
+          542
+        ],
+        "chan_gain": [
+          1.19,
+          1.02,
+          1.1
+        ],
+        "hue_shift": 0,
+        "gain": 0.82,
+        "offset": -35.1,
+        "gamma": 0.83,
+        "contrast": 1.0,
+        "impulse": 362
+      }
+    },
+    {
+      "file": "00155__G2__yt_EbJdNBxwwec.jpg.raw",
+      "native": "00155__G2__yt_EbJdNBxwwec.jpg.raw VERT box=10,23,6,177 needle=0.3194 zlo=0.2481 zhi=0.5929 top=5 bot=177 L=172 cols=10,22 gain=0.75/0.74 find_ms=0.0 meas_ms=0.04",
+      "result": {
+        "found": true,
+        "bar_x0": 10.0,
+        "bar_x1": 23.0,
+        "bar_y0": 5.0,
+        "bar_y1": 177.0,
+        "needle_pos": 0.3194,
+        "zone_lo": 0.2481,
+        "zone_hi": 0.5929,
+        "_native": "00155__G2__yt_EbJdNBxwwec.jpg.raw VERT box=10,23,6,177 needle=0.3194 zlo=0.2481 zhi=0.5929 top=5 bot=177 L=172 cols=10,22 gain=0.75/0.74 find_ms=0.0 meas_ms=0.04"
+      },
+      "src": "yt_EbJdNBxwwec.jpg",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.49,
+        "e_zlo_px": 0.86,
+        "e_zhi_px": 0.19,
+        "e_top": 1.61,
+        "e_bot": 0.04,
+        "e_xc": 0.65,
+        "e_w": 0.061,
+        "tol_needle_px": 1.5,
+        "tol_zone_px": 2.5
+      },
+      "description": {
+        "scale": 0.372,
+        "crop": [
+          385,
+          45,
+          428,
+          227
+        ],
+        "chan_gain": [
+          1.0,
+          1.15,
+          1.02
+        ],
+        "gain": 0.48,
+        "offset": 20.7,
+        "gamma": 1.0,
+        "contrast": 1.0,
+        "blur_sigma": 0.17,
+        "motion_blur": 2,
+        "noise_sigma": 2.0,
+        "impulse": 53,
+        "jpeg_q": 76
+      }
+    },
+    {
+      "file": "00156__G2__yt_EbJdNBxwwec.jpg.raw",
+      "native": "00156__G2__yt_EbJdNBxwwec.jpg.raw NOTFOUND gain=0.89 find_ms=0.3",
+      "result": {
+        "found": false
+      },
+      "src": "yt_EbJdNBxwwec.jpg",
+      "ok": false,
+      "detail": {
+        "fail": "not_found"
+      },
+      "description": {
+        "scale": 0.507,
+        "crop": [
+          377,
+          0,
+          650,
+          365
+        ],
+        "gain": 0.74,
+        "offset": 14.1,
+        "gamma": 1.0,
+        "contrast": 1.0,
+        "blur_sigma": 0.59,
+        "jpeg_q": 36
+      }
+    },
+    {
+      "file": "00157__G2__yt_VfvcXpnss4k.jpg.raw",
+      "native": "00157__G2__yt_VfvcXpnss4k.jpg.raw VERT box=176,271,124,1117 needle=0.5428 zlo=0.5053 zhi=0.5818 top=122 bot=1118 L=996 cols=12,105 gain=1.00/1.00 find_ms=0.5 meas_ms=0.67",
+      "result": {
+        "found": true,
+        "bar_x0": 176.0,
+        "bar_x1": 271.0,
+        "bar_y0": 122.0,
+        "bar_y1": 1118.0,
+        "needle_pos": 0.5428,
+        "zone_lo": 0.5053,
+        "zone_hi": 0.5818,
+        "_native": "00157__G2__yt_VfvcXpnss4k.jpg.raw VERT box=176,271,124,1117 needle=0.5428 zlo=0.5053 zhi=0.5818 top=122 bot=1118 L=996 cols=12,105 gain=1.00/1.00 find_ms=0.5 meas_ms=0.67"
+      },
+      "src": "yt_VfvcXpnss4k.jpg",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.29,
+        "e_zlo_px": 0.56,
+        "e_zhi_px": 2.53,
+        "e_top": 0.88,
+        "e_bot": 1.27,
+        "e_xc": 0.39,
+        "e_w": 0.037,
+        "tol_needle_px": 5.96,
+        "tol_zone_px": 11.93
+      },
+      "description": {
+        "scale": 1.683,
+        "crop": [
+          1768,
+          0,
+          2143,
+          1212
+        ],
+        "chan_gain": [
+          0.84,
+          1.02,
+          0.81
+        ],
+        "hue_shift": -1,
+        "gain": 1.43,
+        "offset": -11.3,
+        "gamma": 1.0,
+        "contrast": 0.87,
+        "blur_sigma": 1.16
+      }
+    },
+    {
+      "file": "00158__G2__yt_VfvcXpnss4k.jpg.raw",
+      "native": "00158__G2__yt_VfvcXpnss4k.jpg.raw VERT box=742,777,48,425 needle=0.5432 zlo=0.5101 zhi=0.5784 top=47 bot=425 L=378 cols=12,47 gain=1.00/0.78 find_ms=0.4 meas_ms=0.14",
+      "result": {
+        "found": true,
+        "bar_x0": 742.0,
+        "bar_x1": 777.0,
+        "bar_y0": 47.0,
+        "bar_y1": 425.0,
+        "needle_pos": 0.5432,
+        "zone_lo": 0.5101,
+        "zone_hi": 0.5784,
+        "_native": "00158__G2__yt_VfvcXpnss4k.jpg.raw VERT box=742,777,48,425 needle=0.5432 zlo=0.5101 zhi=0.5784 top=47 bot=425 L=378 cols=12,47 gain=1.00/0.78 find_ms=0.4 meas_ms=0.14"
+      },
+      "src": "yt_VfvcXpnss4k.jpg",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.02,
+        "e_zlo_px": 1.72,
+        "e_zhi_px": 2.61,
+        "e_top": 0.16,
+        "e_bot": 0.07,
+        "e_xc": 0.03,
+        "e_w": 0.019,
+        "tol_needle_px": 2.27,
+        "tol_zone_px": 4.54
+      },
+      "description": {
+        "scale": 0.642,
+        "crop": [
+          0,
+          0,
+          822,
+          462
+        ],
+        "hue_shift": -5,
+        "gain": 1.0,
+        "offset": -37.8,
+        "gamma": 0.81,
+        "contrast": 0.65,
+        "impulse": 431,
+        "occluders": [
+          [
+            334,
+            32,
+            213,
+            128
+          ],
+          [
+            3,
+            329,
+            55,
+            65
+          ]
+        ],
+        "jpeg_q": 40
+      }
+    },
+    {
+      "file": "00159__G2__yt_VfvcXpnss4k.jpg.raw",
+      "native": "00159__G2__yt_VfvcXpnss4k.jpg.raw VERT box=60,113,76,661 needle=0.5424 zlo=0.4990 zhi=0.5867 top=74 bot=663 L=589 cols=11,65 gain=0.57/0.58 find_ms=0.1 meas_ms=0.28",
+      "result": {
+        "found": true,
+        "bar_x0": 60.0,
+        "bar_x1": 113.0,
+        "bar_y0": 74.0,
+        "bar_y1": 663.0,
+        "needle_pos": 0.5424,
+        "zone_lo": 0.499,
+        "zone_hi": 0.5867,
+        "_native": "00159__G2__yt_VfvcXpnss4k.jpg.raw VERT box=60,113,76,661 needle=0.5424 zlo=0.4990 zhi=0.5867 top=74 bot=663 L=589 cols=11,65 gain=0.57/0.58 find_ms=0.1 meas_ms=0.28"
+      },
+      "src": "yt_VfvcXpnss4k.jpg",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.42,
+        "e_zlo_px": 3.59,
+        "e_zhi_px": 1.15,
+        "e_top": 1.0,
+        "e_bot": 0.0,
+        "e_xc": 0.5,
+        "e_w": 0.018,
+        "tol_needle_px": 3.54,
+        "tol_zone_px": 7.08
+      },
+      "description": {
+        "scale": 1.0,
+        "crop": [
+          1097,
+          0,
+          1280,
+          720
+        ],
+        "chan_gain": [
+          0.91,
+          0.9,
+          0.94
+        ],
+        "gain": 0.66,
+        "offset": -16.9,
+        "gamma": 1.72,
+        "contrast": 0.86,
+        "noise_sigma": 5.3,
+        "jpeg_q": 37
+      }
+    },
+    {
+      "file": "00160__G2__yt_VfvcXpnss4k.jpg.raw",
+      "native": "00160__G2__yt_VfvcXpnss4k.jpg.raw VERT box=10,99,78,1023 needle=0.5425 zlo=0.4996 zhi=0.5859 top=77 bot=1025 L=948 cols=10,99 gain=1.00/1.00 find_ms=0.1 meas_ms=0.52",
+      "result": {
+        "found": true,
+        "bar_x0": 10.0,
+        "bar_x1": 99.0,
+        "bar_y0": 77.0,
+        "bar_y1": 1025.0,
+        "needle_pos": 0.5425,
+        "zone_lo": 0.4996,
+        "zone_hi": 0.5859,
+        "_native": "00160__G2__yt_VfvcXpnss4k.jpg.raw VERT box=10,99,78,1023 needle=0.5425 zlo=0.4996 zhi=0.5859 top=77 bot=1025 L=948 cols=10,99 gain=1.00/1.00 find_ms=0.1 meas_ms=0.52"
+      },
+      "src": "yt_VfvcXpnss4k.jpg",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.56,
+        "e_zlo_px": 4.89,
+        "e_zhi_px": 1.45,
+        "e_top": 0.1,
+        "e_bot": 0.83,
+        "e_xc": 0.15,
+        "e_w": 0.02,
+        "tol_needle_px": 5.68,
+        "tol_zone_px": 11.36
+      },
+      "description": {
+        "scale": 1.604,
+        "crop": [
+          1844,
+          40,
+          1956,
+          1112
+        ],
+        "chan_gain": [
+          1.07,
+          1.12,
+          0.91
+        ],
+        "hue_shift": 4,
+        "gain": 1.4,
+        "offset": 0.0,
+        "gamma": 1.56,
+        "contrast": 1.0,
+        "blur_sigma": 2.91,
+        "jpeg_q": 87
+      }
+    },
+    {
+      "file": "00161__G2__yt_VfvcXpnss4k.jpg.raw",
+      "native": "00161__G2__yt_VfvcXpnss4k.jpg.raw VERT box=774,811,50,443 needle=0.5439 zlo=0.5051 zhi=0.5843 top=48 bot=444 L=396 cols=12,48 gain=1.00/1.00 find_ms=0.4 meas_ms=0.17",
+      "result": {
+        "found": true,
+        "bar_x0": 774.0,
+        "bar_x1": 811.0,
+        "bar_y0": 48.0,
+        "bar_y1": 444.0,
+        "needle_pos": 0.5439,
+        "zone_lo": 0.5051,
+        "zone_hi": 0.5843,
+        "_native": "00161__G2__yt_VfvcXpnss4k.jpg.raw VERT box=774,811,50,443 needle=0.5439 zlo=0.5051 zhi=0.5843 top=48 bot=444 L=396 cols=12,48 gain=1.00/1.00 find_ms=0.4 meas_ms=0.17"
+      },
+      "src": "yt_VfvcXpnss4k.jpg",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.29,
+        "e_zlo_px": 0.16,
+        "e_zhi_px": 0.37,
+        "e_top": 0.87,
+        "e_bot": 0.49,
+        "e_xc": 0.61,
+        "e_w": 0.032,
+        "tol_needle_px": 2.37,
+        "tol_zone_px": 4.74
+      },
+      "description": {
+        "scale": 0.669,
+        "crop": [
+          0,
+          0,
+          857,
+          482
+        ],
+        "gain": 1.03,
+        "offset": 0.0,
+        "gamma": 0.98,
+        "contrast": 1.32,
+        "blur_sigma": 0.71,
+        "noise_sigma": 10.9,
+        "jpeg_q": 77
+      }
+    },
+    {
+      "file": "00162__G2__yt_VfvcXpnss4k.jpg.raw",
+      "native": "00162__G2__yt_VfvcXpnss4k.jpg.raw VERT box=56,91,48,431 needle=0.5417 zlo=0.5030 zhi=0.5839 top=48 bot=431 L=383 cols=12,47 gain=0.51/0.51 find_ms=0.1 meas_ms=0.18",
+      "result": {
+        "found": true,
+        "bar_x0": 56.0,
+        "bar_x1": 91.0,
+        "bar_y0": 48.0,
+        "bar_y1": 431.0,
+        "needle_pos": 0.5417,
+        "zone_lo": 0.503,
+        "zone_hi": 0.5839,
+        "_native": "00162__G2__yt_VfvcXpnss4k.jpg.raw VERT box=56,91,48,431 needle=0.5417 zlo=0.5030 zhi=0.5839 top=48 bot=431 L=383 cols=12,47 gain=0.51/0.51 find_ms=0.1 meas_ms=0.18"
+      },
+      "src": "yt_VfvcXpnss4k.jpg",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.56,
+        "e_zlo_px": 0.98,
+        "e_zhi_px": 0.53,
+        "e_top": 0.55,
+        "e_bot": 0.4,
+        "e_xc": 0.2,
+        "e_w": 0.006,
+        "tol_needle_px": 2.3,
+        "tol_zone_px": 4.6
+      },
+      "description": {
+        "scale": 0.65,
+        "crop": [
+          696,
+          0,
+          833,
+          468
+        ],
+        "gain": 0.51,
+        "offset": -17.3,
+        "gamma": 0.89,
+        "contrast": 1.0,
+        "blur_sigma": 0.46,
+        "noise_sigma": 5.2,
+        "jpeg_q": 66
+      }
+    },
+    {
+      "file": "00163__G2__yt_VfvcXpnss4k.jpg.raw",
+      "native": "00163__G2__yt_VfvcXpnss4k.jpg.raw NOTFOUND gain=1.00 find_ms=0.3",
+      "result": {
+        "found": false
+      },
+      "src": "yt_VfvcXpnss4k.jpg",
+      "ok": false,
+      "detail": {
+        "fail": "not_found"
+      },
+      "description": {
+        "scale": 0.503,
+        "crop": [
+          295,
+          0,
+          643,
+          362
+        ],
+        "chan_gain": [
+          1.17,
+          0.84,
+          1.12
+        ],
+        "gain": 1.44,
+        "offset": 0.0,
+        "gamma": 1.0,
+        "contrast": 0.69,
+        "motion_blur": 2,
+        "occluders": [
+          [
+            121,
+            158,
+            91,
+            83
+          ]
+        ],
+        "jpeg_q": 49
+      }
+    },
+    {
+      "file": "00164__G2__yt_VfvcXpnss4k.jpg.raw",
+      "native": "00164__G2__yt_VfvcXpnss4k.jpg.raw VERT box=1156,1211,74,663 needle=0.5429 zlo=0.5073 zhi=0.5805 top=72 bot=664 L=592 cols=11,67 gain=1.00/1.00 find_ms=0.9 meas_ms=0.28",
+      "result": {
+        "found": true,
+        "bar_x0": 1156.0,
+        "bar_x1": 1211.0,
+        "bar_y0": 72.0,
+        "bar_y1": 664.0,
+        "needle_pos": 0.5429,
+        "zone_lo": 0.5073,
+        "zone_hi": 0.5805,
+        "_native": "00164__G2__yt_VfvcXpnss4k.jpg.raw VERT box=1156,1211,74,663 needle=0.5429 zlo=0.5073 zhi=0.5805 top=72 bot=664 L=592 cols=11,67 gain=1.00/1.00 find_ms=0.9 meas_ms=0.28"
+      },
+      "src": "yt_VfvcXpnss4k.jpg",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.13,
+        "e_zlo_px": 1.31,
+        "e_zhi_px": 2.5,
+        "e_top": 1.0,
+        "e_bot": 1.0,
+        "e_xc": 0.5,
+        "e_w": 0.018,
+        "tol_needle_px": 3.54,
+        "tol_zone_px": 7.08
+      },
+      "description": {
+        "scale": 1.0,
+        "crop": [
+          0,
+          0,
+          1280,
+          720
+        ],
+        "gain": 1.0,
+        "offset": 43.2,
+        "gamma": 1.0,
+        "contrast": 1.28,
+        "blur_sigma": 1.16,
+        "noise_sigma": 2.3,
+        "impulse": 2917,
+        "occluders": [
+          [
+            664,
+            496,
+            237,
+            199
+          ]
+        ],
+        "jpeg_q": 78
+      }
+    },
+    {
+      "file": "00165__G2__yt_VfvcXpnss4k.jpg.raw",
+      "native": "00165__G2__yt_VfvcXpnss4k.jpg.raw NOTFOUND gain=1.00 find_ms=0.5",
+      "result": {
+        "found": false
+      },
+      "src": "yt_VfvcXpnss4k.jpg",
+      "ok": false,
+      "detail": {
+        "fail": "not_found"
+      },
+      "description": {
+        "scale": 0.476,
+        "crop": [
+          91,
+          0,
+          610,
+          343
+        ],
+        "hue_shift": -3,
+        "gain": 0.85,
+        "offset": 32.6,
+        "gamma": 1.0,
+        "contrast": 0.83,
+        "blur_sigma": 0.93,
+        "noise_sigma": 6.2,
+        "jpeg_q": 70
+      }
+    },
+    {
+      "file": "00166__G2__yt_VfvcXpnss4k.jpg.raw",
+      "native": "00166__G2__yt_VfvcXpnss4k.jpg.raw VERT box=728,815,116,1043 needle=0.5424 zlo=0.5032 zhi=0.5824 top=115 bot=1044 L=929 cols=12,98 gain=1.00/1.00 find_ms=1.0 meas_ms=0.58",
+      "result": {
+        "found": true,
+        "bar_x0": 728.0,
+        "bar_x1": 815.0,
+        "bar_y0": 115.0,
+        "bar_y1": 1044.0,
+        "needle_pos": 0.5424,
+        "zone_lo": 0.5032,
+        "zone_hi": 0.5824,
+        "_native": "00166__G2__yt_VfvcXpnss4k.jpg.raw VERT box=728,815,116,1043 needle=0.5424 zlo=0.5032 zhi=0.5824 top=115 bot=1044 L=929 cols=12,98 gain=1.00/1.00 find_ms=1.0 meas_ms=0.58"
+      },
+      "src": "yt_VfvcXpnss4k.jpg",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.64,
+        "e_zlo_px": 1.46,
+        "e_zhi_px": 1.84,
+        "e_top": 0.23,
+        "e_bot": 1.04,
+        "e_xc": 0.69,
+        "e_w": 0.018,
+        "tol_needle_px": 5.57,
+        "tol_zone_px": 11.14
+      },
+      "description": {
+        "scale": 1.572,
+        "crop": [
+          1089,
+          0,
+          2012,
+          1132
+        ],
+        "chan_gain": [
+          1.13,
+          1.05,
+          1.0
+        ],
+        "hue_shift": 0,
+        "gain": 1.0,
+        "offset": 0.0,
+        "gamma": 1.0,
+        "contrast": 1.27,
+        "noise_sigma": 5.0,
+        "impulse": 5051,
+        "jpeg_q": 67
+      }
+    },
+    {
+      "file": "00167__G2__yt_VfvcXpnss4k.jpg.raw",
+      "native": "00167__G2__yt_VfvcXpnss4k.jpg.raw VERT box=490,571,110,989 needle=0.5434 zlo=0.5034 zhi=0.5842 top=108 bot=991 L=883 cols=12,93 gain=1.00/1.00 find_ms=0.7 meas_ms=0.53",
+      "result": {
+        "found": true,
+        "bar_x0": 490.0,
+        "bar_x1": 571.0,
+        "bar_y0": 108.0,
+        "bar_y1": 991.0,
+        "needle_pos": 0.5434,
+        "zone_lo": 0.5034,
+        "zone_hi": 0.5842,
+        "_native": "00167__G2__yt_VfvcXpnss4k.jpg.raw VERT box=490,571,110,989 needle=0.5434 zlo=0.5034 zhi=0.5842 top=108 bot=991 L=883 cols=12,93 gain=1.00/1.00 find_ms=0.7 meas_ms=0.53"
+      },
+      "src": "yt_VfvcXpnss4k.jpg",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.27,
+        "e_zlo_px": 1.24,
+        "e_zhi_px": 0.19,
+        "e_top": 0.89,
+        "e_bot": 1.53,
+        "e_xc": 0.92,
+        "e_w": 0.0,
+        "tol_needle_px": 5.28,
+        "tol_zone_px": 10.57
+      },
+      "description": {
+        "scale": 1.492,
+        "crop": [
+          1235,
+          0,
+          1909,
+          1074
+        ],
+        "hue_shift": 5,
+        "gain": 1.43,
+        "offset": -24.6,
+        "gamma": 1.0,
+        "contrast": 1.0,
+        "noise_sigma": 10.8,
+        "impulse": 5603,
+        "jpeg_q": 76
+      }
+    },
+    {
+      "file": "00168__G2__yt_VfvcXpnss4k.jpg.raw",
+      "native": "00168__G2__yt_VfvcXpnss4k.jpg.raw VERT box=836,913,104,931 needle=0.5428 zlo=0.4999 zhi=0.5865 top=103 bot=932 L=829 cols=11,89 gain=1.00/1.00 find_ms=0.8 meas_ms=0.52",
+      "result": {
+        "found": true,
+        "bar_x0": 836.0,
+        "bar_x1": 913.0,
+        "bar_y0": 103.0,
+        "bar_y1": 932.0,
+        "needle_pos": 0.5428,
+        "zone_lo": 0.4999,
+        "zone_hi": 0.5865,
+        "_native": "00168__G2__yt_VfvcXpnss4k.jpg.raw VERT box=836,913,104,931 needle=0.5428 zlo=0.4999 zhi=0.5865 top=103 bot=932 L=829 cols=11,89 gain=1.00/1.00 find_ms=0.8 meas_ms=0.52"
+      },
+      "src": "yt_VfvcXpnss4k.jpg",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.25,
+        "e_zlo_px": 4.09,
+        "e_zhi_px": 1.69,
+        "e_top": 0.5,
+        "e_bot": 0.63,
+        "e_xc": 0.48,
+        "e_w": 0.01,
+        "tol_needle_px": 4.97,
+        "tol_zone_px": 9.95
+      },
+      "description": {
+        "scale": 1.404,
+        "crop": [
+          787,
+          0,
+          1797,
+          1011
+        ],
+        "chan_gain": [
+          1.15,
+          1.19,
+          1.04
+        ],
+        "hue_shift": 4,
+        "gain": 1.36,
+        "offset": -19.0,
+        "gamma": 1.59,
+        "contrast": 0.95,
+        "blur_sigma": 1.41
+      }
+    },
+    {
+      "file": "00169__G2__yt_1sVTcXHxxqU.jpg.raw",
+      "native": "00169__G2__yt_1sVTcXHxxqU.jpg.raw VERT box=142,179,124,531 needle=0.4384 zlo=0.3516 zhi=0.7168 top=117 bot=533 L=416 cols=12,48 gain=0.57/0.57 find_ms=0.2 meas_ms=0.21",
+      "result": {
+        "found": true,
+        "bar_x0": 142.0,
+        "bar_x1": 179.0,
+        "bar_y0": 117.0,
+        "bar_y1": 533.0,
+        "needle_pos": 0.4384,
+        "zone_lo": 0.3516,
+        "zone_hi": 0.7168,
+        "_native": "00169__G2__yt_1sVTcXHxxqU.jpg.raw VERT box=142,179,124,531 needle=0.4384 zlo=0.3516 zhi=0.7168 top=117 bot=533 L=416 cols=12,48 gain=0.57/0.57 find_ms=0.2 meas_ms=0.21"
+      },
+      "src": "yt_1sVTcXHxxqU.jpg",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.92,
+        "e_zlo_px": 17.01,
+        "e_zhi_px": 17.64,
+        "e_top": 1.07,
+        "e_bot": 1.13,
+        "e_xc": 0.55,
+        "e_w": 0.012,
+        "tol_needle_px": 2.5,
+        "tol_zone_px": 4.99,
+        "fail": "zone_lo+zone_hi"
+      },
+      "description": {
+        "scale": 0.767,
+        "crop": [
+          719,
+          0,
+          981,
+          552
+        ],
+        "chan_gain": [
+          0.92,
+          0.96,
+          0.9
+        ],
+        "hue_shift": 0,
+        "gain": 0.48,
+        "offset": 0.0,
+        "gamma": 1.61,
+        "contrast": 1.0,
+        "noise_sigma": 12.7,
+        "impulse": 513,
+        "occluders": [
+          [
+            81,
+            415,
+            17,
+            46
+          ]
+        ]
+      }
+    },
+    {
+      "file": "00170__G2__yt_1sVTcXHxxqU.jpg.raw",
+      "native": "00170__G2__yt_1sVTcXHxxqU.jpg.raw NOTFOUND gain=1.00 find_ms=8.9",
+      "result": {
+        "found": false
+      },
+      "src": "yt_1sVTcXHxxqU.jpg",
+      "ok": false,
+      "detail": {
+        "fail": "not_found"
+      },
+      "description": {
+        "scale": 1.633,
+        "crop": [
+          0,
+          0,
+          2091,
+          1176
+        ],
+        "chan_gain": [
+          0.85,
+          1.1,
+          1.02
+        ],
+        "hue_shift": -6,
+        "gain": 1.49,
+        "offset": 15.8,
+        "gamma": 0.87,
+        "contrast": 1.0,
+        "blur_sigma": 2.01,
+        "noise_sigma": 13.1,
+        "occluders": [
+          [
+            410,
+            753,
+            506,
+            178
+          ],
+          [
+            1266,
+            785,
+            528,
+            71
+          ]
+        ]
+      }
+    },
+    {
+      "file": "00171__G2__yt_1sVTcXHxxqU.jpg.raw",
+      "native": "00171__G2__yt_1sVTcXHxxqU.jpg.raw NOTFOUND gain=0.90 find_ms=5.3",
+      "result": {
+        "found": false
+      },
+      "src": "yt_1sVTcXHxxqU.jpg",
+      "ok": false,
+      "detail": {
+        "fail": "not_found"
+      },
+      "description": {
+        "scale": 1.607,
+        "crop": [
+          474,
+          139,
+          2056,
+          1157
+        ],
+        "chan_gain": [
+          1.06,
+          0.86,
+          1.06
+        ],
+        "gain": 0.68,
+        "offset": -12.0,
+        "gamma": 0.62,
+        "contrast": 1.45,
+        "blur_sigma": 2.2,
+        "jpeg_q": 92
+      }
+    },
+    {
+      "file": "00172__G2__yt_1sVTcXHxxqU.jpg.raw",
+      "native": "00172__G2__yt_1sVTcXHxxqU.jpg.raw VERT box=1614,1687,230,1005 needle=0.4387 zlo=0.4223 zhi=0.6474 top=218 bot=1005 L=787 cols=14,85 gain=1.00/1.00 find_ms=1.9 meas_ms=0.44",
+      "result": {
+        "found": true,
+        "bar_x0": 1614.0,
+        "bar_x1": 1687.0,
+        "bar_y0": 218.0,
+        "bar_y1": 1005.0,
+        "needle_pos": 0.4387,
+        "zone_lo": 0.4223,
+        "zone_hi": 0.6474,
+        "_native": "00172__G2__yt_1sVTcXHxxqU.jpg.raw VERT box=1614,1687,230,1005 needle=0.4387 zlo=0.4223 zhi=0.6474 top=218 bot=1005 L=787 cols=14,85 gain=1.00/1.00 find_ms=1.9 meas_ms=0.44"
+      },
+      "src": "yt_1sVTcXHxxqU.jpg",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 1.91,
+        "e_zlo_px": 23.68,
+        "e_zhi_px": 20.54,
+        "e_top": 3.8,
+        "e_bot": 0.69,
+        "e_xc": 1.22,
+        "e_w": 0.049,
+        "tol_needle_px": 4.7,
+        "tol_zone_px": 9.39,
+        "fail": "zone_lo+zone_hi"
+      },
+      "description": {
+        "scale": 1.44,
+        "crop": [
+          0,
+          0,
+          1843,
+          1037
+        ],
+        "chan_gain": [
+          1.11,
+          1.16,
+          1.12
+        ],
+        "gain": 1.37,
+        "offset": -20.2,
+        "gamma": 0.91,
+        "contrast": 1.23,
+        "blur_sigma": 1.89,
+        "jpeg_q": 62
+      }
+    },
+    {
+      "file": "00173__G2__yt_1sVTcXHxxqU.jpg.raw",
+      "native": "00173__G2__yt_1sVTcXHxxqU.jpg.raw NOTFOUND gain=0.89 find_ms=0.3",
+      "result": {
+        "found": false
+      },
+      "src": "yt_1sVTcXHxxqU.jpg",
+      "ok": false,
+      "detail": {
+        "fail": "not_found"
+      },
+      "description": {
+        "scale": 1.068,
+        "crop": [
+          1127,
+          141,
+          1292,
+          756
+        ],
+        "chan_gain": [
+          1.12,
+          0.88,
+          0.88
+        ],
+        "hue_shift": 6,
+        "gain": 0.85,
+        "offset": 16.8,
+        "gamma": 1.0,
+        "contrast": 1.0,
+        "blur_sigma": 1.66,
+        "noise_sigma": 9.1,
+        "jpeg_q": 37
+      }
+    },
+    {
+      "file": "00174__G2__yt_1sVTcXHxxqU.jpg.raw",
+      "native": "00174__G2__yt_1sVTcXHxxqU.jpg.raw VERT box=976,1019,140,605 needle=0.4382 zlo=0.3934 zhi=0.6758 top=132 bot=606 L=474 cols=12,54 gain=1.00/1.00 find_ms=0.7 meas_ms=0.20",
+      "result": {
+        "found": true,
+        "bar_x0": 976.0,
+        "bar_x1": 1019.0,
+        "bar_y0": 132.0,
+        "bar_y1": 606.0,
+        "needle_pos": 0.4382,
+        "zone_lo": 0.3934,
+        "zone_hi": 0.6758,
+        "_native": "00174__G2__yt_1sVTcXHxxqU.jpg.raw VERT box=976,1019,140,605 needle=0.4382 zlo=0.3934 zhi=0.6758 top=132 bot=606 L=474 cols=12,54 gain=1.00/1.00 find_ms=0.7 meas_ms=0.20"
+      },
+      "src": "yt_1sVTcXHxxqU.jpg",
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.94,
+        "e_zlo_px": 0.48,
+        "e_zhi_px": 0.75,
+        "e_top": 1.89,
+        "e_bot": 0.13,
+        "e_xc": 0.21,
+        "e_w": 0.033,
+        "tol_needle_px": 2.83,
+        "tol_zone_px": 5.66
+      },
+      "description": {
+        "scale": 0.869,
+        "crop": [
+          0,
+          0,
+          1113,
+          626
+        ],
+        "chan_gain": [
+          1.09,
+          1.1,
+          0.95
+        ],
+        "gain": 1.13,
+        "offset": 0.0,
+        "gamma": 1.0,
+        "contrast": 1.46,
+        "blur_sigma": 0.91,
+        "impulse": 3566,
+        "jpeg_q": 91
+      }
+    },
+    {
+      "file": "00175__G2__yt_1sVTcXHxxqU.jpg.raw",
+      "native": "00175__G2__yt_1sVTcXHxxqU.jpg.raw VERT box=1128,1205,268,965 needle=0.3742 zlo=0.3421 zhi=0.6189 top=164 bot=968 L=804 cols=11,90 gain=1.00/0.63 find_ms=1.1 meas_ms=0.42",
+      "result": {
+        "found": true,
+        "bar_x0": 1128.0,
+        "bar_x1": 1205.0,
+        "bar_y0": 164.0,
+        "bar_y1": 968.0,
+        "needle_pos": 0.3742,
+        "zone_lo": 0.3421,
+        "zone_hi": 0.6189,
+        "_native": "00175__G2__yt_1sVTcXHxxqU.jpg.raw VERT box=1128,1205,268,965 needle=0.3742 zlo=0.3421 zhi=0.6189 top=164 bot=968 L=804 cols=11,90 gain=1.00/0.63 find_ms=1.1 meas_ms=0.42"
+      },
+      "src": "yt_1sVTcXHxxqU.jpg",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 55.37,
+        "e_zlo_px": 44.5,
+        "e_zhi_px": 48.75,
+        "e_top": 88.18,
+        "e_bot": 0.12,
+        "e_xc": 0.51,
+        "e_w": 0.03,
+        "tol_needle_px": 5.35,
+        "tol_zone_px": 10.7,
+        "fail": "needle+zone_lo+zone_hi+bar_y"
+      },
+      "description": {
+        "scale": 1.642,
+        "crop": [
+          716,
+          177,
+          2101,
+          1182
+        ],
+        "chan_gain": [
+          1.02,
+          0.94,
+          1.09
+        ],
+        "gain": 0.57,
+        "offset": 0.0,
+        "gamma": 1.0,
+        "contrast": 0.87,
+        "blur_sigma": 2.5,
+        "occluders": [
+          [
+            480,
+            108,
+            174,
+            266
+          ],
+          [
+            1234,
+            769,
+            92,
+            74
+          ],
+          [
+            240,
+            398,
+            229,
+            138
+          ]
+        ]
+      }
+    },
+    {
+      "file": "00176__G2__yt_1sVTcXHxxqU.jpg.raw",
+      "native": "00176__G2__yt_1sVTcXHxxqU.jpg.raw VERT box=1322,1379,310,821 needle=0.3858 zlo=0.3585 zhi=0.6131 top=234 bot=821 L=587 cols=11,69 gain=0.86/0.71 find_ms=1.2 meas_ms=0.31",
+      "result": {
+        "found": true,
+        "bar_x0": 1322.0,
+        "bar_x1": 1379.0,
+        "bar_y0": 234.0,
+        "bar_y1": 821.0,
+        "needle_pos": 0.3858,
+        "zone_lo": 0.3585,
+        "zone_hi": 0.6131,
+        "_native": "00176__G2__yt_1sVTcXHxxqU.jpg.raw VERT box=1322,1379,310,821 needle=0.3858 zlo=0.3585 zhi=0.6131 top=234 bot=821 L=587 cols=11,69 gain=0.86/0.71 find_ms=1.2 meas_ms=0.31"
+      },
+      "src": "yt_1sVTcXHxxqU.jpg",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 32.27,
+        "e_zlo_px": 21.53,
+        "e_zhi_px": 38.86,
+        "e_top": 52.62,
+        "e_bot": 0.09,
+        "e_xc": 0.0,
+        "e_w": 0.005,
+        "tol_needle_px": 3.84,
+        "tol_zone_px": 7.68,
+        "fail": "needle+zone_lo+zone_hi+bar_y"
+      },
+      "description": {
+        "scale": 1.178,
+        "crop": [
+          0,
+          0,
+          1507,
+          848
+        ],
+        "gain": 0.65,
+        "offset": 0.0,
+        "gamma": 0.65,
+        "contrast": 1.0,
+        "blur_sigma": 1.57,
+        "occluders": [
+          [
+            671,
+            365,
+            344,
+            127
+          ]
+        ],
+        "jpeg_q": 86
+      }
+    },
+    {
+      "file": "00177__G2__yt_1sVTcXHxxqU.jpg.raw",
+      "native": "00177__G2__yt_1sVTcXHxxqU.jpg.raw VERT box=34,67,50,423 needle=0.4388 zlo=-1.0000 zhi=0.6489 top=43 bot=422 L=379 cols=11,44 gain=1.00/1.00 find_ms=0.1 meas_ms=0.15",
+      "result": {
+        "found": true,
+        "bar_x0": 34.0,
+        "bar_x1": 67.0,
+        "bar_y0": 43.0,
+        "bar_y1": 422.0,
+        "needle_pos": 0.4388,
+        "zone_lo": -1.0,
+        "zone_hi": 0.6489,
+        "_native": "00177__G2__yt_1sVTcXHxxqU.jpg.raw VERT box=34,67,50,423 needle=0.4388 zlo=-1.0000 zhi=0.6489 top=43 bot=422 L=379 cols=11,44 gain=1.00/1.00 find_ms=0.1 meas_ms=0.15"
+      },
+      "src": "yt_1sVTcXHxxqU.jpg",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 0.99,
+        "e_zlo_px": 526.8,
+        "e_zhi_px": 9.71,
+        "e_top": 1.37,
+        "e_bot": 0.66,
+        "e_xc": 0.34,
+        "e_w": 0.004,
+        "tol_needle_px": 2.27,
+        "tol_zone_px": 4.54,
+        "fail": "zone_lo+zone_hi"
+      },
+      "description": {
+        "scale": 0.697,
+        "crop": [
+          749,
+          63,
+          886,
+          502
+        ],
+        "chan_gain": [
+          0.95,
+          0.98,
+          1.06
+        ],
+        "hue_shift": -5,
+        "gain": 1.0,
+        "offset": -29.3,
+        "gamma": 1.0,
+        "contrast": 1.0,
+        "blur_sigma": 1.39,
+        "noise_sigma": 13.2
+      }
+    },
+    {
+      "file": "00178__G2__yt_1sVTcXHxxqU.jpg.raw",
+      "native": "00178__G2__yt_1sVTcXHxxqU.jpg.raw NOTFOUND gain=1.00 find_ms=1.8",
+      "result": {
+        "found": false
+      },
+      "src": "yt_1sVTcXHxxqU.jpg",
+      "ok": false,
+      "detail": {
+        "fail": "not_found"
+      },
+      "description": {
+        "scale": 1.175,
+        "crop": [
+          904,
+          0,
+          1503,
+          846
+        ],
+        "gain": 1.19,
+        "offset": 0.0,
+        "gamma": 1.0,
+        "contrast": 1.0,
+        "blur_sigma": 1.79,
+        "noise_sigma": 8.1,
+        "jpeg_q": 41
+      }
+    },
+    {
+      "file": "00179__G2__yt_1sVTcXHxxqU.jpg.raw",
+      "native": "00179__G2__yt_1sVTcXHxxqU.jpg.raw VERT box=1882,1961,270,1167 needle=0.3602 zlo=0.2564 zhi=0.6755 top=367 bot=1166 L=799 cols=11,91 gain=1.00/1.00 find_ms=2.7 meas_ms=0.49",
+      "result": {
+        "found": true,
+        "bar_x0": 1882.0,
+        "bar_x1": 1961.0,
+        "bar_y0": 367.0,
+        "bar_y1": 1166.0,
+        "needle_pos": 0.3602,
+        "zone_lo": 0.2564,
+        "zone_hi": 0.6755,
+        "_native": "00179__G2__yt_1sVTcXHxxqU.jpg.raw VERT box=1882,1961,270,1167 needle=0.3602 zlo=0.2564 zhi=0.6755 top=367 bot=1166 L=799 cols=11,91 gain=1.00/1.00 find_ms=2.7 meas_ms=0.49"
+      },
+      "src": "yt_1sVTcXHxxqU.jpg",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 69.24,
+        "e_zlo_px": 123.4,
+        "e_zhi_px": 1.79,
+        "e_top": 109.05,
+        "e_bot": 2.15,
+        "e_xc": 0.06,
+        "e_w": 0.025,
+        "tol_needle_px": 5.46,
+        "tol_zone_px": 10.92,
+        "fail": "needle+zone_lo+bar_y"
+      },
+      "description": {
+        "scale": 1.675,
+        "crop": [
+          0,
+          0,
+          2144,
+          1206
+        ],
+        "gain": 1.0,
+        "offset": -16.7,
+        "gamma": 1.9,
+        "contrast": 1.0,
+        "noise_sigma": 11.8
+      }
+    },
+    {
+      "file": "00180__G2__yt_1sVTcXHxxqU.jpg.raw",
+      "native": "00180__G2__yt_1sVTcXHxxqU.jpg.raw VERT box=30,47,52,215 needle=0.3867 zlo=0.3415 zhi=0.6476 top=28 bot=215 L=187 cols=12,29 gain=0.95/0.94 find_ms=0.0 meas_ms=0.04",
+      "result": {
+        "found": true,
+        "bar_x0": 30.0,
+        "bar_x1": 47.0,
+        "bar_y0": 28.0,
+        "bar_y1": 215.0,
+        "needle_pos": 0.3867,
+        "zone_lo": 0.3415,
+        "zone_hi": 0.6476,
+        "_native": "00180__G2__yt_1sVTcXHxxqU.jpg.raw VERT box=30,47,52,215 needle=0.3867 zlo=0.3415 zhi=0.6476 top=28 bot=215 L=187 cols=12,29 gain=0.95/0.94 find_ms=0.0 meas_ms=0.04"
+      },
+      "src": "yt_1sVTcXHxxqU.jpg",
+      "ok": false,
+      "detail": {
+        "e_needle_px": 10.09,
+        "e_zlo_px": 10.63,
+        "e_zhi_px": 5.83,
+        "e_top": 16.82,
+        "e_bot": 0.69,
+        "e_xc": 0.0,
+        "e_w": 0.026,
+        "tol_needle_px": 1.5,
+        "tol_zone_px": 2.5,
+        "fail": "needle+zone_lo+zone_hi+bar_y"
+      },
+      "description": {
+        "scale": 0.378,
+        "crop": [
+          394,
+          47,
+          466,
+          271
+        ],
+        "chan_gain": [
+          0.93,
+          0.93,
+          1.13
+        ],
+        "gain": 0.85,
+        "offset": -31.1,
+        "gamma": 1.0,
+        "contrast": 1.0,
+        "blur_sigma": 0.55,
+        "noise_sigma": 7.0,
+        "occluders": [
+          [
+            58,
+            53,
+            13,
+            63
+          ]
+        ],
+        "jpeg_q": 79
+      }
+    }
+  ],
+  "bench_lock_after": [
+    true,
+    "350d30c5435b3c5f81b1735af8cccba8196a68ba7dbfbe14598ffaa7796a59e3"
+  ],
+  "bench_unchanged": true
+}

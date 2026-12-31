@@ -1,0 +1,29 @@
+completed 10/200 trials
+completed 20/200 trials
+completed 30/200 trials
+completed 40/200 trials
+completed 50/200 trials
+completed 60/200 trials
+completed 70/200 trials
+completed 80/200 trials
+completed 90/200 trials
+completed 100/200 trials
+completed 110/200 trials
+completed 120/200 trials
+completed 130/200 trials
+completed 140/200 trials
+completed 150/200 trials
+completed 160/200 trials
+completed 170/200 trials
+completed 180/200 trials
+completed 190/200 trials
+completed 200/200 trials
+{"summary": {"seed": 1, "n_trials": 200, "hit_after_shift": [0.81, 0.865, 0.85, 0.91, 0.935, 0.93, 0.945, 0.94, 0.96, 0.955, 0.97, 0.985, 0.995, 0.99, 0.975], "tau_err_ms_median": [28.19, 26.41, 24.62, 22.56, 19.2, 17.31, 15.71, 13.28, 12.04, 10.65, 9.85, 9.08, 8.16, 7.36, 6.49], "recovery_rounds_p98": 15.0, "recovery_rounds_mean": 3.37, "rounds_to_98pct": null}, "bench_unchanged": true}
+worst 42 R 100 tau 35.0 delta 33.489 recovery 15 hits [False, True, True, True, True, False, True, True, True, True, True, True, True, True, False]
+worst 136 R 240 tau 20.0 delta 37.526 recovery 15 hits [False, True, True, True, True, True, True, True, True, True, False, True, True, True, False]
+worst 88 R 40 tau 65.0 delta -39.624 recovery 15 hits [True, True, True, True, False, True, True, True, True, True, True, True, True, True, False]
+worst 182 R 90 tau 35.0 delta 32.733 recovery 15 hits [True, True, True, True, True, False, True, True, True, True, True, True, True, True, False]
+worst 11 R 450 tau 8.75 delta 29.605 recovery 15 hits [True, True, True, True, True, True, True, True, True, True, True, True, True, True, False]
+worst 195 R 250 tau 16.25 delta 39.903 recovery 14 hits [True, True, True, False, True, True, True, False, False, True, True, True, False, False, True]
+worst 111 R 144 tau 53.75 delta -37.479 recovery 14 hits [True, True, False, False, True, True, True, True, True, True, True, True, True, False, True]
+worst 90 R 120 tau 50.0 delta -38.8 recovery 12 hits [True, False, True, True, True, False, False, True, True, False, False, False, True, True, True]

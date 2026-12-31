@@ -1,0 +1,154 @@
+{
+  "scope": "additional one-frame real-machine vision acceptance; not real-play or ceiling evidence",
+  "binary": "/home/user/th-nghi-m/fishfight_work/v6/build/vision_v6_test",
+  "binary_sha256": "007c5c661dddc7775ccf18f082084850261606c4aa35455a013b81a5dcfa0c05",
+  "returncode": 0,
+  "stderr": "",
+  "results": [
+    {
+      "image": "MAY_THAT_2026-12-30_1920x1200.png",
+      "ground_truth": {
+        "bar_x": [
+          1516,
+          1566
+        ],
+        "bar_y": [
+          310,
+          930
+        ],
+        "needle_band": [
+          555,
+          569
+        ],
+        "needle_y": 562.0,
+        "needle_pos": 0.4058,
+        "zone": [
+          564,
+          676
+        ],
+        "zone_pos": [
+          0.409,
+          0.5894
+        ],
+        "zone_flags": [
+          "est",
+          "ok"
+        ],
+        "bar_len_px": 621,
+        "img_wh": [
+          1920,
+          1200
+        ],
+        "border_px": 5,
+        "note": "Anh man hinh that tu laptop cua nguoi dung (Windows 11, Roblox cua so phong to, Blox Fruits - Sharkman Master SLAP). Vien den 5 px quanh thanh: cot 1511-1515 va 1567-1571, hang 305-309 va 931-935. Kim = dai den 15 px (555-569) che mep tren vung xanh; mep tren vung xanh (564) uoc luong theo doi xung (tam thanh 620 = tam vung xanh 620). Do bang script mau, khong do tay."
+      },
+      "native": "MAY_THAT_2026-12-30_1920x1200.png.bgra VERT box=1517,1565,310,930 needle=0.406466961 zlo=0.406451613 zhi=0.578204751 top=310 bot=930 L=620 cols=1517,1565 gain=1.00/1.00 find_ms=316.945 meas_ms=316.945 full_x0=1517 full_x1=1565 full_y0=310 full_y1=930 full_needle_y=562.009521 full_zone_top=562 full_zone_bot=667.486938 full_conf=1 full_score=5.5999999",
+      "result": {
+        "found": true,
+        "bar_x0": 1517.0,
+        "bar_x1": 1565.0,
+        "bar_y0": 310.0,
+        "bar_y1": 930.0,
+        "needle_y": 562.009521,
+        "zone_top": 562.0,
+        "zone_bot": 667.486938,
+        "needle_pos": 0.406466961,
+        "zone_lo": 0.406451613,
+        "zone_hi": 0.578204751,
+        "conf": 1.0,
+        "score": 5.5999999,
+        "_native": "MAY_THAT_2026-12-30_1920x1200.png.bgra VERT box=1517,1565,310,930 needle=0.406466961 zlo=0.406451613 zhi=0.578204751 top=310 bot=930 L=620 cols=1517,1565 gain=1.00/1.00 find_ms=316.945 meas_ms=316.945 full_x0=1517 full_x1=1565 full_y0=310 full_y1=930 full_needle_y=562.009521 full_zone_top=562 full_zone_bot=667.486938 full_conf=1 full_score=5.5999999"
+      },
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.41,
+        "e_zlo_px": 1.58,
+        "e_zhi_px": 6.95,
+        "e_top": 0.0,
+        "e_bot": 0.0,
+        "e_xc": 0.0,
+        "e_w": 0.039,
+        "tol_needle_px": 3.73,
+        "tol_zone_px": 7.45
+      }
+    },
+    {
+      "image": "MAY_THAT_crop_thanh.png",
+      "ground_truth": {
+        "bar_x": [
+          46,
+          96
+        ],
+        "bar_y": [
+          50,
+          670
+        ],
+        "needle_band": [
+          295,
+          309
+        ],
+        "needle_y": 302.0,
+        "needle_pos": 0.4058,
+        "zone": [
+          304,
+          416
+        ],
+        "zone_pos": [
+          0.409,
+          0.5894
+        ],
+        "zone_flags": [
+          "est",
+          "ok"
+        ],
+        "bar_len_px": 621,
+        "img_wh": [
+          142,
+          720
+        ],
+        "border_px": 5,
+        "note": "Anh man hinh that tu laptop cua nguoi dung (Windows 11, Roblox cua so phong to, Blox Fruits - Sharkman Master SLAP). Vien den 5 px quanh thanh: cot 1511-1515 va 1567-1571, hang 305-309 va 931-935. Kim = dai den 15 px (555-569) che mep tren vung xanh; mep tren vung xanh (564) uoc luong theo doi xung (tam thanh 620 = tam vung xanh 620). Do bang script mau, khong do tay."
+      },
+      "native": "MAY_THAT_crop_thanh.png.bgra VERT box=47,95,50,670 needle=0.406466961 zlo=0.406451613 zhi=0.578204751 top=50 bot=670 L=620 cols=47,95 gain=1.00/1.00 find_ms=63.121 meas_ms=63.121 full_x0=47 full_x1=95 full_y0=50 full_y1=670 full_needle_y=302.009521 full_zone_top=302 full_zone_bot=407.486938 full_conf=1 full_score=5.5999999",
+      "result": {
+        "found": true,
+        "bar_x0": 47.0,
+        "bar_x1": 95.0,
+        "bar_y0": 50.0,
+        "bar_y1": 670.0,
+        "needle_y": 302.009521,
+        "zone_top": 302.0,
+        "zone_bot": 407.486938,
+        "needle_pos": 0.406466961,
+        "zone_lo": 0.406451613,
+        "zone_hi": 0.578204751,
+        "conf": 1.0,
+        "score": 5.5999999,
+        "_native": "MAY_THAT_crop_thanh.png.bgra VERT box=47,95,50,670 needle=0.406466961 zlo=0.406451613 zhi=0.578204751 top=50 bot=670 L=620 cols=47,95 gain=1.00/1.00 find_ms=63.121 meas_ms=63.121 full_x0=47 full_x1=95 full_y0=50 full_y1=670 full_needle_y=302.009521 full_zone_top=302 full_zone_bot=407.486938 full_conf=1 full_score=5.5999999"
+      },
+      "ok": true,
+      "detail": {
+        "e_needle_px": 0.41,
+        "e_zlo_px": 1.58,
+        "e_zhi_px": 6.95,
+        "e_top": 0.0,
+        "e_bot": 0.0,
+        "e_xc": 0.0,
+        "e_w": 0.039,
+        "tol_needle_px": 3.73,
+        "tol_zone_px": 7.45
+      }
+    }
+  ],
+  "ok": 2,
+  "total": 2,
+  "bench_lock_before": [
+    true,
+    "350d30c5435b3c5f81b1735af8cccba8196a68ba7dbfbe14598ffaa7796a59e3"
+  ],
+  "bench_lock_after": [
+    true,
+    "350d30c5435b3c5f81b1735af8cccba8196a68ba7dbfbe14598ffaa7796a59e3"
+  ],
+  "bench_unchanged": true
+}

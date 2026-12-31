@@ -1,0 +1,8 @@
+In file included from fishfight_work/v6/src/vision_v6_test.c:1:
+fishfight_work/v6/src/vision_v6.c: In function 'v6_strips':
+fishfight_work/v6/src/vision_v6.c:152:56: warning: using floating-point absolute value function 'fabs' when argument is of integer type 'int' [-Wabsolute-value]
+  152 |             for(int i=0;i<na;i++)if(x-active[i].x1<=2&&fabs(a-active[i].sref)<=tol&&fabs(e-active[i].eref)<=tol){hit=i;break;}
+      |                                                        ^~~~
+fishfight_work/v6/src/vision_v6.c:152:85: warning: using floating-point absolute value function 'fabs' when argument is of integer type 'int' [-Wabsolute-value]
+  152 |             for(int i=0;i<na;i++)if(x-active[i].x1<=2&&fabs(a-active[i].sref)<=tol&&fabs(e-active[i].eref)<=tol){hit=i;break;}
+      |                                                                                     ^~~~

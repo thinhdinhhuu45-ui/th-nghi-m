@@ -1,0 +1,14 @@
+m6base_frame010_g4_dev seed=1 R=60 tau=15: 50/50 no_press=0
+m6base_frame010_g4_dev seed=1 R=60 tau=27.5: 49/50 no_press=1
+m6base_frame010_g4_dev seed=1 R=60 tau=40: 50/50 no_press=0
+m6base_frame010_g4_dev seed=1 R=60 tau=50: 49/50 no_press=0
+m6base_frame010_g4_dev seed=1 R=60 tau=65: 49/50 no_press=0
+m6base_frame010_g4_dev seed=1 R=60 tau=80: 50/50 no_press=0
+m6base_frame010_g4_dev seed=1 R=120 tau=15: 49/50 no_press=0
+m6base_frame010_g4_dev seed=1 R=120 tau=27.5: 50/50 no_press=0
+m6base_frame010_g4_dev seed=1 R=120 tau=40: 50/50 no_press=0
+m6base_frame010_g4_dev seed=1 R=120 tau=50: 49/50 no_press=0
+m6base_frame010_g4_dev seed=1 R=120 tau=65: 50/50 no_press=0
+m6base_frame010_g4_dev seed=1 R=120 tau=80: 50/50 no_press=0
+m6base_frame010_g4_dev seed=1 R=144 tau=15: 49/50 no_press=0
+m6base_frame010_g4_dev seed=1 R=144 tau=27.5: 49/50 no_press=0
