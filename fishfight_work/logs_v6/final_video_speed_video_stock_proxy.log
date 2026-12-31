@@ -1,0 +1,2 @@
+v6_final_video v0=1.00..1.50 bar/s  seeds=1,2
+  TOTAL 2309/2400 = 96.21 %  no-press 36  oracle 100.00 %  per R: 60:90.83 120:97.00 144:98.83 240:98.17  per round: r1:98.5 r2:98.5 r3:98.5 r4:97.7 r5:87.7  wall 82 s

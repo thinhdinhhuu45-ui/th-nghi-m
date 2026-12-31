@@ -1,0 +1,1 @@
+{"binary": "/home/user/th-nghi-m/fishfight_work/v6/build/vision_v6_test_api", "returncode": 0, "g1": {"ok": 8, "total": 8, "false_positives": 0, "negative_total": 77}, "g2": {"ok": 87, "total": 96, "rate": 0.90625}, "bench_unchanged": true}

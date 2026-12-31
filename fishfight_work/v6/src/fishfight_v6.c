@@ -18,7 +18,6 @@
 #include <windows.h>
 #include <mmsystem.h>
 #include <dwmapi.h>
-#include <psapi.h>
 #include <stdarg.h>
 #include <stdio.h>
 #include <stdlib.h>
@@ -39,6 +38,7 @@ static double now_s(void) { LARGE_INTEGER c; QueryPerformanceCounter(&c); return
 static double v6dmax(double a,double b){return a>b?a:b;}
 static double v6dmin(double a,double b){return a<b?a:b;}
 static FILE *g_log=NULL;
+static int DRY=0;                 /* "dry" argument: measure and log, never send input. */
 static void vlogline(int console,const char *fmt,va_list ap){
     SYSTEMTIME st;GetLocalTime(&st);char line[2048];
     int k=snprintf(line,sizeof line,"[%02d:%02d:%02d.%03d] ",st.wHour,st.wMinute,st.wSecond,st.wMilliseconds);
@@ -57,9 +57,9 @@ typedef HRESULT (WINAPI *PDwmGCTI)(HWND,DWM_TIMING_INFO*);
 typedef BOOL (WINAPI *PSetProcInfo)(HANDLE,int,LPVOID,DWORD);
 typedef HANDLE (WINAPI *PAvSet)(LPCWSTR,LPDWORD);
 typedef HANDLE (WINAPI *PCreateWT)(LPSECURITY_ATTRIBUTES,LPCWSTR,DWORD,DWORD);
-typedef BOOL (WINAPI *PGetPMI)(HANDLE,PROCESS_MEMORY_COUNTERS*,DWORD);
-static PDwmFlush pDwmFlush;static PDwmGCTI pDwmGCTI;static PGetPMI pGetPMI;
+static PDwmFlush pDwmFlush;static PDwmGCTI pDwmGCTI;
 static HANDLE g_timer=NULL;
+static unsigned long long g_wakeups=0; /* completed Sleep/waitable-timer waits, for C3 measurement. */
 static int g_vsyncOk=0,g_vsyncImmediate=0,g_refreshHz=0,g_powerOptOut=0,g_mmcss=0,g_hrTimer=0,g_mmTime=0;
 static double g_vsyncRetry=0,g_pollStep=0.002;
 static void mm_time_on(void){if(!g_mmTime){timeBeginPeriod(1);g_mmTime=1;}}
@@ -71,14 +71,13 @@ static HANDLE make_timer(void){
 }
 static void timer_wait(HANDLE tm,double sec){
     if(sec<=0)return;
-    if(tm){LARGE_INTEGER due;due.QuadPart=-(LONGLONG)(sec*1e7);if(SetWaitableTimer(tm,&due,0,NULL,NULL,FALSE)){WaitForSingleObject(tm,200);return;}}
-    Sleep((DWORD)(sec*1000+0.5));
+    if(tm){LARGE_INTEGER due;due.QuadPart=-(LONGLONG)(sec*1e7);if(SetWaitableTimer(tm,&due,0,NULL,NULL,FALSE)){WaitForSingleObject(tm,200);g_wakeups++;return;}}
+    Sleep((DWORD)(sec*1000+0.5));g_wakeups++;
 }
 static void sleep_s(double sec){timer_wait(g_timer,sec);}
 static void os_setup(void){
     HMODULE k=GetModuleHandleA("kernel32.dll");
     if(k){
-        pGetPMI=(PGetPMI)GetProcAddress(k,"K32GetProcessMemoryInfo");
 #if !V6_PRACTICAL
         PSetProcInfo spi=(PSetProcInfo)GetProcAddress(k,"SetProcessInformation");
         if(spi){struct{ULONG Version,ControlMask,StateMask;}pt={1,0x1|0x4,0};g_powerOptOut=spi(GetCurrentProcess(),4,&pt,sizeof pt)!=0;}
@@ -129,7 +128,6 @@ static int g_hkOk=0;static double g_keyEvent=-1;static int key_down(int vk){retu
 static void hotkeys_init(void){g_hkOk=RegisterHotKey(NULL,1,0x4000,VK_TOGGLE)&&RegisterHotKey(NULL,3,0x4000,VK_QUIT);if(!g_hkOk){UnregisterHotKey(NULL,1);UnregisterHotKey(NULL,3);}}
 static void poll_keys(int *tog,int *quit){static int pT=0;*tog=*quit=0;if(g_hkOk){MSG msg;while(PeekMessageA(&msg,NULL,WM_HOTKEY,WM_HOTKEY,PM_REMOVE)){g_keyEvent=now_s();if(msg.wParam==1)*tog=1;else if(msg.wParam==3)*quit=1;}}else{int t=key_down(VK_TOGGLE);if(t&&!pT)g_keyEvent=now_s();*tog=t&&!pT;pT=t;if(key_down(VK_QUIT))g_keyEvent=now_s();*quit=key_down(VK_QUIT);}}
 static void log_path(char *out,int cap,const char *name){char exe[MAX_PATH];DWORD n=GetModuleFileNameA(NULL,exe,MAX_PATH);if(n==0||n>=MAX_PATH)GetTempPathA(MAX_PATH,exe);else{char *s=strrchr(exe,'\\');if(s)s[1]=0;}size_t L=strlen(exe);snprintf(out,cap,"%s%s%s",exe,(L&&exe[L-1]=='\\')?"":"\\",name);}
-static double peak_rss_mb(void){if(!pGetPMI)return -1;PROCESS_MEMORY_COUNTERS pmc;pmc.cb=sizeof pmc;if(!pGetPMI(GetCurrentProcess(),&pmc,sizeof pmc))return -1;return pmc.PeakWorkingSetSize/(1024.0*1024.0);}
 static double process_cpu_ms(void){FILETIME a,b,c,d;if(!GetProcessTimes(GetCurrentProcess(),&a,&b,&c,&d))return-1;ULARGE_INTEGER k,u;k.LowPart=c.dwLowDateTime;k.HighPart=c.dwHighDateTime;u.LowPart=d.dwLowDateTime;u.HighPart=d.dwHighDateTime;return (k.QuadPart+u.QuadPart)/10000.0;}
 
 typedef struct{double v[256];int n;double sum,mx;}Stat;static unsigned g_rng=1;
@@ -152,7 +150,7 @@ static double g_lastCapMs=0,g_lastDetectMs=0;
 static void transpose_bgra(const u8 *src,int w,int h,u8 *dst){for(int y=0;y<h;y++)for(int x=0;x<w;x++){const u8*s=src+4*((size_t)y*w+x);u8*d=dst+4*((size_t)x*h+y);d[0]=s[0];d[1]=s[1];d[2]=s[2];d[3]=s[3];}}
 
 typedef struct{
-    V6Agent *ag;int on,horiz,haveRoi,roi[4],lastWin[4],phase,nRound,nPress,nHit,nNoPress,nNoFocus,warnedWin,warnedBlack,warnedInput;
+    V6Agent *ag;int on,horiz,haveRoi,roi[4],lastWin[4],phase,nRound,nPress,nHit,nNoPress,nNoFocus,nDry,warnedWin,warnedBlack,warnedInput;
     double tSearch,tRound0,tLost,tNoBar,tLastSample,tPressed,prevNeedle,settled,tauSaved,tTauSaved,pressLo,pressHi;
     int haveZone0,zoneDev;double zone0Lo,zone0Hi;V6PublicResult last;Stat sFrame,sProc,sErr,sCapture,sDetect,sInput,sLock;
 }Live;
@@ -184,6 +182,11 @@ static void round_start(Live*L,double tc,const V6PublicResult*r){
 }
 static void do_press(Live*L,double ts){
     wait_until(ts);double tPress=now_s(),input0=now_s();int safe=is_game(),inputOk=0,pressed=0;
+    if(DRY){
+        if(safe){L->nDry++;logmsg("Luot %d: DRY (khong bam), du dinh bam sau %.1f ms",L->nRound,1000*(ts-tPress));}
+        else{L->nNoFocus++;logmsg("Luot %d: DRY, Roblox mat focus; khong bam.",L->nRound);}
+        L->phase=2;L->tLost=-1;L->tPressed=tPress;L->settled=-1;L->prevNeedle=-1;reset_prev();mm_time_off();return;
+    }
     if(safe){inputOk=act_down();pressed=inputOk;if(pressed)L->nPress++;}else L->nNoFocus++;
     stat_add(&L->sInput,1000*(now_s()-input0));
     if(!safe&&!L->warnedInput){logmsg("Roblox mat focus; khong bam. Bam vao cua so game roi thu lai.");L->warnedInput=1;}
@@ -210,11 +213,12 @@ static int search_window(Live*L,int win[4]){
 }
 
 int main(int argc,char**argv){
-    (void)argc;(void)argv;QueryPerformanceFrequency(&qpf);double tBoot=now_s();os_setup();hotkeys_init();cap_init();
+    DRY=(argc>1&&strcmp(argv[1],"dry")==0);
+    QueryPerformanceFrequency(&qpf);double tBoot=now_s();os_setup();hotkeys_init();cap_init();
     {HANDLE hin=GetStdHandle(STD_INPUT_HANDLE);DWORD mode;if(GetConsoleMode(hin,&mode))SetConsoleMode(hin,(mode&~0x40u)|0x80u);}
-    SetConsoleTitleA("FishFight bot v6 | F10 bat/tat   F12 thoat");
+    SetConsoleTitleA(DRY?"FishFight bot v6 (DRY) | F10 bat/tat   F12 thoat":"FishFight bot v6 | F10 bat/tat   F12 thoat");
     char lp[MAX_PATH];log_path(lp,sizeof lp,"FishFight_log_v6.txt");g_log=fopen(lp,"a");log_path(g_tauPath,sizeof g_tauPath,"FishFight_tau_v6.txt");
-    printf("FishFight bot v6 - tu bam SPACE; F10: BAT/TAT, F12: thoat\n");printf("Log: %s\n",lp);fflush(stdout);
+    printf("FishFight bot v6 - tu bam SPACE; F10: BAT/TAT, F12: thoat\n");if(DRY)printf("CHE DO THU (DRY): chi do va in ra, KHONG bam phim.\n");printf("Log: %s\n",lp);fflush(stdout);
     logdbg("Khoi dong v6: vsync=%s refresh=%.1f Hz hi-res=%s practical=%d",g_vsyncOk?"co":"khong",g_refreshHz,g_hrTimer?"co":"khong",V6_PRACTICAL);
     logdbg("Thoi gian khoi dong den san sang: %.3f ms",1000*(now_s()-tBoot));
     Live L;memset(&L,0,sizeof L);L.ag=v6_agent_create();if(!L.ag){logmsg("Khong cap phat du du lieu agent.");return 1;}v6_agent_start_match(L.ag);L.on=1;L.tSearch=-1;L.tLost=-1;L.tNoBar=-1;L.tLastSample=-1;L.prevNeedle=-1;L.settled=-1;memset(L.lastWin,-1,sizeof L.lastWin);
@@ -240,7 +244,7 @@ int main(int argc,char**argv){
         double ts=v6_agent_update(L.ag,tc,r.needle_pos,1);if(ts>=0){L.pressLo=r.zone_lo;L.pressHi=r.zone_hi;do_press(&L,ts);continue;}
         if(tc-L.tRound0>ROUND_MAX){logmsg("Luot %d: het 7 s, khong bam.",L.nRound);L.nNoPress++;L.phase=2;L.tPressed=tc;L.settled=-1;}
     }
-    mm_time_off();logmsg("TONG KET: %d luot, bam %d, TRUNG %d, bo qua %d, mat focus %d",L.nRound,L.nPress,L.nHit,L.nNoPress,L.nNoFocus);logmsg("TAI NGUYEN: khung %.1f ms | chup %.3f ms | detector %.3f ms | xu ly %.2f ms TB, %.2f ms max | input %.3f ms | lock %.2f ms | CPU %.1f ms | RAM %.1f MB",stat_q(&L.sFrame,0.5),stat_q(&L.sCapture,0.5),stat_q(&L.sDetect,0.5),L.sProc.n?L.sProc.sum/L.sProc.n:0,L.sProc.mx,stat_q(&L.sInput,0.5),stat_q(&L.sLock,0.5),process_cpu_ms(),peak_rss_mb());v6_agent_destroy(L.ag);if(g_log)fclose(g_log);return 0;
+    mm_time_off();logmsg("TONG KET: %d luot, bam %d, TRUNG %d, bo qua %d, mat focus %d, DRY %d",L.nRound,L.nPress,L.nHit,L.nNoPress,L.nNoFocus,L.nDry);logmsg("TAI NGUYEN: khung %.1f ms | chup %.3f ms | detector %.3f ms | xu ly %.2f ms TB, %.2f ms max | input %.3f ms | lock %.2f ms | CPU %.1f ms | WAKE(Sleep/timer) %llu",stat_q(&L.sFrame,0.5),stat_q(&L.sCapture,0.5),stat_q(&L.sDetect,0.5),L.sProc.n?L.sProc.sum/L.sProc.n:0,L.sProc.mx,stat_q(&L.sInput,0.5),stat_q(&L.sLock,0.5),process_cpu_ms(),g_wakeups);v6_agent_destroy(L.ag);if(g_log)fclose(g_log);return 0;
 }
 #else
 int main(void){return 0;}

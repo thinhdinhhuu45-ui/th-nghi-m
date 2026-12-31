@@ -1,0 +1,2 @@
+v6_final_match_proxy_stress v0=1.40..2.00 bar/s  seeds=1,2
+  TOTAL 2308/2400 = 96.17 %  no-press 0  oracle 100.00 %  per R: 60:94.83 120:96.67 144:97.17 240:96.00  per round: r1:99.8 r2:99.6 r3:99.4 r4:96.2 r5:85.8  wall 84 s

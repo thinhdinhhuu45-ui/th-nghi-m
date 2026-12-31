@@ -1,0 +1,2 @@
+v6_final_stress v0=1.40..2.00 bar/s  seeds=1,2
+  TOTAL 2259/2400 = 94.12 %  no-press 0  oracle 100.00 %  per R: 60:92.33 120:94.50 144:93.50 240:96.17  per round: r1:99.8 r2:100.0 r3:99.2 r4:94.6 r5:77.1  wall 98 s

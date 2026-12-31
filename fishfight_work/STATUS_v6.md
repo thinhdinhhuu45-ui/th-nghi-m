@@ -1,7 +1,7 @@
 # TRẠNG THÁI FishFight v6 — bằng chứng hiện tại
 
 Cập nhật theo các log trong repo, không suy diễn từ log partial. Branch làm việc:
-`arena/d5d05cf1-th-nghi-m`. Đây là checkpoint làm việc, **không phải bàn giao v6**.
+`arena/d5d05cf1-th-nghi-m`. Các mốc dưới đây là lịch sử checkpoint; bản bàn giao thực dụng cuối xem `BAO_CAO_v6.md`.
 
 ## Bench và hai tham chiếu Python
 
@@ -112,3 +112,11 @@ Source, harness, test, recording, log và trạng thái phải nằm trong repo 
 - Timing parity qua chính wrapper `V6Agent` mà Windows gọi: G4 `32008/32008` update và `240/240` exact rounds; sub `34092/34092` và `200/200`; fps `20173/20173` và `140/140`; tổng `86273/86273` update, `580/580` round (`parity_agent_api_{g4,sub,fps}_audit.json`). Current native development G4/sub/fps lần lượt `4794/4800`, `1595/1600`, `1677/1680`; API wrapper G4 cũng `4794/4800`; no-press `0`, oracle đầy đủ, bench unchanged. Các kết quả này dùng development seeds `1–4`, không phải holdout.
 - v3R2 được rebuild độc lập chỉ để đối chiếu: development G4 `4785/4800`; thí nghiệm speed-range tùy biến cho thấy không có cơ sở đưa fast-leg rule vào production. Không có source v6 production nào được thay đổi cho thí nghiệm này. Chi tiết: `v3r2_g4_dev_verify.json` và các log `v3r2_*_speed`/`locked_speed_dev_*`.
 - Holdout seeds `5–6` và full-grid base seed `424242` vẫn chưa được chạy. Chưa có Windows/Roblox runtime test, C1–C5 audit, holdout validation hoặc MAX/ceiling proof. Không upload Drive trong phiên audit này.
+
+## Bàn giao thực dụng — 2026-12-29 UTC
+
+- Đã commit/push checkpoint trước và upload `v6_checkpoint_37500ce.zip` vào Drive `07_v6/_checkpoint`; sau đó tiếp tục đúng mục tiêu thực dụng, không tối ưu MAX.
+- Bản chính `FishFight_Bot_v6.exe` SHA-256 `e4da557d2d7d3869efa43c29805fdd7f6d41e1fe0b0a2f50f97a06887716f0ee`; đã thêm `dry` để không gửi phím, bỏ memory-info API khỏi source và thêm bộ đếm `WAKE(Sleep/timer)`. Static audit cả practical/MAX pass, không forbidden import.
+- G4 original production wrapper và locked port đều `4794/4800 = 99,875%`, no-press `0`, bench unchanged. Fresh v3R2/v6 speed bằng script nguyên bản: v6 với adapter match reset `2396`, `2375`, `2308` trên ba dải, đều không thấp hơn v3R2 `2386`, `2348`, `2304`; proxy cũ không gửi M cho kết quả thấp hơn và đã ghi rõ trong `BAO_CAO_v6.md`.
+- Vision standard/API: G1 `8/8`, FP `0/77`, G2 `87/96`; máy thật original/crop `2/2` mỗi binary; sanitizer 181 ảnh exit `0`.
+- `BAO_CAO_v6.md`, `SHA256SUMS_v6.txt`, `DOC_TRUOC_v6.md` và exe được đưa vào repo/Drive. Chưa chạy Windows/Roblox thật, holdout, pin/wake thật hoặc ceiling proof; đây là bản thực dụng tốt nhất, không tuyên bố hoàn hảo.
